@@ -13,8 +13,6 @@ def count_letters(s: str) -> dict[str, int]:
         #d[let] = n
         if not d.get(n, 0):
             n += 1
-        else:
-            n = 0
         d[let] = n
         if not d.get(n, 0):
             n = 0
