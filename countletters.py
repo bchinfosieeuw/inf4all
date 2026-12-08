@@ -9,6 +9,7 @@ def count_letters(s: str) -> dict[str, int]:
     n = 0
     d = {}
     for let in s:
+        if 
         d[let] = n
         n += 1
     return d
