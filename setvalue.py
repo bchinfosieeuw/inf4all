@@ -15,6 +15,7 @@ def set_value(d: dict[str, int], key: str, value: int) -> None:
     print(d == {key: value, key: value})#d["c"] = 3
     print(key)
     print(value)
+    print(d["a"])
     
 d = {"a": 1}
 set_value(d, "b", 2)
