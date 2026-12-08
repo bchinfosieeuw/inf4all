@@ -13,11 +13,7 @@ def set_value(d: dict[str, int], key: str, value: int) -> None:
     """
     d = {key: value}
     #print(d == {"a": 1, "b": 2})#d["c"] = 3
-    print(d == {key: value, key: value})#d["c"] = 3
-    #print(key)
-    #print(value)
-    #print(d["a"])
-    #print(d["b"])
+    print(d == {key: value, key: value})
     
 #d = {"a": 1}#example 1
 #set_value(d, "b", 2)
