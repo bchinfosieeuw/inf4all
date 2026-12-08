@@ -21,5 +21,5 @@ def set_value(d: dict[str, int], key: str, value: int) -> None:
     
 d = {"a": 1}#example 1
 set_value(d, "b", 2)
-#d = {}
+#d = {}#example 2
 #set_value(d, "a", 9)
