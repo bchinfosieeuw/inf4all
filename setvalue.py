@@ -9,6 +9,6 @@ def set_value(d: dict[str, int], key: str, value: int) -> None:
     True
     """
     print(d == {"a": 9, "b": 2})
-    print("a": 9)
+    print(d"a": 9)
     
 set_value([], "", 0)
