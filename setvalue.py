@@ -1,6 +1,6 @@
 #De functie moet dus een waarde toevoegen aan de dict. Die bevat eerst alleen key a 
 #met value 1, daarna is key b met value 2 toegevoegd.
-#Kijk vooral 
+#Kijk vooral ook naar de namen van de parameters
 def set_value(d: dict[str, int], key: str, value: int) -> None:
     """
     >>> d = {"a": 1}
