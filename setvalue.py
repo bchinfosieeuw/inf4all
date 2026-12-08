@@ -10,7 +10,7 @@ def set_value(d: dict[str, int], key: str, value: int) -> None:
     """
     print(d)
     d = {"a": 9}
-    d["b"] = 3
+    d["b"] = 2
     print(d)
     print(d == {"a": 9, "b": 2})
     
