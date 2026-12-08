@@ -9,3 +9,4 @@ def set_value(d: dict[str, int], key: str, value: int) -> None:
     True
     """
     print(d["b"])
+    
