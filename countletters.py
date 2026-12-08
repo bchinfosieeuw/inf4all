@@ -13,7 +13,7 @@ def count_letters(s: str) -> dict[str, int]:
         #d[let] = n
         #n += 1
         myget = d.get(let, 0)
-        print myget
+        print( )myget
     return d
     
 print(count_letters("aab"))
