@@ -10,4 +10,4 @@ def set_value(d: dict[str, int], key: str, value: int) -> None:
     """
     print(d["b"])
     
-set_value([], "", 0])
+set_value([], "", 0)
