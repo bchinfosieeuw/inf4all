@@ -12,11 +12,11 @@ def set_value(d: dict[str, int], key: str, value: int) -> None:
     True
     """
     d = {"b": 2}
-    print(d == {"a": 1, "b": 2})#d["c"] = 3
+    #print(d == {"a": 1, "b": 2})#d["c"] = 3
     print(d == {key: value, key: value})#d["c"] = 3
-    print(key)
-    print(value)
-    print(d["a"])
+    #print(key)
+    #print(value)
+    #print(d["a"])
     #print(d["b"])
     
 d = {"a": 1}
