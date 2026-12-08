@@ -15,4 +15,4 @@ def count_letters(s: str) -> dict[str, int]:
         d.get(key, 0)
     return d
     
-print(count_letters("aabc"))
+print(count_letters("aab"))
