@@ -19,7 +19,7 @@ def set_value(d: dict[str, int], key: str, value: int) -> None:
     #print(d["a"])
     #print(d["b"])
     
-d = {"a": 1}#example 1
-set_value(d, "b", 2)
+#d = {"a": 1}#example 1
+#set_value(d, "b", 2)
 #d = {}#example 2
 #set_value(d, "a", 9)
