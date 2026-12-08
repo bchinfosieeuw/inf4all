@@ -12,7 +12,7 @@ def count_letters(s: str) -> dict[str, int]:
         if let in d:
             d[let] = n
             n += 1
-        else n = 
+        else n = 0
     return d
     
 print(count_letters("aab"))
