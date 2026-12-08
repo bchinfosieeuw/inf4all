@@ -1,3 +1,5 @@
+#De functie moet dus een waarde toevoegen aan de dict. Die bevat eerst alleen key a 
+#met value 1, daarna is key b
 def set_value(d: dict[str, int], key: str, value: int) -> None:
     """
     >>> d = {"a": 1}
