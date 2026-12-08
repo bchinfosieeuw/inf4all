@@ -11,4 +11,4 @@ def set_value(d: dict[str, int], key: str, value: int) -> None:
     >>> d == {"a": 9, "b": 2}
     True
     """
-    d["c"] = 3
+    #d["c"] = 3
