@@ -15,8 +15,8 @@ def count_letters(s: str) -> dict[str, int]:
             #if not d.get(n, 0):
             n += 1
         d[let] = n
-        #if not d.get(n, 0):
-        n = 0
+        if not d.get(n, 0):
+            n = 0
     return d
     
 print(count_letters("caab"))
