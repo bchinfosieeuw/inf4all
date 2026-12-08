@@ -11,7 +11,7 @@ def count_letters(s: str) -> dict[str, int]:
     for let in s:
         print(let)
         #d[let] = n
-            n = i
+        n = i
         for i in range(n, len(s)):
         #if not d.get(i, 0):
         #n = i
