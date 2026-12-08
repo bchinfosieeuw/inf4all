@@ -12,4 +12,4 @@ def count_letters(s: str) -> dict[str, int]:
     d = {s, n}
     return d
     
-count_letters(s: str)
+count_letters("aab")
