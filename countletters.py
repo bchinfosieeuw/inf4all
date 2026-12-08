@@ -11,13 +11,13 @@ def count_letters(s: str) -> dict[str, int]:
     for let in s:
         print(let)
         #d[let] = n
+            n = i
         for i in range(n, len(s)):
         #if not d.get(i, 0):
         #n = i
             d[s[i]] = i+1-n
             print(i)
         #if not d.get(n, 0):
-            n = i
     return d
     
 print(count_letters("caabdddd"))#i023#n312
