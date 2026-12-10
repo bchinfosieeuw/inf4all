@@ -48,3 +48,25 @@ def count_letters(s: str) -> dict[str, int]:
     return d
     
 print(count_letters("caabdddd"))#i023#n312
+
+def count_letters(s: str) -> dict[str, int]:
+    """
+    >>> count_letters("aab") == {"a": 2, "b": 1}
+    True
+    >>> count_letters("") == {}
+    True
+    """
+    key = ""
+    n = 0
+    i = 0
+    d = {}
+    for let in s:
+        print(let)
+        if not d.get(i, 0):
+            d[s[i]] = i+1
+            print(i, end="")
+            i += 1
+    return d
+    
+print(count_letters("caab"))
+print(count_letters(""))
