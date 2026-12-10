@@ -66,4 +66,4 @@ Dicts:
 [sleutel, waarde]   dict[str, int]
 lege dict: {}
 dicts vergelijken: ==
-d["b"]
+vraag d["b"]
