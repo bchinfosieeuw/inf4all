@@ -49,3 +49,4 @@ Tuples:
 ("a", 10)
 tuple[str, int]
 t[0]
+return x, y
