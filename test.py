@@ -66,4 +66,4 @@ Dicts:
 [sleutel, waarde]   dict[str, int]
 lege dict: {}
 dicts vergelijken: ==
-vraag waarde op: d["b"] geeft waarde of 
+vraag waarde op: d["b"] geeft waarde of KeyError
