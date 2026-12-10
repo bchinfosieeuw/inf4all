@@ -18,6 +18,6 @@ def count_letters(s: str) -> dict[str, int]:
             d[let] = i
     return d
     
-print(count_letters("aab")
+print(count_letters("aab"))
 print(count_letters("caabdddd"))
 print(count_letters(""))
