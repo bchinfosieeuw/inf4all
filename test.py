@@ -53,4 +53,5 @@ return x, y
 a, b = (1, 2)
 Sets:
 {1, 2, 3}
- lege set maak je met set()
+ lege set met set()
+ 
