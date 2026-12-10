@@ -65,3 +65,4 @@ def count_different(xs: list[int]) -> int:
 Dicts:
 [sleutel, waarde]   dict[str, int]
 lege dict: {}
+dicts vergelijken: ==
