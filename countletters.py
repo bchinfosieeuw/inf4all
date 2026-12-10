@@ -12,7 +12,7 @@ def count_letters(s: str) -> dict[str, int]:
     for let in s:
         if let in d:#d.get(let, i):
             i += 1
-        d.get(let, i):
+        if d.get(let, i):
             d[let] = i
             i = 1
     return d
