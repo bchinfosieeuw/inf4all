@@ -6,7 +6,6 @@ def count_letters(s: str) -> dict[str, int]:
     >>> count_letters("") == {}
     True
     """
-    key = ""
     i = 1
     d = {}
     for let in s:
