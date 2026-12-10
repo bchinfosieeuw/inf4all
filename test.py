@@ -55,6 +55,6 @@ Sets:
 {1, 2, 3}
 lege set: set()
 set[int]
-
+sets vergelijken: ==
 Dicts:
 lege dict: {}
