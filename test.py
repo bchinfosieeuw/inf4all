@@ -67,3 +67,4 @@ Dicts:
 lege dict: {}
 dicts vergelijken: ==
 vraag waarde op: d["b"] geeft waarde of KeyError
+toewijzing: d["c"] = 3
