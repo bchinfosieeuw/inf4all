@@ -51,3 +51,5 @@ tuple[str, int]
 t[0]
 return x, y
 a, b = (1, 2)
+Sets:
+    {1, 2, 3}
