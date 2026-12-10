@@ -63,4 +63,5 @@ union: a | b
 def count_different(xs: list[int]) -> int:
     return len(set(xs))
 Dicts:
+    dict[str, int]
 lege dict: {}
