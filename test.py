@@ -68,3 +68,11 @@ lege dict: {}
 dicts vergelijken: ==
 vraag waarde op: d["b"] geeft waarde of KeyError
 toewijzing: d["c"] = 3
+def has_key(d: dict[str, int], key: str) -> bool:
+    """
+    >>> has_key({"a": 1, "b": 2}, "b")
+    True
+    >>> has_key({"a": 1, "b": 2}, "z")
+    False
+    """
+    return key in d
