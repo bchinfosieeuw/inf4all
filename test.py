@@ -71,3 +71,6 @@ toewijzing: d["c"] = 3
 def has_key(d: dict[str, int], key: str) -> bool:
     return key in d
 d.get(key, 0) geeft waarde of 0
+d.keys() geeft alle sleutels,
+d.values() geeft alle waarden,
+d.items() geeft elk paar als tuple (sleutel, waarde). Die pak je meteen uit: for key, value in d.items():
