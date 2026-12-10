@@ -48,3 +48,4 @@ Tuples:
 (1, 2, 3)
 ("a", 10)
 tuple[str, int]
+t[0]
