@@ -59,6 +59,7 @@ sets vergelijken: ==
 def has_item(s: set[int], x: int) -> bool:
     return x in s
 s.add(x)
+union: a | b
 
 Dicts:
 lege dict: {}
