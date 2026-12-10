@@ -70,4 +70,4 @@ vraag waarde op: d["b"] geeft waarde of KeyError
 toewijzing: d["c"] = 3
 def has_key(d: dict[str, int], key: str) -> bool:
     return key in d
-d.get(key, 0) geeft waarde of KeyError
+d.get(key, 0) geeft waarde of 0
