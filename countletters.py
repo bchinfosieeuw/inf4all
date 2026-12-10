@@ -11,8 +11,8 @@ def count_letters(s: str) -> dict[str, int]:
     d = {}
     for let in s:
         if d.get(key, 1):
-            d[let] = key
-            key = 1
+            d[let] = i
+            i += 1
     return d
     
 print(count_letters("caab"))
