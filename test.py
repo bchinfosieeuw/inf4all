@@ -44,3 +44,5 @@ if True:
     pass
 else:
     commando
+(1, 2, 3)
+("a", 10)
