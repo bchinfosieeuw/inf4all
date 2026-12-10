@@ -134,7 +134,12 @@ def get_value(d: dict[str, int], key: str) -> int:
 
 
 
+#d = {"a": 1}#example 1
+#d = {}#example 2
 def set_value(d: dict[str, int], key: str, value: int) -> None:
+    #De functie moet dus een waarde toevoegen aan de dict. Die bevat eerst alleen key a 
+    #met value 1, daarna is key b met value 2 toegevoegd.
+    #Kijk vooral ook naar de namen van de parameters van de functie.
     """
     >>> d = {"a": 1}
     >>> set_value(d, "b", 2)
@@ -144,5 +149,70 @@ def set_value(d: dict[str, int], key: str, value: int) -> None:
     >>> d == {"a": 9, "b": 2}
     True
     """
-    ...
+    d[key] = value
+    #d == {key: value, key: value}
+    
+#set_value(d, "b", 2)
+
+
+
+
+def has_key(d: dict[str, int], key: str) -> bool:
+    """
+    >>> has_key({"a": 1, "b": 2}, "b")
+    True
+    >>> has_key({"a": 1, "b": 2}, "z")
+    False
+    """
+    return key in d
+
+
+def get_or_zero(d: dict[str, int], key: str) -> int:
+    """
+    >>> get_or_zero({"a": 5}, "a")
+    5
+    >>> get_or_zero({"a": 5}, "b")
+    0
+    """
+    return d.get(key, 0)
+    
+
+
+
+def total_value(d: dict[str, int]) -> int:
+    """
+    >>> total_value({"x": 10, "y": 20})
+    30
+    >>> total_value({})
+    0
+    """
+    sum = 0
+    for key, value in d.items():
+        sum += value
+    return sum
+
+
+myd = {"a": 2, "b": 1}
+def count_letters(s: str) -> dict[str, int]:
+    """
+    >>> count_letters("aab") == {"a": 2, "b": 1}
+    True
+    >>> count_letters("") == {}
+    True
+    """
+    i = 1
+    d = {}
+    for let in s:
+        if let in d:
+            i += 1
+        else:
+            i = 1
+        if d.get(let, 1):
+            d[let] = i
+    return d==myd
+    
+#print(count_letters("aab"))
+#print(count_letters("caabdddd"))
+#print(count_letters(""))
+
 
