@@ -60,6 +60,13 @@ def has_item(s: set[int], x: int) -> bool:
     return x in s
 s.add(x)
 union: a | b
-
+def count_different(xs: list[int]) -> int:
+    """
+    >>> count_different([1, 2, 2, 3, 1])
+    3
+    >>> count_different([])
+    0
+    """
+    return len(set(xs))
 Dicts:
 lege dict: {}
