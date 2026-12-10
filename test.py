@@ -56,5 +56,13 @@ Sets:
 lege set: set()
 set[int]
 sets vergelijken: ==
+def has_item(s: set[int], x: int) -> bool:
+    """
+    >>> has_item({1, 2, 3}, 2)
+    True
+    >>> has_item({1, 2, 3}, 5)
+    False
+    """
+    return x in s
 Dicts:
 lege dict: {}
