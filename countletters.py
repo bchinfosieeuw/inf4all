@@ -10,7 +10,7 @@ def count_letters(s: str) -> dict[str, int]:
     i = 0
     d = {}
     for let in s:
-        
+        if not d.get(i, 0):
     return d
     
 print(count_letters("caab"))
