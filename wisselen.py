@@ -14,4 +14,4 @@ def invert_dict(d: dict[str, int]) -> dict[int, str]:
         newd[value] = key
     return newd
     
-print(invert_dict(myd))
+#print(invert_dict(myd))
