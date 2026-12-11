@@ -17,7 +17,6 @@ def count_letters(s: str) -> dict[str, int]:
             i = 1
         if d.get(let, 1):
             d[let] = i
-    print(d)
     return d==myd
     
 print(count_letters("aab"))
