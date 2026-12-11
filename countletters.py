@@ -1,5 +1,5 @@
 myd = {"a": 2, "b": 1}
-myd = {"c": ,"a": 2, "b": 1}
+myd = {"c": 1,"a": 2, "b": 1}
 myd = {}
 def count_letters(s: str) -> dict[str, int]:
     """
