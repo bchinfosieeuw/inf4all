@@ -193,6 +193,8 @@ def total_value(d: dict[str, int]) -> int:
 
 
 myd = {"a": 2, "b": 1}
+#myd = {"c": 1,"a": 2, "b": 1, "d": 4}
+#myd = {}
 def count_letters(s: str) -> dict[str, int]:
     """
     >>> count_letters("aab") == {"a": 2, "b": 1}
@@ -214,5 +216,25 @@ def count_letters(s: str) -> dict[str, int]:
 #print(count_letters("aab"))
 #print(count_letters("caabdddd"))
 #print(count_letters(""))
+
+
+
+#myd = {"a": 1, "b": 2}
+#myd = {"a": 1, "b": 2, "c": 4}
+#myd = {"a": 3}
+#myd = {}
+def invert_dict(d: dict[str, int]) -> dict[int, str]:
+    """
+    >>> invert_dict({"a": 1, "b": 2}) == {1: "a", 2: "b"}
+    True
+    >>> invert_dict({}) == {}
+    True
+    """
+    newd = {}
+    for key, value in d.items():
+        newd[value] = key
+    return newd
+    
+#print(invert_dict(myd))
 
 
