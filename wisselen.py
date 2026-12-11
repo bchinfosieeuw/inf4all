@@ -8,4 +8,4 @@ def invert_dict(d: dict[str, int]) -> dict[int, str]:
     """
     ...
     
-print(count_letters("abb"))
+print(invert_dict("abb"))
