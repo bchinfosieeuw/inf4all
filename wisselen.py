@@ -1,4 +1,3 @@
-
 myd = {"a": 1, "b": 2}
 def invert_dict(d: dict[str, int]) -> dict[int, str]:
     """
