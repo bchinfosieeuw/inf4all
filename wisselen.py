@@ -1,4 +1,5 @@
 
+myd = {"a": 1, "b": 2}
 def invert_dict(d: dict[str, int]) -> dict[int, str]:
     """
     >>> invert_dict({"a": 1, "b": 2}) == {1: "a", 2: "b"}
@@ -7,3 +8,5 @@ def invert_dict(d: dict[str, int]) -> dict[int, str]:
     True
     """
     ...
+    
+print(count_letters("abb"))
