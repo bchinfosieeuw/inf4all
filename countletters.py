@@ -20,5 +20,5 @@ def count_letters(s: str) -> dict[str, int]:
     return d==myd
     
 #print(count_letters("aab"))
-print(count_letters("caabdddd"))
+#print(count_letters("caabdddd"))
 #print(count_letters(""))
