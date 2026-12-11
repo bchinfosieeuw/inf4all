@@ -6,6 +6,6 @@ def invert_dict(d: dict[str, int]) -> dict[int, str]:
     >>> invert_dict({}) == {}
     True
     """
-    d
+    ...
     
 print(invert_dict("abb"))
