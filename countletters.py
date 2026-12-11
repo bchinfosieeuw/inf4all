@@ -1,6 +1,6 @@
 myd = {"a": 2, "b": 1}
 myd = {"a": 2, "b": 1}
-myd = {"a": 2, "b": 1}
+myd = {}
 def count_letters(s: str) -> dict[str, int]:
     """
     >>> count_letters("aab") == {"a": 2, "b": 1}
