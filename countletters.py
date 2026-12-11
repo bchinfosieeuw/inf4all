@@ -5,6 +5,9 @@ def count_letters(s: str) -> dict[str, int]:
     >>> count_letters("") == {}
     True
     """
+    #myd = {"a": 2, "b": 1}
+#myd = {"c": 1,"a": 2, "b": 1, "d": 4}
+#myd = {}
     i = 1
     d = {}
     for let in s:
