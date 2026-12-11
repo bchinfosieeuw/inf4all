@@ -8,7 +8,7 @@ def invert_dict(d: dict[str, int]) -> dict[int, str]:
     """
     newd = {}
     for key, value in d.items():
-        d[value] = key
+        newd[value] = key
     return d
     
 print(invert_dict("abb"))
