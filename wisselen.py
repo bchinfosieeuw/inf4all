@@ -1,6 +1,6 @@
 #myd = {"a": 1, "b": 2}
-myd = {"a": 1, "b": 2, "c": 4}
-myd = {"a": 3}
+#myd = {"a": 1, "b": 2, "c": 4}
+#myd = {"a": 3}
 myd = {}
 def invert_dict(d: dict[str, int]) -> dict[int, str]:
     """
