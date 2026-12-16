@@ -4,3 +4,5 @@ def list_duplicates() -> set[int]:
     True
     """
     return {1, 2, 3}
+    
+list_duplicates()
