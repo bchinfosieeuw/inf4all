@@ -35,7 +35,7 @@ def mating_pairs(male: set[object], female: set[object]) -> set[tuple[object, ob
     >>> list_duplicates({1, 2, 3, 1, 3, 2, 4, 2, 2})
     {1, 2, 3}
     """
-    myset = {}
+    myset = []
     t1 = (male.pop(), female.pop())
     myset.append(t1)
     return myset
