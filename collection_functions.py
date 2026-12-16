@@ -1,6 +1,6 @@
 def list_duplicates() -> set[int]:
     """
-    >>> list_duplicates() == {1, 2, 3}
+    >>> list_duplicates({1, 2, 3, 1, 3})
     True
     """
     return {1, 2, 3}
