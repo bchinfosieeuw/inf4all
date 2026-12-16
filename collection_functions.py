@@ -10,9 +10,9 @@ def list_duplicates(lst: list[object]) -> set[int]:
     for c in lst:
         mylst1.append(c)
         if c not in mylst1:
-            mylst2.append(c)
+            mylst1.append(c)
         else:
-            mylst2.append(c)
+            mylst1.append(c)
             break
     return mylst2
     
