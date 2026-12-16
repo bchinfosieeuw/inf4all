@@ -13,11 +13,11 @@ def list_duplicates(lst: list[object]) -> set[int]:
     mylst4 = list(set(mylst3))
     for c in mylst1:
         if n==0:
-            n += 1
         elif c not in mylst4:
             mylst3.append(c)
         else:
             n = 0
+            n += 1
     print(mylst3)
     print(mylst4)
     return mylst3
