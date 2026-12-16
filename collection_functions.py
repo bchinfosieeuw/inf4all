@@ -9,6 +9,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     occurunion = set(set(lst) | occuronce)
     occurintersect = set(set(lst) & occuronce)
     occurdiff = set(set(lst) - occuronce)
+    occur
     print(occurunion)
     print(occurintersect)
     print(occurdiff)
