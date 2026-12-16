@@ -8,7 +8,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     occurences = []
     mylst1 = lst
     mylst2 = list(set(lst))
-    mylst3 = lst
+    mylst3 = []
     for c in lst:
         if c in mylst2:
             mylst3.append(c)
