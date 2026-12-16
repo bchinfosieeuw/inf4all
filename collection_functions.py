@@ -15,7 +15,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
         if n==0:
             mylst3.append(c)
             n += 1
-        if c==mylst4[n]:
+        if c==mylst1[n]:
             n = 0
     print(mylst3)
     print(mylst4)
