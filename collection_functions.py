@@ -3,9 +3,9 @@ def list_duplicates() -> set[int]:
     >>> list_duplicates({1, 2, 3, 1, 3})
     {1, 3}
     """
-    set = {}
+    myset = {}
     s.add(item)
-    return outlist
+    return set
     
 mylist = {1, 2, 3, 1, 3}
 print(list_duplicates())
