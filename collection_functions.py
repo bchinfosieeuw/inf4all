@@ -5,5 +5,5 @@ def list_duplicates() -> set[int]:
     """
     return {1, 2, 3}
     
-#
+mylist = 
 print(list_duplicates())
