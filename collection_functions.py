@@ -23,7 +23,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     #print(listdiff)
     occurtwice = []
     for c in listonce:
-        
+        occurtwice
     return occurtwice
     
 #mylist = [1, 2, 3, 1, 3]
