@@ -5,9 +5,10 @@ def list_duplicates(lst: list[object]) -> set[int]:
     >>> list_duplicates({1, 2, 3, 1, 3})
     {1, 3}
     """
-    mylst = []
+    mylst1 = []
+    mylst2 = []
     for c in lst:
-        mylst.append(c)
+        mylst1.append(c)
     return mylst
     
 #mylist = [1, 2, 3, 1, 3]
