@@ -5,27 +5,6 @@ def list_duplicates(lst: list[object]) -> set[int]:
     >>> list_duplicates({1, 2, 3, 1, 3})
     {1, 3}
     """
-    setonce = set(lst)
-    setunion = set(set(lst) | setonce)
-    setintersect = set(set(lst) & setonce)
-    setdiff1 = set(set(lst) - setonce)
-    setdiff2 = set(setonce - set(lst))
-    #print(setonce)
-    #print(setunion)
-    #print(setintersect)
-    #print(setdiff)
-    listonce = list(setonce)
-    listunion = list(setunion)
-    listintersect = list(setintersect)
-    listdiff1 = list(setdiff1)
-    listdiff2 = list(setdiff2)
-    #print(listonce)
-    #print(listunion)
-    #print(listintersect)
-    #print(listdiff)
-    occurtwice = []
-    occurthrice = []
-    lstDouble = listdiff1
     return occurtwice
     
 #mylist = [1, 2, 3, 1, 3]
