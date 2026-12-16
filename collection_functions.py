@@ -26,7 +26,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     for c in lst:
         if c in lst:
             occurtwice.append(c)
-            if c not in occurtwice:
+            if c in occurtwice:
                 occurthrice.append(c)
     return occurthrice
     
