@@ -28,8 +28,8 @@ def list_duplicates(lst: list[object]) -> set[int]:
     lstDouble = listdiff1
     n = 0
     for i in range(len(lst)):
-        for j in range(len(lstDouble)):
-            if lst[i]==lstDouble[j]:
+        for j in range(len(listdiff2)):
+            if lst[i]==listdiff2[j]:
                 n += 1
     return lst
     
