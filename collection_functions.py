@@ -10,8 +10,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     mylst2 = list(set(lst))
     for c in lst:
         if c in mylst2:
-            if c==d:
-                mylst1.append(c)
+            mylst1.append(c)
     return mylst2
     
 #mylist = [1, 2, 3, 1, 3]
