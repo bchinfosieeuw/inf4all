@@ -37,6 +37,7 @@ def mating_pairs(male: set[object], female: set[object]) -> set[tuple[object, ob
     """
     myset = {}
     t1 = (male.pop(), female.pop())
+    myset.append(t1)
     return myset
     
 male = {11, 22}
