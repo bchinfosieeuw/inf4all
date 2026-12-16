@@ -11,7 +11,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     mylst3 = []
     for c in mylst1:
         #mylst1.append(c)
-        if c not in lst:
+        if c in lst:
             mylst2.append(c)
     return mylst2
     
