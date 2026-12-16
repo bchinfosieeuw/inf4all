@@ -12,7 +12,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     for c in lst:
         for d in lst:
             if c==d:
-                occurences.append(c)
+                occurences.remove(c)
         n += 1
     return occurences
     
