@@ -29,10 +29,10 @@ def mating_pairs(male: set[object], female: set[object]) -> set[tuple[object, ob
     """
     Return only the list elements with occurence more than once.
     
-    >>> list_duplicates({1, 2, 3, 1, 3})
+    >>> mating_pairs({1, 2, 3, 1, 3})
     {1, 3}
     
-    >>> list_duplicates({1, 2, 3, 1, 3, 2, 4, 2, 2})
+    >>> mating_pairs({1, 2, 3, 1, 3, 2, 4, 2, 2})
     {1, 2, 3}
     """
     myset = []
