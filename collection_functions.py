@@ -9,7 +9,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     mylst1 = lst
     mylst2 = list(set(lst))
     mylst3 = []
-    print()
+    print(mylst2)
     for c in mylst2:
         if c in mylst1:
             #if d==c:
