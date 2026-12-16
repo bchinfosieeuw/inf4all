@@ -20,6 +20,6 @@ def list_duplicates(lst: list[object]) -> set[int]:
     mylst2 = set(mylst3)
     return mylst2
     
-#mylist = [1, 2, 3, 1, 3]
-mylist = [1, 2, 3, 1, 3, 2, 4, 2, 2]
+mylist = [1, 2, 3, 1, 3]
+#mylist = [1, 2, 3, 1, 3, 2, 4, 2, 2]
 print(list_duplicates(mylist))
