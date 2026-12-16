@@ -4,7 +4,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     {1, 3}
     """
     myset = []
-    yourset = {}
+    yourset = [{}]
     for c in lst:
         myset.add(c)
     return yourset
