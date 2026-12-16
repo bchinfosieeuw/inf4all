@@ -32,7 +32,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
             if lst[i]==listdiff1[j]:
                 n += 1
                 occurtwice.append(c)
-    return lst
+    return occurtwice
     
 #mylist = [1, 2, 3, 1, 3]
 mylist = [1, 2, 3, 1, 3, 2, 4, 2, 2]
