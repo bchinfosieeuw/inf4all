@@ -5,4 +5,4 @@ def list_duplicates() -> set[int]:
     """
     return {1, 2, 3}
     
-list_duplicates())
+print(list_duplicates())
