@@ -13,7 +13,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     mylst4 = list(set(mylst1))
     print(mylst4)
     for c in mylst1:
-        if c in mylst4:
+        if c not in mylst4:
             mylst3.append(c)
         if c in mylst4:
             mylst4.remove(c)
