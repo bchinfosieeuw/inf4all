@@ -29,7 +29,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
         for j in range(len(lstDouble)):
             if lst[i]==lstDouble[j]:
                 n += 1
-    return lstDouble
+    return lst
     
 #mylist = [1, 2, 3, 1, 3]
 mylist = [1, 2, 3, 1, 3, 2, 4, 2, 2]
