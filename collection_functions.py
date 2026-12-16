@@ -13,7 +13,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     print(setunion)
     print(setintersect)
     print(setdiff)
-    listonce = list(setunion)
+    listonce = list(setonce)
     listunion = list(setunion)
     listintersect = list(setintersect)
     listdiff = list(setdiff)
