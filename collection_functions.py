@@ -13,10 +13,10 @@ def list_duplicates(lst: list[object]) -> set[int]:
     n = 0
     for c in mylst1:
         if c in mylst1:
-            n = 1
             #if d==c:
             occurences.append(c)
             mylst3 = set(occurences)
+        n += 1
     return mylst3
     
 #mylist = [1, 2, 3, 1, 3]
