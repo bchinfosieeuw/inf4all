@@ -25,7 +25,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
 #mylist = [1, 2, 3, 1, 3, 2, 4, 2, 2]
 #print(list_duplicates(mylist))
 
-def mating_pairs(set1: set[object], set2: set[object]) -> set[tuple[object, object]]:
+def mating_pairs(: set[object], set2: set[object]) -> set[tuple[object, object]]:
     """
     Return only the list elements with occurence more than once.
     
