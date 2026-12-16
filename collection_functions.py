@@ -4,6 +4,7 @@ def list_duplicates() -> set[int]:
     {1, 3}
     """
     outlist = {}
+    
     return outlist
     
 mylist = {1, 2, 3, 1, 3}
