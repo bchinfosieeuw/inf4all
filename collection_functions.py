@@ -14,7 +14,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     #print(occurdiff)
     listonce = list(occurdiff)
     listunion = list(occurunion)
-    listonce = list(occurintersect)
+    listintersect = list(occurintersect)
     occurtwice = []
     return occurtwice
     
