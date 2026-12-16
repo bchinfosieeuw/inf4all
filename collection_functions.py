@@ -24,7 +24,6 @@ def list_duplicates(lst: list[object]) -> set[int]:
     occurtwice = []
     occurthrice = []
     lstDouble = [4, 6]
-    print(lstDouble)
     n = 0
     for i in range(len(lst)):
         for j in range(len(lstDouble)):
