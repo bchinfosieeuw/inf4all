@@ -6,8 +6,8 @@ def list_duplicates(lst: list[object]) -> set[int]:
     {1, 3}
     """
     setonce = set(lst)
-    setunion = set(set(lst) | occuronce)
-    occurintersect = set(set(lst) & occuronce)
+    setunion = set(set(lst) | setonce)
+    setintersect = set(set(lst) & occuronce)
     occurdiff = set(set(lst) - occuronce)
     print(occurunion)
     print(occurintersect)
