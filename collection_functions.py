@@ -6,5 +6,5 @@ def list_duplicates(lst: list[object]) -> set[int]:
     return set(lst)
     
 #mylist = [1, 2, 3, 1, 3]
-mylist = [1, 2, 3, 1, 3]
+mylist = [1, 2, 3, 1, 3, 2, 2, 2]
 print(list_duplicates(mylist))
