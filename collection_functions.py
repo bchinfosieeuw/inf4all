@@ -36,5 +36,5 @@ def mating_pairs(set1: set[object], set2: set[object]) -> set[tuple[object, obje
     {1, 2, 3}
     """
     myset = {}
-    t1 = 
+    t1 = ()
     return myset
