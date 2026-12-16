@@ -23,9 +23,9 @@ def list_duplicates(lst: list[object]) -> set[int]:
     #print(listdiff)
     occurtwice = []
     occurthrice = []
+    lst_elt[j]
     n = 0
     for i in range(len(lst)):
-        lst_elt[j]
         for j in range(len(lst_elt)):
             if lst[i]==lst_elt[j]:
                 n += 1
