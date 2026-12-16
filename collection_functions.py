@@ -17,7 +17,6 @@ def list_duplicates(lst: list[object]) -> set[int]:
             elif n > 0:
                 mylst3.append(c)
                 break
-        n = 0
     return mylst3
     
 #mylist = [1, 2, 3, 1, 3]
