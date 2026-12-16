@@ -2,7 +2,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     """
     Return only the list elements with occurence more than once.
     
-    >>> list_duplicates({1, 2, 3, 1, 3, 2, 4, 2, 2})
+    >>> list_duplicates({1, 2, 3, 1, 3})
     {1, 3}
     
     >>> list_duplicates({1, 2, 3, 1, 3, 2, 4, 2, 2})
