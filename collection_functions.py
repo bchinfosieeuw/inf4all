@@ -35,3 +35,4 @@ def mating_pairs(set1: set[object], set2: set[object]) -> set[tuple[object, obje
     >>> list_duplicates({1, 2, 3, 1, 3, 2, 4, 2, 2})
     {1, 2, 3}
     """
+    return myset
