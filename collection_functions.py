@@ -5,7 +5,6 @@ def list_duplicates(lst: list[object]) -> set[int]:
     >>> list_duplicates({1, 2, 3, 1, 3})
     {1, 3}
     """
-    occurences = []
     mylst1 = lst
     mylst2 = list(set(lst))
     mylst3 = []
