@@ -12,7 +12,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
         for d in lst:
             if c==d:
                 mylst2.remove(c)
-                break
+            break
     return mylst2
     
 #mylist = [1, 2, 3, 1, 3]
