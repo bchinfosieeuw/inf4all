@@ -14,7 +14,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
             if c==d:
                 mylst2.remove(c)
         n += 1
-    return occurences
+    return mylst2
     
 #mylist = [1, 2, 3, 1, 3]
 mylist = [1, 2, 3, 1, 3, 2, 4, 2, 2]
