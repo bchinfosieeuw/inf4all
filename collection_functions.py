@@ -34,8 +34,8 @@ def mating_pairs(male: set[object], female: set[object]) -> set[tuple[object, ob
     >>> mating_pairs({1, 2, 3, 1, 3})
     {1, 3}
     
-male = {55, 22}
-female = {33, 44}
+    >>> male = {55, 22}
+    >>> female = {33, 44}
     >>> mating_pairs({1, 2, 3, 1, 3, 2, 4, 2, 2})
     {1, 2, 3}
     """
