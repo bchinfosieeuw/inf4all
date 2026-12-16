@@ -28,7 +28,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     n = 0
     for i in range(len(lst)):
         for j in range(len(lst_elt)):
-            if lst[i]==lst_elt[j]:
+            if lst[i]==lstDouble[j]:
                 n += 1
     return occurthrice
     
