@@ -14,8 +14,8 @@ def list_duplicates(lst: list[object]) -> set[int]:
         if c not in mylst1:
             mylst3.append(c)
             n = 0
-        if n == 1:
-            mylst3.remove(c)
+        if n > 0:
+            mylst3.append(c)
         n += 1
     return mylst3
     
