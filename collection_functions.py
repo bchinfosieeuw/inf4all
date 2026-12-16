@@ -6,7 +6,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     {1, 3}
     """
     occuronce = set(lst)
-    occurtwice = set(set(lst) - occuronce)
+    occurdiff = set(set(lst) - occuronce)
     occurtwice = 
     return occurtwice
     
