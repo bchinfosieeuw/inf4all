@@ -1,6 +1,6 @@
 def list_duplicates(lst: list[object]) -> set[int]:
     """
-    Return only the 
+    Return only the list elements with occ
     >>> list_duplicates({1, 2, 3, 1, 3})
     {1, 3}
     """
