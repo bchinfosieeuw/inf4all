@@ -17,14 +17,14 @@ def list_duplicates(lst: list[object]) -> set[int]:
     listonce = list(setonce)
     listunion = list(setunion)
     listintersect = list(setintersect)
-    listdiff = list(setdiff)
+    listdiff1 = list(setdiff1)
     #print(listonce)
     #print(listunion)
     #print(listintersect)
     #print(listdiff)
     occurtwice = []
     occurthrice = []
-    lstDouble = listdiff
+    lstDouble = listdiff1
     n = 0
     for i in range(len(lst)):
         for j in range(len(lstDouble)):
