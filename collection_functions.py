@@ -60,5 +60,5 @@ def count_values(d: dict[str, int], key: str) -> int:
     """
     return d[key]
     
-
+mydic = {}
 print(count_values(mydic))
