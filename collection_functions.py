@@ -63,7 +63,7 @@ def count_values(d: dict[str, int]) -> int:
     2
     
     >>> count_values('red': 1, 'green': 1, 'blue': 2, 'yellow': 3)
-    2
+    3
     """
     n = 0
     m = 0
