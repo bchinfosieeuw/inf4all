@@ -55,7 +55,7 @@ def count_values(d: dict[str, int]) -> int:
     """
     >>> count_values('red': 1, 'green': 1, 'blue': 2)
     2
-    >>> count_values('red': 1, 'green': 1, 'blue': 2)
+    >>> count_values('red': 1, 'green': 1, 'blue': 2, 'blue': 2)
     2
     """
     n = 0
