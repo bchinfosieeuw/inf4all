@@ -27,7 +27,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
 
 def mating_pairs(male: set[object], female: set[object]) -> set[tuple[object, object]]:
     """
-    Return the pairs.
+    Return the pairs of rats to .
     
     >>> male = {11, 22}
     >>> female = {33, 44}
