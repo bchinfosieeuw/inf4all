@@ -59,7 +59,7 @@ def count_values(d: dict[str, int]) -> int:
     2
     """
     n = 0
-    for k in range(d:
+    for k in range(len(d)):
         if d[k]
     return n
     
