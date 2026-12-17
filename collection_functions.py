@@ -50,3 +50,12 @@ def mating_pairs(male: set[object], female: set[object]) -> set[tuple[object, ob
 #female = {33, 44}
 #print(mating_pairs(male, female))
 
+
+def get_value(d: dict[str, int], key: str) -> int:
+    """
+    >>> get_value({"x": 10, "y": 20}, "y")
+    20
+    >>> get_value({"x": 10, "y": 20}, "x")
+    10
+    """
+    return d[key]
