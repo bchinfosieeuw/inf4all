@@ -55,7 +55,7 @@ def count_values(d: dict[str, int]) -> int:
     """
     >>> count_values('red': 1, 'green': 1, 'blue': 2)
     20
-    >>> count_values({"x": 10, "y": 20}, "x")
+    >>> count_values('red': 1, 'green': 1, 'blue': 2)
     10
     """
     return d[key]
