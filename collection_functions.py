@@ -90,12 +90,10 @@ def minst_voorkomende(d: dict[str, int]) -> str:
     >>> minst_voorkomende('biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4)
     2
     """
-    n = 0
     min = 22
     for k in d:
         if min > d[k]:
             min = d[k]
-            n = min
     for key, value in d.items():
         if value==min:
             mystr = key
