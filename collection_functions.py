@@ -92,7 +92,7 @@ def minst_voorkomende(d: dict[str, int]) -> str:
     """
     max = 0
     for k in d:
-        if max > d[k]:
+        if max < d[k]:
             max = d[k]
     min = max
     print(max)
