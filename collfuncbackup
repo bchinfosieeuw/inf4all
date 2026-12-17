@@ -27,7 +27,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
 
 def mating_pairs(male: set[object], female: set[object]) -> set[tuple[object, object]]:
     """
-    Return only the list elements with occurence more than once.
+    Return a pair of rats selected for voortplanting.
     
     >>> male = {11, 22}
     >>> female = {33, 44}
@@ -49,4 +49,35 @@ def mating_pairs(male: set[object], female: set[object]) -> set[tuple[object, ob
 #male = {55, 22}
 #female = {33, 44}
 #print(mating_pairs(male, female))
+
+
+def count_values(d: dict[str, int]) -> int:
+    """
+    Return the number of unique values in a dictionary.
+    
+    >>> count_values('red': 1, 'green': 1, 'blue': 2)
+    2
+    
+    >>> count_values('red': 1, 'green': 1, 'blue': 2, 'yellow': 1)
+    2
+    
+    >>> count_values('red': 1, 'green': 1, 'blue': 2, 'yellow': 2)
+    2
+    
+    >>> count_values('red': 1, 'green': 1, 'blue': 2, 'yellow': 3)
+    3
+    """
+    n = 0
+    m = 0
+    for k in d:
+        if d[k]==m:
+            n += 1
+        m += 1
+    return n
+    
+#mydic = {'red': 1, 'green': 1, 'blue': 2}
+#mydic = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 1}
+#mydic = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}
+#mydic = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}
+#print(count_values(mydic))
 
