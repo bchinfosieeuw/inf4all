@@ -86,7 +86,7 @@ def count_values(d: dict[str, int]) -> int:
 def minst_voorkomende(d: dict[str, int]) -> int:
     """
     
-    
+    >>> minst_voorkomende(mydic)
     """
     min = 22
     for k in d:
