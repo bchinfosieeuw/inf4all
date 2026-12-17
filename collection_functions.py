@@ -63,6 +63,7 @@ def count_values(d: dict[str, int]) -> int:
     for k in d:
         if d[k]==m:
             n += 1
+        m += 1
     return n
     
 mydic = {'red': 1, 'green': 1, 'blue': 2}
