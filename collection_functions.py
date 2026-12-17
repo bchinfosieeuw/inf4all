@@ -93,6 +93,7 @@ def count_values(d: dict[str, int]) -> int:
     for k in d:
         if min < m:
             
+        m += 1
     return n
     
 mydic = {'biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4}
