@@ -53,7 +53,7 @@ def mating_pairs(male: set[object], female: set[object]) -> set[tuple[object, ob
 
 def count_values(d: dict[str, int]) -> int:
     """
-    >>> count_values({"x": 10, "y": 20}, "y")
+    >>> count_values('red': 1, 'green': 1, 'blue': 2)
     20
     >>> count_values({"x": 10, "y": 20}, "x")
     10
