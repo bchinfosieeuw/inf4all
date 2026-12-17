@@ -83,7 +83,7 @@ def count_values(d: dict[str, int]) -> int:
 
 
 
-def count_values(d: dict[str, int]) -> int:
+def minst_voorkomende(d: dict[str, int]) -> int:
     """
     
     
