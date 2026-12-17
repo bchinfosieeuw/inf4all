@@ -59,8 +59,9 @@ def count_values(d: dict[str, int]) -> int:
     2
     """
     n = 0
+    m = 0
     for k in range(len(d)):
-        if d[k]==:
+        if d[k]==m:
             n += 1
     return n
     
