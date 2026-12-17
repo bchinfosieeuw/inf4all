@@ -94,7 +94,8 @@ def minst_voorkomende(d: dict[str, int]) -> str:
     for k in d:
         if min > d[k]:
             min = d[k]
-    return d[min]
+            n = k
+    return d[n]
     
 mydic = {'biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4}
 print(minst_voorkomende(mydic))
