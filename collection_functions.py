@@ -92,7 +92,7 @@ def minst_voorkomende(d: dict[str, int]) -> int:
     min = 0
     for k in d:
         #print(d[k])
-        if min < d[k]:
+        if min > d[k]:
             min = d[k]
         n += 1
     return min
