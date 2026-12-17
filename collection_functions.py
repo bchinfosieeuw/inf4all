@@ -89,6 +89,8 @@ def count_values(d: dict[str, int]) -> int:
     
     """
     n = 0
+    for k in d:
+        
     return n
     
 mydic = {'biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4}
