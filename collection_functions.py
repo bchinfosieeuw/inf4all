@@ -59,7 +59,7 @@ def count_values(d: dict[str, int]) -> int:
     2
     """
     n = 0
-    for()
+    for 
     return d[key]
     
 mydic = {'red': 1, 'green': 1, 'blue': 2}
