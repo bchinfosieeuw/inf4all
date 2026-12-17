@@ -62,3 +62,4 @@ def count_values(d: dict[str, int]) -> int:
     
 mydic = {'red': 1, 'green': 1, 'blue': 2}
 print(count_values(mydic))
+
