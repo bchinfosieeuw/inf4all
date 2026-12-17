@@ -89,6 +89,7 @@ def count_values(d: dict[str, int]) -> int:
     
     """
     n = 0
+    m = 0
     min = len(d)
     for k in d:
         if min < m:
