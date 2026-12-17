@@ -59,3 +59,6 @@ def count_values(d: dict[str, int], key: str) -> int:
     10
     """
     return d[key]
+    
+
+#print(mating_pairs(male, female))
