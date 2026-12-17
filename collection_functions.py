@@ -61,4 +61,4 @@ def count_values(d: dict[str, int], key: str) -> int:
     return d[key]
     
 
-print(count_values(male, female))
+print(count_values(male))
