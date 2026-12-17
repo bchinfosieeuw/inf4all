@@ -104,5 +104,5 @@ def minst_voorkomende(d: dict[str, int]) -> str:
             mystr = key
     return mystr
     
-mydic = {'biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4}
+mydic = {'biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 12, 'porseleinzwam': 22, 'judasoor': 4}
 print(minst_voorkomende(mydic))
