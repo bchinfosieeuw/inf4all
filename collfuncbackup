@@ -81,3 +81,27 @@ def count_values(d: dict[str, int]) -> int:
 #mydic = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}
 #print(count_values(mydic))
 
+
+
+def minst_voorkomende(d: dict[str, int]) -> str:
+    """
+    Return the key with the minimal value.
+    
+    >>> minst_voorkomende('biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4)
+    2
+    """
+    max = 0
+    for k in d:
+        if max < d[k]:
+            max = d[k]
+    min = max
+    for k in d:
+        if min > d[k]:
+            min = d[k]
+    for key, value in d.items():
+        if value==min:
+            mystr = key
+    return mystr
+    
+#mydic = {'biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4}
+#print(minst_voorkomende(mydic))
