@@ -313,7 +313,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 #m = []
             else:
                 break
-            if lst[i]!=lst[t]:
+            if lst[i-1]!=lst[t]:
                 break
     return mydict
     
