@@ -88,7 +88,8 @@ def minst_voorkomende(d: dict[str, int]) -> str:
     """
     Return the key with the minimal value.
     
-    >>> minst_voorkomende('biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4)
+    >>> minst_voorkomende('biefstukzwam': 5, 'gewone oesterzwam': 12, 
+    'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4)
     2
     """
     max = 0
