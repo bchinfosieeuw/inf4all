@@ -175,10 +175,12 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     """
     Return a dictionary with keys and values present in both dictionaries.
     
-    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}, {'red': 1, 'green': 0, 'blue': 2, 'yellow': 3})
+    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}, 
+    {'red': 1, 'green': 0, 'blue': 2, 'yellow': 3})
     {'red': 1, 'blue': 2}
     
-    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}, {'red': 4, 'green': 5, 'blue': 6, 'yellow': 6})
+    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}, 
+    {'red': 4, 'green': 5, 'blue': 6, 'yellow': 6})
     {}
     
     >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}, {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
