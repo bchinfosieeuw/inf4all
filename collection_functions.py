@@ -123,7 +123,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     #print(mylst4)
     for key in mylst1:
         #print(d.get(key, 0))
-        if key in mylst3:
+        if key not in mylst3:
             mylst3[key] = n
         if key in mylst3:
             n += 1
