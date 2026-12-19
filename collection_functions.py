@@ -215,7 +215,8 @@ def get_valuable_letters(n: int) -> int:
     'k': 3, 'l': 3, 'm': 3, 'n': 1, 'o': 1, 'p': 3, 'q': 10, 'r': 2, 's': 2, 't': 2,
     'u': 4, 'v': 4, 'w': 5, 'x': 8, 'y': 8, 'z': 4}
     for i in range(len(scrabble_points)):
-        m += 1
+        if :
+            m += 1
     return m
 
 print(get_valuable_letters(10))
