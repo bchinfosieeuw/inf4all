@@ -310,7 +310,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         for j in range(len(k)):
             #print(lst[i])
             #print(lst[j])
-            if k[i]==k[j]:
+            if k[i]!=k[j]:
+                m = []
     return mydict
     
 print(emmeren([[1,2,3], [3,4], [4,5]]))
