@@ -127,6 +127,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
         if key in d and d.get(key, 0)==count:
             mylst3[key] = 2
             count = 1
+            n += 1
         elif key in d:
             mylst3[key] = count
             count += 1
@@ -134,7 +135,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     ##mylst2 = set(mylst3)
     for myk in mylst3:
         if mylst3.get(myk, 0) > 1:
-            n += 1
+            pass#n += 1
     return n
     
 mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}
