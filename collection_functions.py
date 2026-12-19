@@ -120,6 +120,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     mylst1 = d
     mylst3 = {}
     mylst4 = {}
+    mylst
     #print(mylst4)
     for key in d:
         #print(d.get(key, 0))
