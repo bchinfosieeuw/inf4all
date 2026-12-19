@@ -132,8 +132,8 @@ def tel_dubbele(d: dict[str, int]) -> int:
             count += 1
     print(mylst4)
     ##mylst2 = set(mylst3)
-    for myk in mylst3:
-        if mylst3.get(myk, 0) > 1:
+    for myk in mylst4:
+        if mylst4.get(myk, 0) > 1:
             n += 1
     return n
     
