@@ -315,6 +315,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 pass
             else:
                 break
+            n = []
         mydict[k[i]] = n
     return mydict
     
