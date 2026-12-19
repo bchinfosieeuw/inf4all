@@ -294,7 +294,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     mydikki = {}
     k = []
     m = []
-    j = 0
+    h = 0
     for l in lst:
         k.append(len(l))
     print(k)
