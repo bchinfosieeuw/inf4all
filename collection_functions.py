@@ -119,7 +119,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     n = 0
     mylst1 = d
     mylst3 = {}
-    mylst4 = list(set(mylst1))
+    mylst4 = {}
     #print(mylst4)
     for key in d:
         #print(d.get(key, 0))
