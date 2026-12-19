@@ -200,6 +200,7 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
 def get_valuable_letters(n: int) -> int:
     
     
+    return d3
 
 scrabble_points = {
 'a': 1, 'b': 3, 'c': 5, 'd': 2, 'e': 1, 'f': 4, 'g': 3, 'h': 4, 'i': 2, 'j': 4,
