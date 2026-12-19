@@ -292,20 +292,18 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     """
     mydict = {}
     k = []
-    i = 0
     j = 0
     for l in lst:
-        for y in lst:
+        for i in range(len(l)):
             j += 1
             if i!=len(l):
                 k.append(l)
                 break
-            else:
-                y+=1
         #print(k)
         #print(j)
         if len(l)!=j:
             mydict[len(l)] = k
+        if i==j-1:
             k = []
     return mydict
     
