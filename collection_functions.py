@@ -139,7 +139,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
 
 def is_normal(d: dict[str, int]) -> bool:
     """
-    Return the number of values in the dictionary that occur more than once.
+    Returns.
     
     >>> is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0})
     True
