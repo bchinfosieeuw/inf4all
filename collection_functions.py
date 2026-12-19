@@ -201,7 +201,6 @@ def get_valuable_letters(n: int) -> int:
     """
     """
     
-    
     return m
 
 scrabble_points = {
