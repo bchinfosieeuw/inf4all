@@ -193,4 +193,7 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
         mybool = False
     return mybool
     
+#mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}
+#mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}
+#mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}
 #print(dict_intersect({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0}))
