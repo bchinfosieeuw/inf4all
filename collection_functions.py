@@ -188,10 +188,6 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     for key in d1:
         for key in d2:
             sum += d.get(key, 0)
-    if sum==1.0:
-        mybool = True
-    else:
-        mybool = False
     return mybool
     
 mylist1 = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}#{'red': 1, 'blue': 2}
