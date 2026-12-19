@@ -131,7 +131,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     ##mylst2 = set(mylst3)
     for myk in mylst4:
         if mylst4.get(myk, 0) > 1:
-            n += 1
+            pass#n += 1
     return n
     
 mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}
