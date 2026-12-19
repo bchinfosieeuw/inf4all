@@ -128,7 +128,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
         if key in d and d[key]==1:
             mylst5.append(count)
             count += 1
-        elif key in d and d[key]==1:
+        elif key in d and d[key]==0:
             mylst3[key] = 1
     print(mylst5)
     mylst2 = {}
