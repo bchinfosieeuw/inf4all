@@ -165,4 +165,4 @@ def is_normal(d: dict[str, int]) -> bool:
 #print(is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0}))
 #print(is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0, 'E': 0.1}))
 #print(is_normal({'A': 1}))
-print(is_normal({'A': 0.8}))
+#print(is_normal({'A': 0.8}))
