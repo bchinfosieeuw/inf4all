@@ -228,7 +228,7 @@ def get_valuable_letters(n: int) -> int:
 
 def add_last(lst: list[int]) -> dict[str, int]:
     """
-    Return a dictionary with the length of a sublist as key, and 
+    Return a dictionary with the length of a sublist as key, and as value.
     
     """
     
