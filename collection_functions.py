@@ -155,3 +155,5 @@ def is_normal(d: dict[str, int]) -> bool:
     """
     mybool
     return mybool
+    
+is_normal()
