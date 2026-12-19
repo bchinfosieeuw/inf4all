@@ -227,5 +227,7 @@ def get_valuable_letters(n: int) -> int:
 
 
 def add_last(lst: list[int]) -> dict[str, int]:
+    """
+    """
     
     return mydict
