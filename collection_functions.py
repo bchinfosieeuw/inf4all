@@ -300,7 +300,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     for l in lst:
         k.append(len(l))
     for i in range(len(lst)):
-                j = i
+        j = i
         for j in range(j, len(lst)):
             if lst[i]==lst[j]:
                 m.append(lst[i])
