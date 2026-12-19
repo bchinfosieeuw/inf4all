@@ -244,7 +244,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             else:
                 j = i
         #if len(l)==len(k):
-        if len(l)!=j:
+        if len(l)!=len(k):
             mydict[len(l)] = k
         else:
             k = []
