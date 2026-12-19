@@ -300,12 +300,11 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     for l in lst:
         k.append(len(l))
     for i in range(len(lst)):
-        for j in range(i, len(lst)):
-            if lst[i]!=lst[j]:
-                m.append(lst[i])
-            else:
-                m = []
-                break
+        if lst[i]!=lst[j]:
+            m.append(lst[i])
+        else:
+            m = []
+            break
     mydict[k[i]] = m
     return mydict
     
