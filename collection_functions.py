@@ -305,7 +305,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             #print("jj", j)
             if lst[i]==lst[j]:
                 m.append(lst[i])
-                n.append(m)
+                n.append(lst[i])
                 m = []
             else:
                 #n.append(m)
