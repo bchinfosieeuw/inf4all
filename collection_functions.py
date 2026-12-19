@@ -141,7 +141,7 @@ def is_normal(d: dict[str, int]) -> bool:
     """
     Return the number of values in the dictionary that occur more than once.
     
-    >>> is_normal({'red': 1, 'green': 1, 'blue': 2, 'yellow': 2})
+    >>> is_normal({'A': 1, 'green': 1, 'blue': 2, 'yellow': 2})
     True
     
     >>> is_normal({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3})
