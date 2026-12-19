@@ -300,7 +300,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     n = 0
     for l in lst:
         k.append(len(l))
-    myk = list(set(k))
     for i in range(len(lst)):
         #print(i)
         #print("k", k[i])
