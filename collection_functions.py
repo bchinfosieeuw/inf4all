@@ -238,7 +238,8 @@ def get_valuable_letters(n: int) -> int:
 
 def emmeren(lst: list[int]) -> dict[str, int]:
     """
-    Return a dictionary with the length of a sublist as key, and the list of the sublists as value.
+    Return a dictionary with the length of a sublist as key, and the list of 
+    the sublists as value.
     
     >>> emmeren([[1,2,3], [3,4], [4,5]])
     {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
