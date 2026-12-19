@@ -303,7 +303,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     for i in range(len(lst)):
         #print(i)
         #print("k", k[i])
-        for j in range(k[i])
+        for j in range(k[i]):
+            print(j)
         #mydict[k[i]] = m
     print(p)
     return mydict
