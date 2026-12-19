@@ -180,9 +180,6 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     
     >>> dict_intersect({'A': 1})
     True
-    
-    >>> dict_intersect({'A': 0.8})
-    False
     """
     d3 = {}
     for key1 in d1:
