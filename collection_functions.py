@@ -156,6 +156,10 @@ def is_normal(d: dict[str, int]) -> bool:
     sum = 0
     for key in d:
         sum += d.get(key, 0)
+    if sum==1.0:
+        mybool = True
+    else:
+        mybool = False
     return mybool
     
 print(is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0}))
