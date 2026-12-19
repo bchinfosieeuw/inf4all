@@ -117,7 +117,6 @@ def tel_dubbele(d: dict[str, int]) -> int:
     1
     """
     n = 0
-    mylst1 = d
     mylst3 = {}
     count = 1
     for key in d:
