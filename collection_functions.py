@@ -299,7 +299,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     for n in k:
         #for i in k:
         if n==2:
-            m.append(lst[i])
+            m.append(lst[n])
         mydict[n] = m
     return mydict
     
