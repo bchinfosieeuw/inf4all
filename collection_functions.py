@@ -201,7 +201,9 @@ def get_valuable_letters(n: int) -> int:
     """
     Return the number of letters from the Scrabble alphabet with a value of at least n.
     
-    >>> get_valuable_letters
+    >>> get_valuable_letters(10)
+    d1
+    
     """
     
     return m
