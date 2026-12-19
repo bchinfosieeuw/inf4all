@@ -187,7 +187,7 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     d3 = {}
     for key1 in d1:
         for key2 in d2:
-            if key1==key2 and d2.get(key2, 0)==d2.get(key2, 0)
+            if key1==key2 and d1.get(key1, 0)==d2.get(key2, 0)
                 d3[key2] = d2.get(key2, 0)
     return d3
     
