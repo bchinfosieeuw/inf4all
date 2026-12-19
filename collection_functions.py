@@ -305,7 +305,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             #print("jj", j)
             #if lst[i]==lst[j]:
         m.append(lst[i])
-        if lst[i]==0:
+        if lst[i]!=0:
             mydict[k[i]] = m#m.append(lst[i])
             #else:
             #    break
