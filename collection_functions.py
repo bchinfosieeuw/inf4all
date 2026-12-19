@@ -106,7 +106,7 @@ def minst_voorkomende(d: dict[str, int]) -> str:
 #mydic = {'biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4}
 #print(minst_voorkomende(mydic))
 
-def tel_dubbele(lst: list[object]) -> int:
+def tel_dubbele(d: dict[str, int]) -> int:
     """
     Return the number of values in the dictionary that occur more than once.
     
