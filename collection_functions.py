@@ -191,10 +191,10 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
                 d3[key2] = d2.get(key2, 0)
     return d3
     
-mylist1 = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}#{'red': 1, 'blue': 2}
-mylist2 = {'red': 1, 'green': 0, 'blue': 2, 'yellow': 3}
-#mylist1 = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}#{}
-#mylist2 = {'red': 4, 'green': 5, 'blue': 6, 'yellow': 6}
+#mylist1 = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}#{'red': 1, 'blue': 2}
+#mylist2 = {'red': 1, 'green': 0, 'blue': 2, 'yellow': 3}
+mylist1 = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}#{}
+mylist2 = {'red': 4, 'green': 5, 'blue': 6, 'yellow': 6}
 #mylist1 = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}#all
 #mylist2 = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}
 print(dict_intersect(mylist1, mylist2))
