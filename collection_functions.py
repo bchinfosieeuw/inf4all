@@ -222,4 +222,4 @@ def get_valuable_letters(n: int) -> int:
 
 print(get_valuable_letters(10))
 print(get_valuable_letters(1))
-print(get_valuable_letters(10))
+print(get_valuable_letters(5))
