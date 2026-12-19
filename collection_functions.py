@@ -154,7 +154,7 @@ def is_normal(d: dict[str, int]) -> bool:
     False
     """
     for key in d:
-        
+        d.get(key, 0)
     return mybool
     
 print(is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0}))
