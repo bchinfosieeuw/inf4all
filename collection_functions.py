@@ -297,12 +297,13 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         k.append(len(l))
     for i in range(len(lst)):
         for j in range(len(lst)):
-            if k[j]==j:#lst[i]==lst[j]:
+            if k[j]==i:#lst[i]==lst[j]:
                 m.append(lst[i])
                 for h in range(len(lst)):
                     mydict[k[h]] = m
             else:
-                j=i#break
+                #j=i#
+                break
         if lst[i]==lst[j]:
             pass#m = []
     return mydict
