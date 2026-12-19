@@ -149,6 +149,9 @@ def is_normal(d: dict[str, int]) -> bool:
     
     >>> is_normal({'A': 1})
     True
+    
+    >>> is_normal({'A': 1})
+    False
     """
     mybool
     return mybool
