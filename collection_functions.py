@@ -303,13 +303,13 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         #print("i", i)
         for j in range(i, len(lst)):
             #print("jj", j)
-            if i!=j:
+            if i==j:
                 m.append(lst[i])
             else:
                 break
         mydict[k[i]] = m
         for t in range(len(lst)):
-            if i!=t:
+            if i==t:
                 m = []
             else:
                 break
