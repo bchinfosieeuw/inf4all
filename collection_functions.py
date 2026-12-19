@@ -303,7 +303,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                     h=j
                     mydict[k[h]] = m
             else:
-                j=i#break
+                j=0#break
         if lst[i]==lst[j]:
             pass#m = []
     return mydict
