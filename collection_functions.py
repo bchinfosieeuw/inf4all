@@ -307,7 +307,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             else:
                 break
         mydict[k[i]] = m
-        for j in range(len(k)):
+        for t in range(len(k)):
             #print(lst[i])
             #print(lst[j])
             if k[i]==k[j]:
