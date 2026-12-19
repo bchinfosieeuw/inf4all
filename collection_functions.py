@@ -208,7 +208,7 @@ def get_valuable_letters(n: int) -> int:
     26
     
     >>> get_valuable_letters(5)
-    ...
+    5
     """
     scrabble_points = {
     'a': 1, 'b': 3, 'c': 5, 'd': 2, 'e': 1, 'f': 4, 'g': 3, 'h': 4, 'i': 2, 'j': 4,
