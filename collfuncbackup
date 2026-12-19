@@ -135,3 +135,33 @@ def tel_dubbele(d: dict[str, int]) -> int:
 #mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}
 #mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}
 #print(tel_dubbele(mylist))
+
+def is_normal(d: dict[str, int]) -> bool:
+    """
+    Return the number of values in the dictionary that occur more than once.
+    
+    >>> is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0})
+    True
+    
+    >>> is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0, 'E': 0.1})
+    False
+    
+    >>> is_normal({'A': 1})
+    True
+    
+    >>> is_normal({'A': 0.8})
+    False
+    """
+    sum = 0
+    for key in d:
+        sum += d.get(key, 0)
+    if sum==1.0:
+        mybool = True
+    else:
+        mybool = False
+    return mybool
+    
+#print(is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0}))
+#print(is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0, 'E': 0.1}))
+#print(is_normal({'A': 1}))
+#print(is_normal({'A': 0.8}))
