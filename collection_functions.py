@@ -126,7 +126,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
         if key in d:
             mylst3[key] = 1
         if key in d:
-            
+            mylst3[key] = 1
     #print(mylst4)
     ##mylst2 = set(mylst3)
     return len(mylst3)
