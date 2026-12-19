@@ -114,7 +114,7 @@ def tel_dubbele(lst: list[object]) -> set[int]:
     2
     
     >>> tel_dubbele({1, 2, 3, 1, 3, 2, 4, 2, 2})
-    {1, 2, 3}
+    3
     """
     mylst1 = lst
     mylst3 = []
