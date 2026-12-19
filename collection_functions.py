@@ -131,4 +131,4 @@ def tel_dubbele(lst: list[object]) -> set[int]:
     
 #mylist = [1, 2, 3, 1, 3]
 #mylist = [1, 2, 3, 1, 3, 2, 4, 2, 2]
-#print(list_duplicates(mylist))
+#print(tel_dubbele(mylist))
