@@ -150,7 +150,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     2
     
     >>> tel_dubbele({'red': 1})
-    2
+    0
     """
     n = 0
     mylst = {}
