@@ -236,14 +236,14 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     mydict = {}
     k = []
     for l in lst:
-        if len(l)==len(k):
-            k = []
-        mydict[len(l)] = k
         for i in range(len(l)):
             if i!=len(l):
                 k.append(l)
                 break
         #if len(l)==len(k):
+        mydict[len(l)] = k
+        if len(l)==len(k):
+            k = []
     return mydict
     
 print(emmeren([[1,2,3], [3,4], [4,5]]))
