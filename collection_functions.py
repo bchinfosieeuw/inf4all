@@ -304,13 +304,13 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         for j in range(i, len(lst)):
             #print("lst[i]", lst[i])
             #print("lst[j]", lst[j])
-            if lst[i]==lst[j] and i==j:#len(lst[i])==len(lst[j]):
+            if lst[i]==lst[j] and i!=j:#len(lst[i])==len(lst[j]):
                 m.append(lst[i])
             else:
                 break
         mydict[k[i]] = m
         for t in range(len(lst)):
-            if lst[i]==lst[t] and i==t:#len(lst[i])==len(lst[t]):
+            if lst[i]==lst[t] and i!=t:#len(lst[i])==len(lst[t]):
                 m = []
             else:
                 break
