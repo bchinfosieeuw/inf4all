@@ -304,10 +304,10 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         for j in range(i, len(lst)):
             #print("jj", j)
             if lst[i]==lst[j]:
-                m.append(lst[i])
+                mydict[k[i]] = m#m.append(lst[i])
             else:
                 break
-        mydict[k[i]] = m
+        #mydict[k[i]] = m
         #for t in range(len(lst)):
         #    if lst[i]==lst[t]:
         #        m = []
