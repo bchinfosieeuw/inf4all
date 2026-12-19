@@ -300,6 +300,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     #print(k)
     for p in range(len(k)):
         mydikki[len(l)] = k[p]
+    print
     for n in range(len(k)):
         if k[n]!=n:#print("my")
             m.append(n)
