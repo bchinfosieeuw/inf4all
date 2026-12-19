@@ -185,7 +185,7 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     False
     """
     sum = 0
-    for key in d:
+    for key in d1:
         sum += d.get(key, 0)
     if sum==1.0:
         mybool = True
