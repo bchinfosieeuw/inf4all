@@ -153,6 +153,7 @@ def is_normal(d: dict[str, int]) -> bool:
     >>> is_normal({'A': 0.8})
     False
     """
+    sum = 0
     for key in d:
         d.get(key, 0)
     return mybool
