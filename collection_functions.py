@@ -241,7 +241,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 k.append(l)
                 break
         #if len(l)==len(k):
-        if len(l)==len(k)+2:
+        if len(l)==len(k)+1:
             mydict[len(l)] = k
         else:
             k = []
