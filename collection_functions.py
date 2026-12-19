@@ -120,22 +120,19 @@ def tel_dubbele(d: dict[str, int]) -> int:
     mylst1 = d
     mylst3 = {}
     mylst4 = {}
-    mylst5 = []
-    count = 0
     #print(mylst4)
     for key in d:
         #print(d.get(key, 0))
-        if key in d and d[key]==1:
-            mylst5.append(count)
-            count += 1
-        elif key in d and d[key]==0:
+        if key in d and d.get(key, 0)==1:
+            mylst4[key] = 2
+        elif key in d:
             mylst3[key] = 1
-    print(mylst3)
-    mylst2 = {}
-    #for myk in mylst5:
-    #    if mylst5.get(myk, 0) ==2:
-    #        n += 1
-    return len(mylst5)
+    print(mylst4)
+    ##mylst2 = set(mylst3)
+    for myk in mylst4:
+        if mylst4.get(myk, 0) > 1:
+            n += 1
+    return n
     
 mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}
 #mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}
