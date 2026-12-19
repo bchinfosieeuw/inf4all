@@ -312,6 +312,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 break
         for t in range(len(lst)):
             if lst[i]==lst[t]:
+                pass
             else:
                 break
         mydict[k[i]] = n
