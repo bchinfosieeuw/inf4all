@@ -172,16 +172,16 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     """
     Return the number of values in the dictionary that occur more than once.
     
-    >>> is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0})
+    >>> dict_intersect({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0})
     True
     
-    >>> is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0, 'E': 0.1})
+    >>> dict_intersect({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0, 'E': 0.1})
     False
     
-    >>> is_normal({'A': 1})
+    >>> dict_intersect({'A': 1})
     True
     
-    >>> is_normal({'A': 0.8})
+    >>> dict_intersect({'A': 0.8})
     False
     """
     sum = 0
@@ -193,4 +193,4 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
         mybool = False
     return mybool
     
-#print(is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0}))
+#print(dict_intersect({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0}))
