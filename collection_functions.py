@@ -137,4 +137,4 @@ def tel_dubbele(d: dict[str, int]) -> int:
 #print(tel_dubbele(mylist))
 
 
-def is_normal(d: dict[str, int]) -> int:
+def is_normal(d: dict[str, int]) -> :
