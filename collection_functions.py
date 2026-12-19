@@ -304,6 +304,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 m.append(lst[i])#print("my")
             else:
                 break
+        h+=1
         mydict[k[i]] = m
     return mydict
     
