@@ -242,7 +242,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 k.append(l)
                 break
             else:
-        mydict[len(l)] = k
+                mydict[len(l)] = k
     return mydict
     
 print(emmeren([[1,2,3], [3,4], [4,5]]))
