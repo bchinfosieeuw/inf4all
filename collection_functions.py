@@ -195,3 +195,10 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
 #mylist1 = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}#all
 #mylist2 = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}
 #print(dict_intersect(mylist1, mylist2))
+
+
+
+scrabble_points = {
+'a': 1, 'b': 3, 'c': 5, 'd': 2, 'e': 1, 'f': 4, 'g': 3, 'h': 4, 'i': 2, 'j': 4,
+'k': 3, 'l': 3, 'm': 3, 'n': 1, 'o': 1, 'p': 3, 'q': 10, 'r': 2, 's': 2, 't': 2,
+'u': 4, 'v': 4, 'w': 5, 'x': 8, 'y': 8, 'z': 4}
