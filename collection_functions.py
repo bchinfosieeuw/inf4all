@@ -230,9 +230,10 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     """
     Return a dictionary with the length of a sublist as key, and the list of the sublists as value.
     
-    >>> emmeren()
+    >>> emmeren([[1,2,3], [3,4], [4,5]])
+    
     """
     
     return mydict
     
-print(emmeren())
+print(emmeren([[1,2,3], [3,4], [4,5]]))
