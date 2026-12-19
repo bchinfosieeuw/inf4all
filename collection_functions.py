@@ -303,7 +303,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             else:
                 m = []
         mydict[n] = m
-    #print(k)
     return mydict
     
 print(emmeren([[1,2,3], [3,4], [4,5]]))
