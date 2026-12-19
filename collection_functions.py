@@ -144,7 +144,7 @@ def is_normal(d: dict[str, int]) -> bool:
     >>> is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0})
     True
     
-    >>> is_normal({'A': 1, 'B': 1, 'C': 2, 'D': 3, 'E': 3})
+    >>> is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0})
     False
     
     >>> is_normal({'A': 1})
