@@ -156,7 +156,7 @@ def is_normal(d: dict[str, int]) -> bool:
     mybool
     return mybool
     
-print(is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0})
+print(is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0}))
 #is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0, 'E': 0.1})
 #is_normal({'A': 1})
 #is_normal({'A': 0.8})
