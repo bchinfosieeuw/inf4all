@@ -220,7 +220,7 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     
     >>> dict_intersect({'red': 1, 'green': 2, 'blue': 3, 'yellow': 4}, 
     {'red': 1, 'green': 2, 'blue': 3, 'yellow': 4})
-    {'red': 1, 'blue': 2}
+    {'red': 1, 'green': 2, 'blue': 3, 'yellow': 4}
     """
     d3 = {}
     for key1 in d1:
