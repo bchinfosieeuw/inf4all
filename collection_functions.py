@@ -129,7 +129,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
             mylst4[key] = 2
     #print(mylst4)
     ##mylst2 = set(mylst3)
-    return len(mylst3)
+    return len(mylst4)
     
 mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}
 #mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}
