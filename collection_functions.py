@@ -124,7 +124,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     for key in mylst1:
         #print(d.get(key, 0))
         if key not in mylst4:
-            d[key] = count
+            d[key] = 3
         if key in mylst4:
             mylst4.remove(key)
     #print(mylst4)
