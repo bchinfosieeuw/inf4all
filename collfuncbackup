@@ -247,3 +247,47 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     return mydict
     
 print(emmeren([[1,2,3], [3,4], [4,5]]))
+
+
+
+def emmeren(lst: list[int]) -> dict[str, int]:
+    """
+    Return a dictionary with the length of a sublist as key, and the list of 
+    the sublists as value.
+    
+    >>> emmeren([[1,2,3], [3,4], [4,5]])
+    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
+    
+    >>> emmeren([[1,2,3,4], [3,4], [4,5]])
+    {3: [[1, 2, 3, 4]], 2: [[3, 4], [4, 5]]}
+    
+    >>> emmeren([[1,2,3], [3,4], [4,5], [6,7]])
+    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
+    
+    >>> emmeren([[1,2,3]])
+    {3: [[1, 2, 3]]}
+    """
+    mydict = {}
+    k = []
+    m = []
+    for l in lst:
+        k.append(len(l))
+    for i in range(len(lst)):
+        for j in range(i, len(lst)):
+            if lst[i]==lst[j]:
+                m.append(lst[i])
+            else:
+                break
+        mydict[k[i]] = m
+        for t in range(len(lst)):
+            if lst[i]==lst[t]:
+                m = []
+            else:
+                break
+    return mydict
+    
+print(emmeren([[1,2,3], [3,4], [4,5]]))
+print(emmeren([[1,2,3,4], [3,4], [4,5]]))
+print(emmeren([[1,2,3], [3,4], [4,5], [6,7]]))
+print(emmeren([[1,2,3], [3,4], [4,5], [1,4,3], [6,7]]))
+print(emmeren([[1,2,3]]))
