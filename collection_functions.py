@@ -295,10 +295,10 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     j = 0
     for l in lst:
         for i in range(len(l)):
+            j += 1
             if i!=len(l):
                 k.append(l)
                 break
-            j += 1
         #print(k)
         #print(j)
         if len(l)!=j:
