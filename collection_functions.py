@@ -108,7 +108,7 @@ def minst_voorkomende(d: dict[str, int]) -> str:
 
 def tel_dubbele(lst: list[object]) -> set[int]:
     """
-    Return only the list elements with occurence more than once.
+    Return the number of values that occur more than .
     
     >>> tel_dubbele({1, 2, 3, 1, 3})
     {1, 3}
