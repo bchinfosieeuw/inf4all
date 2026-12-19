@@ -120,7 +120,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     mylst3 = []
     mylst4 = list(set(mylst1))
     #print(mylst4)
-    for c in mylst1:
+    for c in d:
         if c not in mylst4:
             mylst3.append(c)
         if c in mylst4:
