@@ -206,6 +206,7 @@ def get_valuable_letters(n: int) -> int:
     
     >>> get_valuable_letters(10)
     1
+    
     >>> get_valuable_letters(10)
     1
     """
