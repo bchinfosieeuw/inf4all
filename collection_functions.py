@@ -299,7 +299,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     print(k)
     for n in len(k):
         if len(k[n])
-        pass
+            pass
         #mydict[n] = m
     return mydict
     
