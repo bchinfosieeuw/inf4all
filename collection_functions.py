@@ -128,6 +128,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
             mylst4[key] = 2
         elif key in d:
             mylst3[key] = count
+            count += 1
     print(mylst4)
     ##mylst2 = set(mylst3)
     for myk in mylst3:
