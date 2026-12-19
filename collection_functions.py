@@ -149,7 +149,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     >>> tel_dubbele({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
     2
     
-    >>> tel_dubbele({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
+    >>> tel_dubbele({'red': 1})
     2
     """
     n = 0
