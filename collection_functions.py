@@ -310,7 +310,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         for t in range(len(lst)):
             if lst[i]!=lst[t]:
                 mydict[k[i-1]] = m
-                m.remove(0)
+                m.remove(1)
                 #m = []
             else:
                 break
