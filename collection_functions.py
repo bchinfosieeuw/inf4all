@@ -138,3 +138,4 @@ def tel_dubbele(d: dict[str, int]) -> int:
 
 
 def is_normal(d: dict[str, int]) -> bool:
+    return n-1
