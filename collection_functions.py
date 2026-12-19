@@ -299,8 +299,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     #print(k)
     for i in range(len(lst)):
         for j in range(i, len(lst)):
-            #print(lst[i])
-            #print(lst[j])
             if lst[i]==lst[j]:
                 m.append(lst[i])
             else:
