@@ -117,7 +117,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     1
     """
     n = 0
-    mylst1 = lst
+    mylst1 = d
     mylst3 = []
     mylst4 = list(set(mylst1))
     #print(mylst4)
