@@ -246,9 +246,9 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         print(j)
         if len(l)==j:
             mydict[len(l)] = k
+            j = 0
         else:
             k = []
-            j = 0
     return mydict
     
 print(emmeren([[1,2,3], [3,4], [4,5]]))
