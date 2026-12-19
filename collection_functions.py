@@ -289,6 +289,9 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     
     >>> emmeren([[1,2,3]])
     {3: [[1, 2, 3]]}
+    
+    >>> emmeren([[1,2,3]])
+    {3: [[1, 2, 3]]}
     """
     mydict = {}
     k = []
