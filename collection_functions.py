@@ -301,7 +301,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 break
         #print(k)
         print(j)
-        if len(l)<=j:
+        if len(l)>=j:
             mydict[len(l)] = k
             k = []
     return mydict
