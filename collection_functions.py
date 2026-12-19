@@ -298,7 +298,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     for i in range(len(lst)):
         for i in range(len(lst)):
             if(i==k[i]):
-            print(i)
+                print(i)
     print(m)
     return mydict
     
