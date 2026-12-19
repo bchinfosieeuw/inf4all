@@ -185,8 +185,8 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     False
     """
     d3 = {}
-    for key in d1:
-        for key in d2:
+    for key1 in d1:
+        for key2 in d2:
             d3[key] = d2.get(key, 0)
     return d3
     
