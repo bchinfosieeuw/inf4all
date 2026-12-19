@@ -120,7 +120,6 @@ def tel_dubbele(d: dict[str, int]) -> int:
     mylst1 = d
     mylst3 = {}
     mylst4 = {}
-    mylst2 = {}
     #print(mylst4)
     for key in d:
         #print(d.get(key, 0))
@@ -129,6 +128,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
         elif key in d:
             mylst3[key] = 1
     print(mylst4)
+    mylst2 = {}
     for myk in mylst4:
         if mylst4.get(myk, 0) > 1:
             n += 1
