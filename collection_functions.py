@@ -130,7 +130,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     print(mylst4)
     mylst2 = {}
     for myk in mylst4:
-        if mylst4.get(myk, 0) > 1:
+        if mylst4.get(myk, 0) ==2:
             n += 1
     return n
     
