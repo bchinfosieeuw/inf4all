@@ -153,7 +153,7 @@ def is_normal(d: dict[str, int]) -> bool:
     >>> is_normal({'A': 0.8})
     False
     """
-    mybool = False
+    
     return mybool
     
 print(is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0}))
