@@ -236,7 +236,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     mydict = {}
     mykey = 0
     for l in lst:
-        mydict[l] = len(l)
+        mydict["h"] = len(l)
     return mydict
     
 print(emmeren([[1,2,3], [3,4], [4,5]]))
