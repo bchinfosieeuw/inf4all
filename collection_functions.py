@@ -136,5 +136,5 @@ def tel_dubbele(d: dict[str, int]) -> int:
     
 mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}
 mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}
-mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': }
+mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}
 print(tel_dubbele(mylist))
