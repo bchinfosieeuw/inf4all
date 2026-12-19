@@ -168,4 +168,4 @@ def is_normal(d: dict[str, int]) -> bool:
 #print(is_normal({'A': 0.8}))
 
 
-def dict_intersect(d: dict[str, int]) -> bool:
+def dict_intersect(d: dict[str, int], d: dict[str, int]) -> bool:
