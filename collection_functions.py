@@ -124,7 +124,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
             count = 1
             n += 1
         elif key in d:
-            mylst3[key] = count
+            mylst[key] = count
             count += 1
     return n-1
     
