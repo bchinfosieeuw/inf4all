@@ -184,7 +184,7 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     >>> dict_intersect({'A': 0.8})
     False
     """
-    sum = 0
+    d3 = 0
     for key in d1:
         for key in d2:
             sum += d.get(key, 0)
