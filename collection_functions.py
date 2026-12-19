@@ -116,7 +116,6 @@ def tel_dubbele(d: dict[str, int]) -> int:
     >>> tel_dubbele({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3})
     1
     """
-    mylst1 = lst
     mylst3 = []
     mylst4 = list(set(mylst1))
     #print(mylst4)
