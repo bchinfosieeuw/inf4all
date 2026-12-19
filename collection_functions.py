@@ -124,16 +124,16 @@ def tel_dubbele(d: dict[str, int]) -> int:
     for key in d:
         #print(d.get(key, 0))
         if key in d and d.get(key, 0)==1:
-            mylst4[key] = key
+            mylst4[key] = 2
         elif key in d:
             mylst3[key] = 1
     print(mylst4)
     mylst2 = {}
     for myk in mylst4:
-        if mylst4.get(myk, 0) != "":
+        if mylst4.get(myk, 0) > 1:
             n += 1
     return n
     
-#mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}
-mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}
+mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}
+#mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}
 print(tel_dubbele(mylist))
