@@ -31,8 +31,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
 #mylist = [1, 2, 3, 1, 3, 2, 4, 2, 2]
 #print(list_duplicates(mylist))
 
-def mating_pairs(male: set[object], female: set[object]) -> 
-    set[tuple[object, object]]:
+def mating_pairs(male: set[object], female: set[object]) -> set[tuple[object, object]]:
     """
     Return a pair of rats selected for voortplanting.
     
