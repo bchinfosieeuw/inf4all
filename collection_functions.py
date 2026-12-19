@@ -226,4 +226,4 @@ def get_valuable_letters(n: int) -> int:
 
 
 
-def add_last(xs: list[int], item: int) -> None:
+def add_last(xs: list[int]) -> None:
