@@ -187,7 +187,8 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     d3 = {}
     for key1 in d1:
         for key2 in d2:
-            d3[key2] = d2.get(key2, 0)
+            if 
+                d3[key2] = d2.get(key2, 0)
     return d3
     
 mylist1 = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}#{'red': 1, 'blue': 2}
