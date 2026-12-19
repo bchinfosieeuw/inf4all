@@ -296,7 +296,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     m = []
     j = 0
     for l in lst:
-        k.append(len(k))
+        k.append(len(l))
     #print(k)
     for i in range(len(lst)):
         if k[i]!=k[i-1]:
