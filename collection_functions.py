@@ -309,11 +309,11 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 break
         mydict[k[i]] = m
         for t in range(len(lst)):
-            n = t
             if lst[i]==lst[t]:
                 m = []
             else:
                 break
+        n = t
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
