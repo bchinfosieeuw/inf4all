@@ -105,3 +105,30 @@ def minst_voorkomende(d: dict[str, int]) -> str:
     
 #mydic = {'biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4}
 #print(minst_voorkomende(mydic))
+
+def list_duplicates(lst: list[object]) -> set[int]:
+    """
+    Return only the list elements with occurence more than once.
+    
+    >>> list_duplicates({1, 2, 3, 1, 3})
+    {1, 3}
+    
+    >>> list_duplicates({1, 2, 3, 1, 3, 2, 4, 2, 2})
+    {1, 2, 3}
+    """
+    mylst1 = lst
+    mylst3 = []
+    mylst4 = list(set(mylst1))
+    #print(mylst4)
+    for c in mylst1:
+        if c not in mylst4:
+            mylst3.append(c)
+        if c in mylst4:
+            mylst4.remove(c)
+    #print(mylst4)
+    mylst2 = set(mylst3)
+    return mylst2
+    
+#mylist = [1, 2, 3, 1, 3]
+#mylist = [1, 2, 3, 1, 3, 2, 4, 2, 2]
+#print(list_duplicates(mylist))
