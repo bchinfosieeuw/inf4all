@@ -127,7 +127,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
         if key in mylst4:
             mylst4.remove(key)
     #print(mylst4)
-    mylst2 = set(mylst3)
+    ##mylst2 = set(mylst3)
     return n
     
 mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}
