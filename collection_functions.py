@@ -175,7 +175,7 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     >>> dict_intersect({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0})
     True
     
-    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}, )
+    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}, {'red': 4, 'green': 5, 'blue': 6, 'yellow': 6})
     False
     
     >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}, {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
