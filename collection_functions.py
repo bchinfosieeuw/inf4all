@@ -121,6 +121,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     mylst3 = {}
     mylst4 = {}
     mylst5 = []
+    count = 0
     #print(mylst4)
     for key in d:
         #print(d.get(key, 0))
