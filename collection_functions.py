@@ -291,6 +291,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     {3: [[1, 2, 3]]}
     """
     mydict = {}
+    mydikki = {}
     k = []
     m = []
     j = 0
