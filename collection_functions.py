@@ -303,6 +303,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         print(j)
         if len(l)!=j:
             mydict[len(l)] = k
+            print(k)
             k = []
     return mydict
     
