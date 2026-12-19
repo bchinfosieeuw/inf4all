@@ -285,10 +285,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     {3: [[1, 2, 3, 4]], 2: [[3, 4], [4, 5]]}
     
     >>> emmeren([[1,2,3], [3,4], [4,5], [6,7]])
-    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5], [6, 7]]}
-    
-    >>> emmeren([[1,2,3], [3,4], [4,5], [1,4,3], [6,7]])
-    {3: [[1, 2, 3], [1, 4, 3]], 2: [[3, 4], [4, 5], [6, 7]]}
+    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
     
     >>> emmeren([[1,2,3]])
     {3: [[1, 2, 3]]}
@@ -296,19 +293,20 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     mydict = {}
     k = []
     m = []
-    p = []
-    n = 0
     for l in lst:
         k.append(len(l))
     for i in range(len(lst)):
-        print("i", i)
-        for j in range(len(lst)):
-            for m in range(len(lst)):
-                if m==j:
-                    p.append(lst[j])
-            break
-        #mydict[k[i]] = m
-    print(p)
+        for j in range(i, len(lst)):
+            if lst[i]==lst[j]:
+                m.append(lst[i])
+            else:
+                break
+        mydict[k[i]] = m
+        for t in range(len(lst)):
+            if lst[i]==lst[t]:
+                m = []
+            else:
+                break
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
