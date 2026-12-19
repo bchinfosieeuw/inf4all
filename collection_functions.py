@@ -300,7 +300,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     #print(k)
     for i in range(len(lst)):
         if k[i]!=k[i-1]:
-            pass
+            print()
     return mydict
     
 print(emmeren([[1,2,3], [3,4], [4,5]]))
