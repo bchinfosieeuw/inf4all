@@ -301,10 +301,10 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 k.append(l)
                 break
         print(j)
-        if len(l)!=j+n:
+        if len(l)!=j+n+1:
             mydict[len(l)] = k
             k = []
-            j = n+1
+            j = n+0
         n += 1
     return mydict
     
