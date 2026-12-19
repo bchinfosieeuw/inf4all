@@ -141,13 +141,13 @@ def is_normal(d: dict[str, int]) -> bool:
     """
     Return the number of values in the dictionary that occur more than once.
     
-    >>> tel_dubbele({'red': 1, 'green': 1, 'blue': 2, 'yellow': 2})
+    >>> is_normal({'red': 1, 'green': 1, 'blue': 2, 'yellow': 2})
     2
     
-    >>> tel_dubbele({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3})
+    >>> is_normal({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3})
     1
     
-    >>> tel_dubbele({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
+    >>> is_normal({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
     2
     """
     return mybool
