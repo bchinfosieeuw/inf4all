@@ -298,9 +298,9 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             j += 1
             if i!=len(l):
                 k.append(l)
-                if len(l)!=j:
-                    mydict[len(l)] = k
-                    k = []
+                #if len(l)!=j:
+                mydict[len(l)] = k
+                k = []
                 break
         #print(k)
         #print(j)
