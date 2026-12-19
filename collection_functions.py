@@ -312,6 +312,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 mydict[k[i]] = m
                 #m = []
             else:
+                m = []
                 break
     return mydict
     
