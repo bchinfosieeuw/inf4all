@@ -106,7 +106,7 @@ def minst_voorkomende(d: dict[str, int]) -> str:
     return mystr
     
 #mydic = {'biefstukzwam': 5, 'gewone oesterzwam': 12, 
-'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4}
+#'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4}
 #print(minst_voorkomende(mydic))
 
 def tel_dubbele(d: dict[str, int]) -> int:
