@@ -170,7 +170,7 @@ def is_normal(d: dict[str, int]) -> bool:
 
 def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     """
-    Return a.
+    Return a dictionary with intersecting .
     
     >>> dict_intersect({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0})
     True
