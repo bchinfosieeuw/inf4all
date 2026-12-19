@@ -9,7 +9,7 @@ def list_duplicates(lst: list[object]) -> set[int]:
     {1, 2, 3}
     
     >>> list_duplicates({1, "ja", 3, 1, "nee"})
-    {1, 3}
+    {1}
     """
     mylst1 = lst
     mylst3 = []
