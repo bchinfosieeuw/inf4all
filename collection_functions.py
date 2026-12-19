@@ -150,4 +150,5 @@ def is_normal(d: dict[str, int]) -> bool:
     >>> is_normal({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
     2
     """
+    mybool
     return mybool
