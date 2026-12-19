@@ -109,7 +109,7 @@ def minst_voorkomende(d: dict[str, int]) -> str:
     2
     
     >>> minst_voorkomende('biefstukzwam': 5)
-    2
+    5
     
     >>> minst_voorkomende('biefstukzwam': 5, 'gewone oesterzwam': 1, 
     'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4)
