@@ -113,7 +113,7 @@ def tel_dubbele(lst: list[object]) -> set[int]:
     >>> tel_dubbele({'red': 1, 'green': 1, 'blue': 2, 'yellow': 2})
     2
     
-    >>> tel_dubbele({1, 2, 3, 1, 3, 2, 4, 2, 2})
+    >>> tel_dubbele({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3})
     3
     """
     mylst1 = lst
