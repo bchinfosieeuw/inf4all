@@ -121,6 +121,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
     mylst3 = {}
     mylst4 = {}
     #print(mylst4)
+    count = 0
     for key in d:
         #print(d.get(key, 0))
         if key in d and d.get(key, 0)!=1:
