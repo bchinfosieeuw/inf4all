@@ -311,8 +311,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             if lst[i]==lst[t]:
                 mydict[k[i]] = m
                 #m = []
-            else:
-                break
+
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
