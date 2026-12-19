@@ -110,10 +110,10 @@ def tel_dubbele(lst: list[object]) -> set[int]:
     """
     Return only the list elements with occurence more than once.
     
-    >>> list_duplicates({1, 2, 3, 1, 3})
+    >>> tel_dubbele({1, 2, 3, 1, 3})
     {1, 3}
     
-    >>> list_duplicates({1, 2, 3, 1, 3, 2, 4, 2, 2})
+    >>> tel_dubbele({1, 2, 3, 1, 3, 2, 4, 2, 2})
     {1, 2, 3}
     """
     mylst1 = lst
