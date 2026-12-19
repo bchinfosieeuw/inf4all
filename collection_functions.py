@@ -197,7 +197,7 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
 #print(dict_intersect(mylist1, mylist2))
 
 
-def is_normal(d: dict[str, int]) -> int:
+def is_normal(n: int) -> int:
 
 scrabble_points = {
 'a': 1, 'b': 3, 'c': 5, 'd': 2, 'e': 1, 'f': 4, 'g': 3, 'h': 4, 'i': 2, 'j': 4,
