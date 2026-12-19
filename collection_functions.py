@@ -169,3 +169,28 @@ def is_normal(d: dict[str, int]) -> bool:
 
 
 def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
+    """
+    Return the number of values in the dictionary that occur more than once.
+    
+    >>> is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0})
+    True
+    
+    >>> is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0, 'E': 0.1})
+    False
+    
+    >>> is_normal({'A': 1})
+    True
+    
+    >>> is_normal({'A': 0.8})
+    False
+    """
+    sum = 0
+    for key in d:
+        sum += d.get(key, 0)
+    if sum==1.0:
+        mybool = True
+    else:
+        mybool = False
+    return mybool
+    
+#print(is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0}))
