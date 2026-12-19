@@ -126,7 +126,7 @@ def tel_dubbele(d: dict[str, int]) -> int:
         if key not in mylst4:
             d[key] = 8
         if key in mylst4:
-            mylst4.remove(key)
+            d.remove(key)
     #print(mylst4)
     ##mylst2 = set(mylst3)
     return n
