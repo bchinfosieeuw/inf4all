@@ -199,7 +199,7 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
 
 def get_valuable_letters(n: int) -> int:
     """
-    Return the number of letters from the Scrabble alphabet with a value at least n.
+    Return the number of letters from the Scrabble alphabet with a value of at least n.
     
     """
     
