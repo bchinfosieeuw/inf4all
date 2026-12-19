@@ -208,7 +208,7 @@ def get_valuable_letters(n: int) -> int:
     26
     
     >>> get_valuable_letters(5)
-    
+    ...
     """
     
     return m
