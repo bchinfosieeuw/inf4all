@@ -296,7 +296,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     mydict = {}
     k = []
     m = []
-    n = []
+    n = 0
     for l in lst:
         k.append(len(l))
     for i in range(len(lst)):
@@ -304,19 +304,15 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         for j in range(i, len(lst)):
             #print("jj", j)
             if lst[i]==lst[j]:
-                #m.append(lst[i])
-                n.append(lst[i])
-                #m = []
+                m.append(lst[i])
             else:
-                #n.append(m)
                 break
+        mydict[k[i]] = m
         for t in range(len(lst)):
             if lst[i]==lst[t]:
-                pass
+                m = []
             else:
                 break
-            n = []
-        mydict[k[i]] = n
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
