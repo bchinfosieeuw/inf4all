@@ -235,4 +235,4 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     
     return mydict
     
-print(emmeren)
+print(emmeren())
