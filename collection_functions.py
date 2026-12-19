@@ -183,7 +183,8 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     {'red': 4, 'green': 5, 'blue': 6, 'yellow': 6})
     {}
     
-    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}, {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
+    >>> dict_intersect(
+    {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}, {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
     {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}
     """
     d3 = {}
