@@ -309,7 +309,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 #m.append(lst[i])
         mydict[k[i]] = n
         #print(lst)
-        lsttrunc = lst
         for h in range(len(lsttrunc)):
             if k[h]==max:
                 lsttrunc[h] = []
