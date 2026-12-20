@@ -304,15 +304,15 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 max = k[count]
                 count += 1#tab
         #j = 0
-        #q = []
-        for l in lst:
-                #for p in range(len(l)):
-                    #j += 1
-                #if i==len(l):
-            q.append(l)
-                    #break
-            mydict[len(l)] = q
-            q = []
+    q = []
+    for l in lst:
+            #for p in range(len(l)):
+                #j += 1
+            #if i==len(l):
+        q.append(l)
+                #break
+        mydict[len(l)] = q
+        q = []
         if k[i]==k[count-1]:
             n.append(lst[i])
         mydict[k[i]] = n
