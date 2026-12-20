@@ -14,7 +14,7 @@ def parsetreeflat(s: str) -> str:
     mytree = ""
     words = s.split(' ')
     extraS = 0
-    mytreeS = ""#TOBE determined for placing top + only above 
+    mytreeS = ""#TOBE determined for placing top + only above + 
     mytreeT = ""
     mytreeW1 = ""
     mytreeR = ""
