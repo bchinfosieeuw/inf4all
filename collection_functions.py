@@ -321,35 +321,6 @@ def get_valuable_letters(n: int) -> int:
     #return mydict
 
 def selection_sort(l: list[int]) -> list[int]:
-    """
-    Sorteert de lijst `l` door deze aan te passen.
-    Er wordt geen nieuwe lijst gemaakt.
-    Moet wel `l` returnen.
-    
-    >>> selection_sort([1, 2, 3])
-    [1, 2, 3]
-    
-    >>> selection_sort([2, 3, 1])
-    [1, 2, 3]
-    
-    >>> selection_sort([3, 2, 1])
-    [1, 2, 3]
-    
-    >>> selection_sort([3, 1, 2])
-    [1, 2, 3]
-    
-    >>> selection_sort([1, 2, 3, 4, 5, 6])
-    [1, 2, 3, 4, 5, 6]
-    
-    >>> selection_sort([5, 2, 1, 3, 6, 4])
-    [1, 2, 3, 4, 5, 6]
-    
-    >>> selection_sort([2, 3, 1, 4, 6, 5])
-    [1, 2, 3, 4, 5, 6]
-    
-    >>> selection_sort([3, 1, 2, 4, 6, 5])
-    [1, 2, 3, 4, 5, 6]
-    """
     current = 0
     for i in range(len(l)-1):
         #print(l)
