@@ -316,10 +316,10 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         q.append(l)
                     #break
         mydict[len(l)] = q
-        if i!=len(l):
-            q = []
-        else:
-            break
+        #if i!=len(l):
+        q = []
+        #else:
+            #break
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
