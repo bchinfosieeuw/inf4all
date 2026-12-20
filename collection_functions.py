@@ -373,7 +373,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             i+=1
         else:
                 ydict[n[i]] = m
-                i+=1
+            i+=1
             #m = []
     return mydict
     
