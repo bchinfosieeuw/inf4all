@@ -1,4 +1,4 @@
-def parsetreeflat(s: str) -> str:
+def parsetree(s: str) -> str:
     """
     Generate a parse tree above a sentence.
     
@@ -41,8 +41,8 @@ def parsetreeflat(s: str) -> str:
 
 if __name__ == '__main__':
     mystr = "This is a sentence."
-    print(parsetreeflat(mystr))
+    print(parsetree(mystr))
     print(mystr)
     mystr = "This is aa sentence."#aaa aaaa aaaaa
-    print(parsetreeflat(mystr))
+    print(parsetree(mystr))
     print(mystr)
