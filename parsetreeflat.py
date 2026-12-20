@@ -4,7 +4,7 @@ def parsetreeflat(s: str) -> str:
     """
     mytree = ""
     words = s.split(' ')
-    print(s)
+    print(words)
     return mytree
 
 mystr = "This is a sentence."
