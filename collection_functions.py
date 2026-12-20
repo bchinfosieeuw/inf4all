@@ -367,6 +367,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                     m = []
                 else:
                     break
+        if k[i]==max:
+            lst[i] = []
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
