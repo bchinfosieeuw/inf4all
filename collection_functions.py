@@ -302,7 +302,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 n.append(lst[i])
             else:
                 m.append(lst[i])
-    print(m.difference(n))
+    print(m-n)
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
