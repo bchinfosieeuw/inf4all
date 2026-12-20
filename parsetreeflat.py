@@ -20,7 +20,7 @@ def parsetreeflat(s: str) -> str:
             for j in range(len(words[i])):
                 if "." not in words[i]:
                     mytreeW2 += "-"
-    mytree = 
+    mytree = mytreeW1 + 
     return mytree
 
 mystr = "This is a sentence."
