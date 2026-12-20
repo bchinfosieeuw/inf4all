@@ -305,7 +305,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 count += 1#tab
         if k[i]==k[count-1]:
             n.append(lst[i])
-        if k[i]!=k[count-1]:
+        else:
             q.append(lst[i])
                     #break
             mydict[k[i]] = q
