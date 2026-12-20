@@ -317,7 +317,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             #if i==len(l):
         q.append(l)
                 #break
-        mydict[len(l)] = q
+        mydict[k[i]] = q
         q = []
         i += 1
     return mydict
