@@ -296,7 +296,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     #m = []
     max = 0
     count = 0
-    q = []
     for l in lst:
         k.append(len(l))
         if max < k[count]:
@@ -308,7 +307,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         mydict[k[i]] = n
         if k[i]==max:
             lst[i] = []
-        #q = []
+        q = []
         #j = 0
         for l in lst:
             #for p in range(len(l)):
