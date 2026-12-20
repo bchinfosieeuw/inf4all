@@ -11,7 +11,7 @@ def parsetreeflat(s: str) -> str:
             mytree1.append("H")
             #print("hallo")
     for i in range(len(mytree1)):
-        mytreestr
+        mytreestr += 
     return mytreestr
 
 mystr = "This is a sentence."
