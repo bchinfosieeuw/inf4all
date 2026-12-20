@@ -368,7 +368,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     n = selection_sort(k)
     print(n)
     for l in lst:
-        if k[i]!=i:
+        if n[i]!=i:
             m.append(l)
         mydict[k[i]] = m
         m = []
