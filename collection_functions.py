@@ -310,13 +310,13 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         mydict[k[i]] = n
         #print(lst)
         lsttrunc = lst
-        for h in range(len(lst)):
+        for h in range(len(lsttrunc)):
             if k[h]==max:
-                lst[h] = []
+                lsttrunc[h] = []
         #print(lst)
         q = []
         j = 0
-        for l in lst:
+        for l in lsttrunc:
             for p in range(len(l)):
                 j += 1
                 if p!=len(l):
