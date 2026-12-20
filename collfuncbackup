@@ -7,6 +7,12 @@ def list_duplicates(lst: list[object]) -> set[int]:
     
     >>> list_duplicates({1, 2, 3, 1, 3, 2, 4, 2, 2})
     {1, 2, 3}
+    
+    >>> list_duplicates({1, "ja", 3, 1, "nee"})
+    {1}
+    
+    >>> list_duplicates({1, "ja", 3, 1, "ja"})
+    {1, "ja"}
     """
     mylst1 = lst
     mylst3 = []
@@ -25,19 +31,30 @@ def list_duplicates(lst: list[object]) -> set[int]:
 #mylist = [1, 2, 3, 1, 3, 2, 4, 2, 2]
 #print(list_duplicates(mylist))
 
-def mating_pairs(male: set[object], female: set[object]) -> set[tuple[object, object]]:
+def mating_pairs(male: set[object], female: set[object]) -> set[
+    tuple[object, object]]:
     """
     Return a pair of rats selected for voortplanting.
     
     >>> male = {11, 22}
     >>> female = {33, 44}
     >>> mating_pairs(male, female)
-    [(11, 33)]
+    [(11, 33), (22, 44)]
     
     >>> male = {55, 22}
     >>> female = {33, 44}
     >>> mating_pairs(male, female)
-    [(22, 33)]
+    [(55, 33), (22, 44)]
+    
+    >>> male = {11, 22, 55, 66}
+    >>> female = {33, 44, 77, 88}
+    >>> mating_pairs(male, female)
+    [(11, 33), (22, 44), (55, 77), (66, 88)]
+    
+    >>> male = {11, 22, 55}
+    >>> female = {33, 44, 77, 88}
+    >>> mating_pairs(male, female)
+    [(11, 33), (22, 44), (55, 77)]
     """
     myset = []
     t1 = (male.pop(), female.pop())
@@ -87,8 +104,20 @@ def minst_voorkomende(d: dict[str, int]) -> str:
     """
     Return the key with the minimal value.
     
-    >>> minst_voorkomende('biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4)
+    >>> minst_voorkomende('biefstukzwam': 5, 'gewone oesterzwam': 12, 
+    'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4)
     2
+    
+    >>> minst_voorkomende('biefstukzwam': 5)
+    5
+    
+    >>> minst_voorkomende('biefstukzwam': 5, 'gewone oesterzwam': 1, 
+    'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4)
+    1
+    
+    >>> minst_voorkomende('biefstukzwam': 5, 'gewone oesterzwam': 12, 
+    'porseleinzwam': 22, 'judasoor': 4)
+    4
     """
     max = 0
     for k in d:
@@ -103,7 +132,8 @@ def minst_voorkomende(d: dict[str, int]) -> str:
             mystr = key
     return mystr
     
-#mydic = {'biefstukzwam': 5, 'gewone oesterzwam': 12, 'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4}
+#mydic = {'biefstukzwam': 5, 'gewone oesterzwam': 12, 
+#'gewoon eekhoorntjesbrood': 2, 'porseleinzwam': 22, 'judasoor': 4}
 #print(minst_voorkomende(mydic))
 
 def tel_dubbele(d: dict[str, int]) -> int:
@@ -118,6 +148,9 @@ def tel_dubbele(d: dict[str, int]) -> int:
     
     >>> tel_dubbele({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
     2
+    
+    >>> tel_dubbele({'red': 1})
+    0
     """
     n = 0
     mylst = {}
@@ -136,9 +169,10 @@ def tel_dubbele(d: dict[str, int]) -> int:
 #mylist = {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}
 #print(tel_dubbele(mylist))
 
+
 def is_normal(d: dict[str, int]) -> bool:
     """
-    Return the number of values in the dictionary that occur more than once.
+    Returns whether the sum of the values of the dict equals 1.0
     
     >>> is_normal({'A': 0.2, 'B': 0.3, 'C': 0.5, 'D': 0.0})
     True
@@ -171,14 +205,22 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
     """
     Return a dictionary with keys and values present in both dictionaries.
     
-    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}, {'red': 1, 'green': 0, 'blue': 2, 'yellow': 3})
+    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 2}, 
+    {'red': 1, 'green': 0, 'blue': 2, 'yellow': 3})
     {'red': 1, 'blue': 2}
     
-    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}, {'red': 4, 'green': 5, 'blue': 6, 'yellow': 6})
+    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3}, 
+    {'red': 4, 'green': 5, 'blue': 6, 'yellow': 6})
     {}
     
-    >>> dict_intersect({'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}, {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
+    >>> dict_intersect(
+    {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}, 
+    {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3})
     {'red': 1, 'green': 1, 'blue': 2, 'yellow': 3, 'orange': 3}
+    
+    >>> dict_intersect({'red': 1, 'green': 2, 'blue': 3, 'yellow': 4}, 
+    {'red': 1, 'green': 2, 'blue': 3, 'yellow': 4})
+    {'red': 1, 'green': 2, 'blue': 3, 'yellow': 4}
     """
     d3 = {}
     for key1 in d1:
@@ -198,7 +240,8 @@ def dict_intersect(d1: dict[str, int], d2: dict[str, int]) -> dict[str, int]:
 
 def get_valuable_letters(n: int) -> int:
     """
-    Return the number of letters from the Scrabble alphabet with a value of at least n.
+    Return the number of letters from the Scrabble alphabet with a value of at 
+    least n.
     
     >>> get_valuable_letters(10)
     1
@@ -208,10 +251,15 @@ def get_valuable_letters(n: int) -> int:
     
     >>> get_valuable_letters(5)
     5
+    
+    >>> get_valuable_letters(11)
+    0
     """
     scrabble_points = {
-    'a': 1, 'b': 3, 'c': 5, 'd': 2, 'e': 1, 'f': 4, 'g': 3, 'h': 4, 'i': 2, 'j': 4,
-    'k': 3, 'l': 3, 'm': 3, 'n': 1, 'o': 1, 'p': 3, 'q': 10, 'r': 2, 's': 2, 't': 2,
+    'a': 1, 'b': 3, 'c': 5, 'd': 2, 'e': 1, 'f': 4, 'g': 3, 'h': 4, 'i': 2, 
+    'j': 4,
+    'k': 3, 'l': 3, 'm': 3, 'n': 1, 'o': 1, 'p': 3, 'q': 10, 'r': 2, 's': 2, 
+    't': 2,
     'u': 4, 'v': 4, 'w': 5, 'x': 8, 'y': 8, 'z': 4}
     m = 0
     for key in scrabble_points:
@@ -224,32 +272,7 @@ def get_valuable_letters(n: int) -> int:
 #print(get_valuable_letters(5))
 
 
-def emmeren(lst: list[int]) -> dict[str, int]:
-    """
-    Return a dictionary with the length of a sublist as key, and the list of the sublists as value.
     
-    >>> emmeren([[1,2,3], [3,4], [4,5]])
-    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
-    """
-    mydict = {}
-    k = []
-    j = 0
-    for l in lst:
-        for i in range(len(l)):
-            j += 1
-            if i!=len(l):
-                k.append(l)
-                break
-        print(j)
-        if len(l)!=j:
-            mydict[len(l)] = k
-            k = []
-    return mydict
-    
-print(emmeren([[1,2,3], [3,4], [4,5]]))
-
-
-
 def emmeren(lst: list[int]) -> dict[str, int]:
     """
     Return a dictionary with the length of a sublist as key, and the list of 
@@ -270,227 +293,17 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     mydict = {}
     k = []
     m = []
+    i = 0
     for l in lst:
         k.append(len(l))
-    for i in range(len(lst)):
-        for j in range(i, len(lst)):
-            if lst[i]==lst[j]:
-                m.append(lst[i])
-            else:
-                break
-        mydict[k[i]] = m
-        for t in range(len(lst)):
-            if lst[i]==lst[t]:
-                m = []
-            else:
-                break
-    return mydict
-    
-print(emmeren([[1,2,3], [3,4], [4,5]]))
-print(emmeren([[1,2,3,4], [3,4], [4,5]]))
-print(emmeren([[1,2,3], [3,4], [4,5], [6,7]]))
-print(emmeren([[1,2,3], [3,4], [4,5], [1,4,3], [6,7]]))
-print(emmeren([[1,2,3]]))
-
-def emmeren(lst: list[int]) -> dict[str, int]:
-    """
-    Return a dictionary with the length of a sublist as key, and the list of 
-    the sublists as value.
-    
-    >>> emmeren([[1,2,3], [3,4], [4,5]])
-    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3,4], [3,4], [4,5]])
-    {3: [[1, 2, 3, 4]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3], [3,4], [4,5], [6,7]])
-    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3]])
-    {3: [[1, 2, 3]]}
-    """
-    mydict = {}
-    k = []
-    n = []
-    m = []
-    for l in lst:
-        k.append(len(l))
-    for i in range(len(lst)):
-        for j in range(len(lst[i])):
-            if len(lst[j])==j:
-                n.append(lst[i])
-            #else:
-                #m.append(lst[i])
-        mydict[k[i]] = n
-
-    print(n)
-    print(m)
-    return mydict
-    
-#print(emmeren([[1,2,3], [3,4], [4,5]]))
-#print(emmeren([[1,2,3,4], [3,4], [4,5]]))
-print(emmeren([[1,2,3], [3,4], [4,5], [6,7]]))
-print(emmeren([[1,2,3], [3,4], [4,5], [1,4,3], [6,7]]))
-print(emmeren([[1,2,3], [1,4,3], [3,4], [4,5], [6,7]]))
-#print(emmeren([[1,2,3], [1,4,3,4], [3,4], [4,5], [6,7]]))
-#print(emmeren([[1,2,3]]))
-
-
-def emmeren(lst: list[int]) -> dict[str, int]:
-    """
-    Return a dictionary with the length of a sublist as key, and the list of 
-    the sublists as value.
-    
-    >>> emmeren([[1,2,3], [3,4], [4,5]])
-    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3,4], [3,4], [4,5]])
-    {3: [[1, 2, 3, 4]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3], [3,4], [4,5], [6,7]])
-    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3]])
-    {3: [[1, 2, 3]]}
-    """
-    mydict = {}
-    k = []
-    n = []
-    m = []
-    for l in lst:
-        k.append(len(l))
-    for i in range(len(lst)):
-        for j in range(len(lst[i])):
-            if len(lst[j])==j:
-                n.append(lst[i])
-            #else:
-                #m.append(lst[i])
-        mydict[k[i]] = n
-    print(lst)
-    for h in range(len(lst)):
-        if k[h]==3:
-            lst[h] = []
-    print(lst)
-    print(n)
-    #print(m)
-    return mydict
-    
-#print(emmeren([[1,2,3], [3,4], [4,5]]))
-#print(emmeren([[1,2,3,4], [3,4], [4,5]]))
-print(emmeren([[1,2,3], [3,4], [4,5], [6,7]]))
-print(emmeren([[1,2,3], [3,4], [4,5], [1,4,3], [6,7]]))
-print(emmeren([[1,2,3], [1,4,3], [3,4], [4,5], [6,7]]))
-#print(emmeren([[1,2,3], [1,4,3,4], [3,4], [4,5], [6,7]]))
-#print(emmeren([[1,2,3]]))
-
-
-def emmeren(lst: list[int]) -> dict[str, int]:
-    """
-    Return a dictionary with the length of a sublist as key, and the list of 
-    the sublists as value.
-    
-    >>> emmeren([[1,2,3], [3,4], [4,5]])
-    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3,4], [3,4], [4,5]])
-    {3: [[1, 2, 3, 4]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3], [3,4], [4,5], [6,7]])
-    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3]])
-    {3: [[1, 2, 3]]}
-    """
-    mydict = {}
-    k = []
-    n = []
-    m = []
-    for l in lst:
-        k.append(len(l))
-    for i in range(len(lst)):
-        for j in range(len(lst[i])):
-            if len(lst[j])==j:
-                n.append(lst[i])
-            #else:
-                #m.append(lst[i])
-        mydict[k[i]] = n
-    #print(lst)
-    for h in range(len(lst)):
-        if k[h]==3:
-            lst[h] = []
-    #print(lst)
-    ##print(n)
-    #print(m)
-    ##return mydict
-    #mydict = {}
-    q = []
-    j = 0
-    for l in lst:
-        for i in range(len(l)):
-            j += 1
-            if i!=len(l):
-                q.append(l)
-                break
-        ##print(j)
-        #if len(l)!=j:
-    mydict[len(l)] = q
-            #q = []
-    return mydict
-    
-#print(emmeren([[1,2,3], [3,4], [4,5]]))
-#print(emmeren([[1,2,3,4], [3,4], [4,5]]))
-print(emmeren([[1,2,3], [3,4], [4,5], [6,7]]))
-print(emmeren([[1,2,3], [3,4], [4,5], [1,4,3], [6,7]]))
-print(emmeren([[1,2,3], [1,4,3], [3,4], [4,5], [6,7]]))
-#print(emmeren([[1,2,3], [1,4,3,4], [3,4], [4,5], [6,7]]))
-#print(emmeren([[1,2,3]]))
-
-
-def emmeren(lst: list[int]) -> dict[str, int]:
-    """
-    Return a dictionary with the length of a sublist as key, and the list of 
-    the sublists as value.
-    
-    >>> emmeren([[1,2,3], [3,4], [4,5]])
-    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3,4], [3,4], [4,5]])
-    {3: [[1, 2, 3, 4]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3], [3,4], [4,5], [6,7]])
-    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
-    
-    >>> emmeren([[1,2,3]])
-    {3: [[1, 2, 3]]}
-    """
-    mydict = {}
-    k = []
-    n = []
-    m = []
-    max = 0
-    for l in lst:
-        k.append(len(l))
-        if max < k[0]:
-            max = k[0]
-    for i in range(len(lst)):
-        for j in range(len(k)):
-            if len(lst[j])==j:
-                n.append(lst[i])
-        mydict[k[i]] = n
-    #print(lst)
-    for h in range(len(lst)):
-        if k[h]==max:
-            lst[h] = []
-    #print(lst)
-    q = []
-    j = 0
-    for l in lst:
-        for i in range(len(l)):
-            j += 1
-            if i!=len(l):
-                q.append(l)
-                break
-    mydict[len(l)] = q
+    for q in range(len(lst)):
+        i = 0
+        for p in lst:
+            if len(p)-3==q:
+                m.append(p)
+                mydict[p[q]+i] = m
+            i+=1#
+        m = []
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
@@ -498,5 +311,5 @@ print(emmeren([[1,2,3,4], [3,4], [4,5]]))
 print(emmeren([[1,2,3], [3,4], [4,5], [6,7]]))
 print(emmeren([[1,2,3], [3,4], [4,5], [1,4,3], [6,7]]))
 print(emmeren([[1,2,3], [1,4,3], [3,4], [4,5], [6,7]]))
-#print(emmeren([[1,2,3], [1,4,3,4], [3,4], [4,5], [6,7]]))
+print(emmeren([[1,2,3], [1,4,3,4], [3,4], [4,5], [6,7]]))
 #print(emmeren([[1,2,3]]))
