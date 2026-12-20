@@ -30,7 +30,7 @@ def parsetreeflat(s: str) -> str:
             mytreeS += " "
             if mytreeW2[i]!="+":
                 break
-    print(len(mytreeT)+1)
+    print(len(mytreeS)+1)
     mytreeT += mytreeS + "+"
     mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
     return mytree
