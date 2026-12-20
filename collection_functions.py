@@ -304,7 +304,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 q.append(lst[i])
             #else:
                 #m.append(lst[i])
-        mydict[k[i]] = n
+        mydict[k[i]] = q
     for h in range(len(lst)):
         if k[h]==3:
             lst[h] = []
