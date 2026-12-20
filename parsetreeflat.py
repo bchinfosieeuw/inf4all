@@ -28,7 +28,6 @@ def parsetreeflat(s: str) -> str:
     breakbool = False
     for i in range(topmiddle):
         if "-" in mytreeW2:
-            print(222)
             mytreeS += "  "
         else:#if mytreeW2[len(mytreeT)]=="-":
             #mytreeS += " "
