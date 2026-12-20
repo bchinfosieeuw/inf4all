@@ -314,11 +314,11 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 #j += 1
             #if i==len(l):
         if i==len(l):
+            q = []
+        else:        
             q.append(l)
                     #break
             mydict[len(l)] = q
-            q = []
-        else:
             break
     return mydict
     
