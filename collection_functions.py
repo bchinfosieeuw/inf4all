@@ -309,7 +309,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             lst.remove(lst[h])
     print(lst)
     print(n)
-    print(m)
+    #print(m)
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
