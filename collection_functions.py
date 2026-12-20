@@ -301,7 +301,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         if p[q]==2:
             for i in range(len(lst)):
                 for j in range(len(lst[i])):
-                    if len(lst[j])==j:
+                    if len(p[q])==j:
                         n.append(lst[i])
                     #else:
                         #m.append(lst[i])
