@@ -1,6 +1,6 @@
 def parsetreeflat(s1: str) -> str:
     """
-    .
+    Generate a parse tree above a sentence.
     """
     mymin = len(s1)
     if len(s2) < len(s1):
