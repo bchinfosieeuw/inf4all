@@ -369,20 +369,15 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     n = k#selection_sort(k)
     n = list(set(n))
     print(n)
-    breakbool = False
     for q in range(len(n)):
         for p in lst:
             #print(q)
-            if len(p)==q+2:
+            if len(p)>=q+0:
                 m.append(p)
                 print(m)
                 #mydict[p] = m
             else:
-                breakbool = True
                 break
-        if breakbool==True:
-            breakbool = False
-            break
         m = []
         #i+=1
     return mydict
