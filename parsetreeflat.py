@@ -13,7 +13,7 @@ def parsetreeflat(s: str) -> str:
             for j in range(len(words[i])):
                 if "." not in words[i]:
                     mytree1 += " "
-    mytree2 += "\n"
+    mytreeR += "\n"
     for i in range(len(words)):
         if words[i]!=" ":
             mytree3 += "+"
