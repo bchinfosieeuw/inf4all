@@ -293,37 +293,25 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     mydict = {}
     k = []
     n = []
-    #m = []
-    max = 0
-    count = 0
-    q = []
+    m = []
+    for l in lst:
+        k.append(len(l))
     for i in range(len(lst)):
-        for l in lst:
-            k.append(len(l))
-            if max < k[count]:
-                max = k[count]
-                count += 1#tab
-        if k[i]==k[count-1]:
-            n.append(lst[i])
+        for j in range(len(lst[i])):
+            if len(lst[j])==j:
+                n.append(lst[i])
+            #else:
+                #m.append(lst[i])
         mydict[k[i]] = n
-        if k[i]==max:
-            lst[i] = []
-        #j = 0
-    #q = []
-    #for l in lst:
-            #for p in range(len(l)):
-                #j += 1
-            #if i==len(l):
-        #q.append(l)
-                #break
-        #mydict[len(l)] = q
-        #q = []
+
+    print(n)
+    print(m)
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
-print(emmeren([[1,2,3,4], [3,4], [4,5]]))
+#print(emmeren([[1,2,3,4], [3,4], [4,5]]))
 print(emmeren([[1,2,3], [3,4], [4,5], [6,7]]))
 print(emmeren([[1,2,3], [3,4], [4,5], [1,4,3], [6,7]]))
 print(emmeren([[1,2,3], [1,4,3], [3,4], [4,5], [6,7]]))
-print(emmeren([[1,2,3], [1,4,3,4], [3,4], [4,5], [6,7]]))
+#print(emmeren([[1,2,3], [1,4,3,4], [3,4], [4,5], [6,7]]))
 #print(emmeren([[1,2,3]]))
