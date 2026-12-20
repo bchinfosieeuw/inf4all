@@ -5,7 +5,7 @@ def parsetreeflat(s: str) -> list:
     mytree = ""
     words = s.split(' ')
     #print(words)
-    mytree1 = ["+"]
+    mytree1 = []
     for i in range(len(words)):
         if words[1]!=" ":
             mytree1.append("H")
