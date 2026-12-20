@@ -303,7 +303,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         if max < k[count]:
             max = k[count]
         count += 1
-    for i in range(len(lstorig)):
+    for i in range(len(lsttrunc)):
         #for j in range(len(lst[i])):
         if k[i]==max:
             n.append(lstorig[i])
