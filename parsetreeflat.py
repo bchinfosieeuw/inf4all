@@ -25,12 +25,12 @@ def parsetreeflat(s: str) -> str:
     topmiddle = len(mytreeW2)//2
     for i in range(topmiddle):
         mytreeT += " "
-    print(len(mytreeT)+1)
     if mytreeW2[len(mytreeT)+1]!="-":
         for i in range(topmiddle):
             mytreeS += " "
             if mytreeW2[i]!="+":
                 break
+    print(len(mytreeT)+1)
     mytreeT += mytreeS + "+"
     mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
     return mytree
