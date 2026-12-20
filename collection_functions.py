@@ -369,13 +369,13 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     print(n)
     for l in lst:
         for l in lst:
-        if k[i]==k[i-1]:
-            m.append(lst[i])
-            i+=1
-        else:
-            mydict[n[i]] = m
-            i+=1
-            #m = []
+            if k[i]==k[i-1]:
+                m.append(lst[i])
+                i+=1
+            else:
+                mydict[n[i]] = m
+                i+=1
+                #m = []
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
