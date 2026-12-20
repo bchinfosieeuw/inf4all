@@ -7,3 +7,4 @@ def parsetreeflat(s1: str) -> str:
 
 mystr = "This is a sentence."
 print(parsetreeflat(mystr))
+print(mystr)
