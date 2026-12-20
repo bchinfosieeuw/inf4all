@@ -371,7 +371,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     print(n)
     for q in range(len(n)):
         for p in lst:
-            print(q)
+            #print(q)
             if len(p)==q:
                 m.append(p)
                 print(m)
