@@ -298,7 +298,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         k.append(len(l))
     for i in range(len(lst)):
         for j in range(len(lst[i])):
-            if len(k-1)==j:
+            if len(k)==j:
                 n.append(lst[i])
             #else:
                 #m.append(lst[i])
@@ -313,7 +313,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
-#print(emmeren([[1,2,3,4], [3,4], [4,5]]))
+print(emmeren([[1,2,3,4], [3,4], [4,5]]))
 print(emmeren([[1,2,3], [3,4], [4,5], [6,7]]))
 print(emmeren([[1,2,3], [3,4], [4,5], [1,4,3], [6,7]]))
 print(emmeren([[1,2,3], [1,4,3], [3,4], [4,5], [6,7]]))
