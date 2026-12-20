@@ -306,8 +306,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     print(lst)
     for h in range(len(lst)):
         print(len(lst[h]))
-        if len(lst[h])==3:
-            lst.remove(lst[h])
+        #if len(lst[h])==3:
+            #lst.remove(lst[h])
     print(lst)
     print(n)
     #print(m)
