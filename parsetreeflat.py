@@ -12,5 +12,5 @@ def parsetreeflat(s1: str) -> str:
     for i in range(mymin):
         if s1[i]!=s2[i]:
             return True
-    return False
+    return mytree
 
