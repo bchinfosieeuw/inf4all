@@ -362,21 +362,18 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     count = 0
     q = []
     i = 0
-    mybool = False
     for l in lst:
         k.append(len(l))
     #print(k)
     n = selection_sort(k)
     print(n)
     for l in lst:
-        if k[i]!=i or mybool==True:
+        if k[i]!=i:
             if n[i]!=n[i-1]:
                 m.append(lst[i])
-                mybool = True
                 i+=1
             mydict[n[i]] = m
             #m = []
-            mybool = False
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
