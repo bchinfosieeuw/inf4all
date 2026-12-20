@@ -375,7 +375,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             if len(p)==q+1:
                 m.append(p)
                 print(m)
-                mydict[p] = m
+                mydict[p[i]] = m
         m = []
         i+=1
     return mydict
