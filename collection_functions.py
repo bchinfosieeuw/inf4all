@@ -365,7 +365,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     j = 0
     for l in lst:
         k.append(len(l))
-    for q in range(len(n)):
+    for q in range(len(k)):
         for p in lst:
             if len(p)-3==q:
                 m.append(p)
