@@ -4,7 +4,6 @@ def parsetreeflat(s: str) -> str:
     """
     mytree = ""
     words = s.split(' ')
-    #print(words)
     mytree1 = ""
     for i in range(len(words)):
         if words[1]!=" ":
