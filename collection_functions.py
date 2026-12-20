@@ -312,7 +312,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         #for h in range(len(lst)):
         if k[i]==max:
             lst[i] = []
-        #print(lst)
         q = []
         j = 0
         for l in lst:
