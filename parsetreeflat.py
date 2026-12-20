@@ -9,7 +9,7 @@ def parsetreeflat(s: str) -> str:
     +    +  + +
     This is a sentence.
     
-    TODO: recognize subject, verb and object to generate mytreeW1.
+    TODO: recognize subject, verb and object to generate mytreeW3.
     """
     mytree = ""
     words = s.split(' ')
