@@ -5,12 +5,11 @@ def parsetreeflat(s: str) -> str:
     mytree = ""
     words = s.split(' ')
     mytree1 = ""
-    if "." in s:
-        for i in range(len(words)):
-            if words[i]!=" ":
-                mytree1 += "+"
-                for j in range(len(words[i])):
-                    mytree1 += "-"
+    for i in range(len(words)):
+        if words[i]!=" ":
+            mytree1 += "+"
+            for j in range(len(words[i])):
+                mytree1 += "-"
     return mytree1
 
 mystr = "This is a sentence."
