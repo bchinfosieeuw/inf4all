@@ -336,7 +336,24 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     
     >>> emmeren([[1,2,3]])
     {3: [[1, 2, 3]]}
-    """
+    """    mydict = {}
+    k = []
+    n = []
+    #m = []
+    max = 0
+    count = 0
+    q = []
+    for i in range(len(lst)):
+        for l in lst:
+            k.append(len(l))
+            if max < k[count]:
+                max = k[count]
+                count += 1#tab
+        if k[i]==k[count-1]:
+            n.append(lst[i])
+        mydict[k[i]] = n
+        if k[i]==max:
+            lst[i] = []
     mydict = {}
     k = []
     m = []
