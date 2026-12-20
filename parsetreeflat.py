@@ -8,7 +8,7 @@ def parsetreeflat(s: str) -> str:
     mytree1 = ""
     for i in range(len(words)):
         if words[1]!=" ":
-            mytree1 += "H"
+            mytree1 += "+"
             #print("hallo")
     #for i in range(len(mytree1)):
     #    mytreestr += 
