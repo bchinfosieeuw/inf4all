@@ -367,7 +367,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 m.append(p)
                 mydict[p[q]+i] = m
             i+=1
-        m = []
+            m = []
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
