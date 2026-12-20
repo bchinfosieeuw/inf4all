@@ -302,9 +302,9 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             max = k[count]
         count += 1
     for i in range(len(lst)):
-        for j in range(len(lst[i])):
-            if k[i]==max:
-                n.append(lst[i])
+        #for j in range(len(lst[i])):
+        if k[i]==max:
+            n.append(lst[i])
             #else:
                 #m.append(lst[i])
         mydict[k[i]] = n
@@ -312,16 +312,16 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         for h in range(len(lst)):
             if k[h]==max:
                 lst[h] = []
-        #print(lst)
-        q = []
-        j = 0
-        for l in lst:
-            for p in range(len(l)):
-                j += 1
-                if p!=len(l):
-                    q.append(l)
-                    break
-        mydict[len(l)] = q
+            #print(lst)
+            q = []
+            j = 0
+            for l in lst:
+                for p in range(len(l)):
+                    j += 1
+                    if p!=len(l):
+                        q.append(l)
+                        break
+            mydict[len(l)] = q
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
