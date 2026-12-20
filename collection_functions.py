@@ -308,7 +308,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         if k[h]==3:
             lst[h] = []
     for h in range(len(lst)):
-        if lst[h]==[]:
+        if h==[]:
             lst.remove([])
     print(lst)
     print(n)
