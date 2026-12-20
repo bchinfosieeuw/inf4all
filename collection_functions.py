@@ -371,6 +371,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     print(n)
     for p in lst:
         for q in range(len(n)):
+            if ==q:
             m.append(lst[q])
             mydict[n[q]] = m
         m = []
