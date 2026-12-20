@@ -5,4 +5,5 @@ def parsetreeflat(s1: str) -> str:
     
     return mytree
 
+mystr = "This is a sentence."
 print(parsetreeflat(mystr))
