@@ -319,7 +319,8 @@ def get_valuable_letters(n: int) -> int:
         #mydict[len(l)] = q
         #q = []
     #return mydict
-    def selection_sort(l: list[int]) -> list[int]:
+
+def selection_sort(l: list[int]) -> list[int]:
     """
     Sorteert de lijst `l` door deze aan te passen.
     Er wordt geen nieuwe lijst gemaakt.
