@@ -320,22 +320,6 @@ def get_valuable_letters(n: int) -> int:
         #q = []
     #return mydict
 
-def selection_sort(l: list[int]) -> list[int]:
-    current = 0
-    for i in range(len(l)-1):
-        #print(l)
-        min = 0
-        for k in range(len(l)):
-            if l[k] > min:#set min back to maximum of list
-                min = l[k]
-        for j in range(i, len(l)):
-            if l[j] < min:
-                min = l[j]
-                current = j
-        dummy = l[current]
-        l[current] = l[i]
-        l[i] = dummy
-    return l
     
 def emmeren(lst: list[int]) -> dict[str, int]:
     """
