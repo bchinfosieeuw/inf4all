@@ -21,7 +21,7 @@ def parsetreeflat(s: str) -> str:
             for j in range(len(words[i])):
                 if "." not in words[i]:
                     mytreeW2 += "-"
-    topmiddle = len(mytreeW2)//mytreeW2
+    topmiddle = len(mytreeW2)//2
     for i in range(topmiddle):
         mytreeT += " "
     mytreeT += "+"
