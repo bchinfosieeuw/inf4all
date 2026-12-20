@@ -310,7 +310,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     #print(lst)
     lst = lstremem
     for h in range(len(lst)):
-        if k[h]==3:
+        if k[h]==4:
             lst[h] = []
     #print(lst)
     ##print(n)
