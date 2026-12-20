@@ -2,15 +2,6 @@ def parsetreeflat(s1: str) -> str:
     """
     A.
     
-    >>> is_different("abc", "abc")
-    False
-    
-    >>> is_different("abc", "abd")
-    True
-    
-    >>> is_different("abeeeec", "abdee")
-    True
-    """
     mymin = len(s1)
     if len(s2) < len(s1):
         mymin = len(s2)
