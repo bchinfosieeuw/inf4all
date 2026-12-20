@@ -315,9 +315,9 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             if i!=len(l):
                 q.append(l)
                 #break
-                q = []
-            else:
                 mydict[len(l)] = q
+            else:
+                q = []
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
