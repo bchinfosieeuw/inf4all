@@ -358,8 +358,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     k = []
     n = []
     m = []
-    max = 0
-    count = 0
     q = []
     i = 0
     j = 0
