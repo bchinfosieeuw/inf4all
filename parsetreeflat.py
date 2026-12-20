@@ -8,6 +8,8 @@ def parsetreeflat(s: str) -> str:
     +    +  +-+
     +    +  + +
     This is a sentence.
+    
+    TODO: 
     """
     mytree = ""
     words = s.split(' ')
