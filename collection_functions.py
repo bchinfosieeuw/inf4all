@@ -320,7 +320,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         #q = []
     return mydict
     
-    def emmeren(lst: list[int]) -> dict[str, int]:
+def emmeren(lst: list[int]) -> dict[str, int]:
     """
     Return a dictionary with the length of a sublist as key, and the list of 
     the sublists as value.
