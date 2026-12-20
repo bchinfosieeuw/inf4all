@@ -292,24 +292,21 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     """
     mydict = {}
     k = []
-    n = []
     m = []
     for l in lst:
         k.append(len(l))
     for i in range(len(lst)):
-        for j in range(len(lst[i])):
-            if len(lst[j])==j:
-                n.append(lst[i])
-            #else:
-                #m.append(lst[i])
-        mydict[k[i]] = n
-    #print(lst)
-    for h in range(len(lst)):
-        if k[h]==3:
-            lst[h] = []
-    #print(lst)
-    print(n)
-    #print(m)
+        for j in range(i, len(lst)):
+            if lst[i]==lst[j]:
+                m.append(lst[i])
+            else:
+                break
+        mydict[k[i]] = m
+        for t in range(len(lst)):
+            if lst[i]==lst[t]:
+                m = []
+            else:
+                break
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
