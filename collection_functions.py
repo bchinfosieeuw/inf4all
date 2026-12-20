@@ -376,7 +376,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 i+=1
             mydict[n[i]] = m
             #m = []
-        mybool = False
+            mybool = False
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
