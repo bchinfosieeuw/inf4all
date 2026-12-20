@@ -314,6 +314,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         #print(lst)
         q = []
         j = 0
+        lst = lstrem
         for l in lst:
             for p in range(len(l)):
                 j += 1
