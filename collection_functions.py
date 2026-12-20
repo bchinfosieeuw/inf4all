@@ -296,28 +296,26 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     m = []
     max = 0
     count = 0
-    lstorig = lst
-    lsttrunc = lst
-    for l in lstorig:
+    for l in lst:
         k.append(len(l))
         if max < k[count]:
             max = k[count]
         count += 1
-    for i in range(len(lsttrunc)):
-        #for j in range(len(lst[i])):
-        if k[i]==max:
-            n.append(lstorig[i])
+    for i in range(len(lst)):
+        for j in range(len(lst[i])):
+            if k[i]==max:
+                n.append(lst[i])
             #else:
                 #m.append(lst[i])
         mydict[k[i]] = n
         #print(lst)
-        for h in range(len(lsttrunc)):
+        for h in range(len(lst)):
             if k[h]==max:
-                lsttrunc[h] = []
+                lst[h] = []
         #print(lst)
         q = []
         j = 0
-        for l in lsttrunc:
+        for l in lst:
             for p in range(len(l)):
                 j += 1
                 if p!=len(l):
