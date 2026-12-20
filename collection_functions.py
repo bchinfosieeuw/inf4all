@@ -377,8 +377,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                     m.append(p)
                     print(m)
                     #mydict[p] = m
-            break
             m = []
+            break
             #i+=1
     return mydict
     
