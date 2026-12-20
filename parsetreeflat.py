@@ -26,8 +26,16 @@ def parsetreeflat(s: str) -> str:
     topmiddle = len(mytreeW2)//2
     for i in range(topmiddle):
         mytreeT += " "
-    mytreeS = "s"
-    print(mytreeS)
+    breakbool = False
+    for i in range(topmiddle):
+        if "-" in mytreeW2:
+            extraS+=1
+        elif "+" in mytreeW2:
+            extraS+=1
+            break
+    for i in range(extraS//2):
+        mytreeS += " "
+    print(len(mytreeS)+1)
     mytreeT += mytreeS + "+"
     mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
     return mytree
@@ -35,6 +43,6 @@ def parsetreeflat(s: str) -> str:
 mystr = "This is a sentence."
 print(parsetreeflat(mystr))
 print(mystr)
-mystr = "This is aa sentence."
+mystr = "This is aaaaaa sentence."
 print(parsetreeflat(mystr))
 print(mystr)
