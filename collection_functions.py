@@ -311,7 +311,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         q = []
         for l in lst:
             #if i!=len(l):
-            #    q = []
+                q = []
             #for p in range(len(l)):
                 #j += 1
             #if i==len(l):
