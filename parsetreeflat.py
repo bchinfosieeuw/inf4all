@@ -34,7 +34,7 @@ def parsetreeflat(s: str) -> str:
                     mytreeS += " "
                     breakbool = True
                     break
-            if breakbool==True
+            if breakbool==True:
                 break
     print(len(mytreeS)+1)
     mytreeT += mytreeS + "+"
