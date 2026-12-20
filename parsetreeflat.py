@@ -1,4 +1,4 @@
-def parsetreeflat(s1: str) -> bool:
+def parsetreeflat(s1: str) -> str:
     """
     Bepaalt of de strings verschillend zijn.
     
