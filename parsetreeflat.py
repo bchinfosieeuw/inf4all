@@ -43,6 +43,6 @@ def parsetreeflat(s: str) -> str:
 mystr = "This is a sentence."
 print(parsetreeflat(mystr))
 print(mystr)
-mystr = "This is aaaaaa sentence."
+mystr = "This is aaaa sentence."
 print(parsetreeflat(mystr))
 print(mystr)
