@@ -314,7 +314,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                     #j += 1
                 #if i==len(l):
             if i!=len(l):
-                q.append(l)
+                pass#q.append(l)
                         #break
                 #q = []
             else:
