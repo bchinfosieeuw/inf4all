@@ -306,7 +306,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 n.append(lstrem[i])
         mydict[k[i]] = n
         #print(lst)
-        for h in range(len(lstrem)):
+        for h in range(len(lst)):
             if k[h]==max:
                 lst[h] = []
         #print(lst)
