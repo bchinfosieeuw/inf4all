@@ -5,7 +5,7 @@ def parsetreeflat(s: str) -> str:
     Desired output:
          +
     +----+--+
-    +    +  +-+#
+    +    +  +-+ #mytreeW1
     +    +  + +
     This is a sentence.
     
