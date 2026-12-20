@@ -294,7 +294,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     k = []
     n = []
     m = []
-    mylen = 0
     for l in lst:
         k.append(len(l))
     for i in range(len(lst)):
@@ -304,7 +303,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             #else:
                 #m.append(lst[i])
         mydict[k[i]] = n
-        mylen = len(n)
 
     print(n)
     print(m)
