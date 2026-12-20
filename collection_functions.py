@@ -297,8 +297,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     for l in lst:
         k.append(len(l))
     p = list(set(k))
-    for q in range(len(p)):
-        if p[q]==2:
+    for q in range(1,len(p)):
+        if p[q]==3:
             for i in range(len(lst)):
                 for j in range(len(lst[i])):
                     if len(lst[p[q]])==p[q]:
