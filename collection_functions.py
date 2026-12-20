@@ -292,6 +292,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     """
     mydict = {}
     k = []
+    k = []
     n = []
     m = []
     for l in lst:
