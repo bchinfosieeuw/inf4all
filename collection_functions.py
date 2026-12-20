@@ -299,7 +299,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     p = list(set(k))
     for i in range(len(lst)):
         for j in range(len(lst[i])):
-            if len(lst[p[q]])==p[q]:
+            if len(lst[j])==p[q]:
                 n.append(lst[i])
             #else:
                 #m.append(lst[i])
