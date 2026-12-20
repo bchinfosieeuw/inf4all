@@ -370,7 +370,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     n = list(set(n))
     print(n)
     for p in lst:
-        for q in lst:
+        for q in n:
             if n[j]==n[j-1]:
                 m.append(lst[j])
             else:
