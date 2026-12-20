@@ -21,6 +21,7 @@ def parsetreeflat(s: str) -> str:
             for j in range(len(words[i])):
                 if "." not in words[i]:
                     mytreeW2 += "-"
+    
     mytreeT
     mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
     return mytree
