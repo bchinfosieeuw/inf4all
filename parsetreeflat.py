@@ -1,6 +1,6 @@
 def parsetreeflat(s1: str) -> str:
     """
-    Bepaalt of de strings verschillend zijn.
+    A.
     
     >>> is_different("abc", "abc")
     False
