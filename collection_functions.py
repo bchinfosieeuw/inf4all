@@ -310,13 +310,12 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         q = []
         #j = 0
         for l in lst:
-            q = []
             #for p in range(len(l)):
                 #j += 1
             #if i==len(l):
             q.append(l)
                 #break
-        mydict[len(l)] = q
+            mydict[len(l)] = q
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
