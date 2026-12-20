@@ -303,7 +303,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         for j in range(len(k)):
             if len(lst[j])==j:
                 n.append(lst[i])
-        mydict[k[i]] = n
+        mydict[len(l)] = n
         #print(lst)
         for h in range(len(lst)):
             if k[h]==max:
