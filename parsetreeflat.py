@@ -9,7 +9,7 @@ def parsetreeflat(s: str) -> str:
     +    +  + +
     This is a sentence.
     
-    TODO: 
+    TODO: recognize 
     """
     mytree = ""
     words = s.split(' ')
