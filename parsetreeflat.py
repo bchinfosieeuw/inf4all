@@ -3,7 +3,7 @@ def parsetreeflat(s: str) -> str:
     Generate a parse tree above a sentence.
     """
     mytree = ""
-    s.split(' ')
+    words = s.split(' ')
     print(s)
     return mytree
 
