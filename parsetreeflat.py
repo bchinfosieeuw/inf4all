@@ -1,6 +1,6 @@
 def parsetreeflat(s1: str) -> str:
     """
-    A.
+    .
     """
     mymin = len(s1)
     if len(s2) < len(s1):
