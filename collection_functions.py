@@ -303,8 +303,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         count += 1
     for i in range(len(lst)):
         #for j in range(len(lst[i])):
-            if k[i]==max:
-                n.append(lst[i])
+        #if k[i]==max:
+        #    n.append(lst[i])
             #else:
                 #m.append(lst[i])
         mydict[k[i]] = n
