@@ -30,7 +30,7 @@ def parsetreeflat(s: str) -> str:
     for i in range(topmiddle):
         if i%2==0:
             if "-" in mytreeW2:
-                mytreeS += " "
+                extraS+=1
             elif "+" in mytreeW2:
                 extraS+=1
                 break
