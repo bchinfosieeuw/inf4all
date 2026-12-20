@@ -350,8 +350,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             if max < k[count]:
                 max = k[count]
                 count += 1#tab
-        if k[i]==k[count-1]:
-            n.append(lst[i])
             #for l in lst:
                 #k.append(len(l))
             for i in range(len(lst)):
