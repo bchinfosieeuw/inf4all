@@ -309,6 +309,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             lst[i] = []
         q = []
         #j = 0
+    count = 0
     for l in lst:
         #for p in range(len(l)):
             #j += 1
@@ -317,7 +318,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             #break
             mydict[len(l)] = q
             break
-    count = 0
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
