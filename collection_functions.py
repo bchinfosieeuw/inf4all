@@ -310,6 +310,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     print(n)
     print(m)
     myset = mym-myn
+    print(myset)
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
