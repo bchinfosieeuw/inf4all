@@ -308,9 +308,9 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             #else:
                 #m.append(lst[i])
             #print(lst)
-            #for h in range(len(lst)):
-            #    if k[h]==max:
-            #        lst[h] = []
+            for h in range(len(lst)):
+                if k[h]==max:
+                    lst[h] = []
             #print(lst)
             q = []
             j = 0
