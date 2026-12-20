@@ -290,12 +290,10 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     >>> emmeren([[1,2,3]])
     {3: [[1, 2, 3]]}
     """
-    lstremem = lst
     mydict = {}
     k = []
     n = []
     m = []
-    q = []
     for l in lst:
         k.append(len(l))
     for i in range(len(lst)):
@@ -305,20 +303,10 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             #else:
                 #m.append(lst[i])
         mydict[k[i]] = n
+    #print(lst)
+    lst = s
     for h in range(len(lst)):
         if k[h]==3:
-            lst[h] = []
-    for i in range(len(lst)):
-        for j in range(len(k)):
-            if len(lst[j])==j:
-                n.append(lst[i])
-            #else:
-                #m.append(lst[i])
-        mydict[k[i]] = n
-    #print(lst)
-    #lst = lstremem
-    for h in range(len(lst)):
-        if k[h]==4:
             lst[h] = []
     #print(lst)
     ##print(n)
