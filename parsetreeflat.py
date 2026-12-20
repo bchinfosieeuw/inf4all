@@ -12,7 +12,7 @@ def parsetreeflat(s: str) -> str:
             #print("hallo")
     #for i in range(len(mytree1)):
     #    mytreestr += 
-    return mytreestr
+    return mytree1
 
 mystr = "This is a sentence."
 print(parsetreeflat(mystr))
