@@ -316,7 +316,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         for l in lsttrunc:
             for h in range(len(lst)):
                 if k[h]==max:
-                    lsttrunc[h] = []
+                    lst[h] = []
             for p in range(len(l)):
                 j += 1
                 if p!=len(l):
