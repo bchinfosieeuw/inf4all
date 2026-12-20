@@ -275,24 +275,52 @@ def get_valuable_letters(n: int) -> int:
 
 def emmeren(lst: list[int]) -> dict[str, int]:
     """
-    Return a dictionary with the length of a sublist as key, and the list of the sublists as value.
+    Return a dictionary with the length of a sublist as key, and the list of 
+    the sublists as value.
     
     >>> emmeren([[1,2,3], [3,4], [4,5]])
     {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
+    
+    >>> emmeren([[1,2,3,4], [3,4], [4,5]])
+    {3: [[1, 2, 3, 4]], 2: [[3, 4], [4, 5]]}
+    
+    >>> emmeren([[1,2,3], [3,4], [4,5], [6,7]])
+    {3: [[1, 2, 3]], 2: [[3, 4], [4, 5]]}
+    
+    >>> emmeren([[1,2,3]])
+    {3: [[1, 2, 3]]}
     """
     mydict = {}
     k = []
-    j = 0
+    n = []
+    m = []
+    max = 0
+    lstrem = lst
     for l in lst:
-        for i in range(len(l)):
-            j += 1
-            if i!=len(l):
-                k.append(l)
-                break
-        print(j)
-        if len(l)!=j:
-            mydict[len(l)] = k
-            k = []
+        k.append(len(l))
+        if max < k[0]:
+            max = k[0]
+    for i in range(len(lst)):
+        for j in range(len(lst[i])):
+            if len(k)==j:
+                n.append(lst[i])
+            #else:
+                #m.append(lst[i])
+        mydict[k[i]] = n
+        #print(lst)
+        for h in range(len(lst)):
+            if k[h]==max:
+                lst[h] = []
+        #print(lst)
+        q = []
+        j = 0
+        for l in lst:
+            for p in range(len(l)):
+                j += 1
+                if p!=len(l):
+                    q.append(l)
+                    break
+        mydict[len(l)] = q
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
