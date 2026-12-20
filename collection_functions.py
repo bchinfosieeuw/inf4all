@@ -291,8 +291,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     {3: [[1, 2, 3]]}
     """
     mydict = {}
-    k = {}
-    n = []
+    k = []
+    n = {}
     m = []
     for l in lst:
         k.append(len(l))
