@@ -304,7 +304,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 #m.append(lst[i])
         mydict[k[i]] = n
     mylist = []
-    
+    mylist = 
     print(n)
     print(m)
     return mydict
