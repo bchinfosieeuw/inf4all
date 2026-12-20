@@ -301,10 +301,10 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     for i in range(len(lst)):
         for j in range(len(k)):
             if len(lst[j])==j:
-                q.append(lst[i])
+                n.append(lst[i])
             #else:
                 #m.append(lst[i])
-        mydict[k[i]] = q
+        mydict[k[i]] = n
     for h in range(len(lst)):
         if k[h]==3:
             lst[h] = []
