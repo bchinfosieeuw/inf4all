@@ -2,12 +2,12 @@ def parsetreeflat(s: str) -> str:
     """
     Generate a parse tree above a sentence.
     
-    
-     +
-+----+--+
-+    +  +-+
-+    +  + +
-This is a sentence.
+    Desired output:
+         +
+    +----+--+
+    +    +  +-+
+    +    +  + +
+    This is a sentence.
     """
     mytree = ""
     words = s.split(' ')
