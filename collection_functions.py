@@ -313,15 +313,15 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             for h in range(len(lst)):
                 if k[h]==max:
                     lst[h] = []
-                    #print(lst)
-                    q = []
-                    j = 0
-                    for l in lst:
-                        for p in range(len(l)):
-                            j += 1
-                            if p!=len(l):
-                                q.append(l)
-                                break
+        #print(lst)
+        q = []
+        j = 0
+        for l in lst:
+            for p in range(len(l)):
+                j += 1
+                if p!=len(l):
+                    q.append(l)
+                    break
         mydict[len(l)] = q
     return mydict
     
