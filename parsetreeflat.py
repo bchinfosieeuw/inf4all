@@ -5,6 +5,8 @@ def parsetreeflat(s: str) -> str:
     mytree = ""
     words = s.split(' ')
     mytree1 = ""
+    mytree2 = ""
+    mytree3 = ""
     for i in range(len(words)):
         if words[i]!=" ":
             mytree1 += "+"
