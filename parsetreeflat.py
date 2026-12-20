@@ -4,6 +4,7 @@ def parsetreeflat(s: str) -> str:
     """
     mytree = ""
     words = s.split(' ')
+    mytreeT = ""
     mytreeW1 = ""
     mytreeR = ""
     mytreeW2 = ""
