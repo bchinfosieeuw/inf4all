@@ -368,7 +368,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     #n = k#selection_sort(k)
     print(n)
     for l in lst:
-        if n[i]==n[i-1]:
+        if k[i]==k[i-1]:
             m.append(lst[i])
             i+=1
         else:
