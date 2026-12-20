@@ -308,7 +308,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             q.append(lst[i])
                     #break
             mydict[k[i]] = q
-            mydict[k[i]] = n
+        mydict[k[i]] = n
         if k[i]==max:
             lst[i] = []
         #j = 0
