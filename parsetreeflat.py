@@ -39,6 +39,7 @@ def parsetreeflat(s: str) -> str:
     mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
     return mytree
 
+if __name__ == '__main__':
 mystr = "This is a sentence."
 print(parsetreeflat(mystr))
 print(mystr)
