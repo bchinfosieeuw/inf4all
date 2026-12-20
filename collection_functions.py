@@ -303,7 +303,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             #else:
                 #m.append(lst[i])
         mydict[k[i]] = n
-        if k[i]==k[i-1]:
+        if k[i]==k[i-2]:
             print("hall", k[i])
             i+=1
     #print(lst)
