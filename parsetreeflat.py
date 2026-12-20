@@ -30,7 +30,7 @@ def parsetreeflat(s: str) -> str:
     mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
     return mytree
 
-mystr = "This is aa sentence."
+mystr = "This is a sentence."
 print(parsetreeflat(mystr))
 print(mystr)
 mystr = "This is aa sentence."
