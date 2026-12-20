@@ -379,6 +379,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             else:
                 breakbool = True
                 break
+        if breakbool==True:
+            break
         m = []
         #i+=1
     return mydict
