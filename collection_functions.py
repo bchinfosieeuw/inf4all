@@ -351,8 +351,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             if k[i]!=i:
                 m.append(lst[i])
                 break
-            else:
-                m = []
             mydict[k[i]] = m
     return mydict
     
