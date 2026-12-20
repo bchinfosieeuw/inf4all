@@ -375,7 +375,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             else:
                 mydict[k[i]] = m
             j+=1
-        m = []
+        #m = []
         i+=1
     return mydict
     
