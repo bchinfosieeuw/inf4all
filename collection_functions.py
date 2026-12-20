@@ -368,9 +368,9 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     #print(k)
     n = k#selection_sort(k)
     #n = list(set(n))
-    print(n)
+    #print(n)
     for q in range(len(n)):
-        i = 0
+        #i = 0
         for p in lst:
             #print(q)
             if len(p)==q+0:
@@ -378,7 +378,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 #print(m)
                 mydict[p[0]] = m
         m = []
-        i+=1
+        #i+=1
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
