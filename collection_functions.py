@@ -344,6 +344,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     max = 0
     count = 0
     q = []
+    for l in lst:
+        k.append(len(l))
     for i in range(len(lst)):
         for l in lst:
             k.append(len(l))
