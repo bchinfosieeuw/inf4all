@@ -369,7 +369,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     print(n)
     for l in lst:
         if n[i]!=i:
-            mydict[n[i]] = l
+            m.append(l)
+        mydict[n[i]] = m
         #m = []
         i += 1
     return mydict
