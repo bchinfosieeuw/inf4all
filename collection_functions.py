@@ -318,8 +318,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         if i==len(l):
             q = []
         else:
+            mydict[len(l)] = q
             break
-        mydict[len(l)] = q
     return mydict
     
 #print(emmeren([[1,2,3], [3,4], [4,5]]))
