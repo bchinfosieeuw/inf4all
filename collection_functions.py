@@ -310,11 +310,11 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             lst[i] = []
         #j = 0
     q = []
-    for i in range(len(lst)):
+    for l in lst:
             #for p in range(len(l)):
                 #j += 1
             #if i==len(l):
-        q.append(k[i])
+        q.append(l)
                 #break
         mydict[len(l)] = q
         q = []
