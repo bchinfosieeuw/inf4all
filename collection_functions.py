@@ -307,7 +307,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
                 m.append(lst[i])
     print(n)
     print(m)
-    myset = set(m)-myn
+    myset = set(m)-set(n)
     print(myset)
     return mydict
     
