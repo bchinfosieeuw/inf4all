@@ -40,9 +40,9 @@ def parsetreeflat(s: str) -> str:
     return mytree
 
 if __name__ == '__main__':
-mystr = "This is a sentence."
-print(parsetreeflat(mystr))
-print(mystr)
-mystr = "This is aa sentence."#aaa aaaa aaaaa
-print(parsetreeflat(mystr))
-print(mystr)
+    mystr = "This is a sentence."
+    print(parsetreeflat(mystr))
+    print(mystr)
+    mystr = "This is aa sentence."#aaa aaaa aaaaa
+    print(parsetreeflat(mystr))
+    print(mystr)
