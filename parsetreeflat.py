@@ -10,7 +10,7 @@ def parsetreeflat(s: str) -> str:
         if words[1]!=" ":
             mytree1.append("H")
             #print("hallo")
-    for i in mytree1:
+    for c in mytree1:
         
     return mytreestr
 
