@@ -303,6 +303,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
             else:
                 m.append(lst[i])
     print(n)
+    
     print(m)
     return mydict
     
