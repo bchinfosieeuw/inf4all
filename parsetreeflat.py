@@ -11,6 +11,7 @@ def parsetreeflat(s: str) -> str:
             for j in range(len(words[i])):
                 if "." not in words[i]:
                     mytree1 += " "
+        
     return mytree1
 
 mystr = "This is a sentence."
