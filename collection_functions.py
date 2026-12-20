@@ -364,7 +364,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     i = 0
     for l in lst:
         k.append(len(l))
-    print(k)
+    #print(k)
     n = selection_sort(k)
     print(n)
     for l in lst:
