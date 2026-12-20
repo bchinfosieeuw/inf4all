@@ -369,6 +369,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     n = k#selection_sort(k)
     n = list(set(n))
     print(n)
+    breakbool = False
     for q in range(len(n)):
         for p in lst:
             #print(q)
