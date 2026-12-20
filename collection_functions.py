@@ -369,8 +369,8 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     n = selection_sort(k)
     n = list(set(n))
     print(n)
-    for p in lst:
-        for q in range(len(n)):
+    for q in range(len(n)):
+        for p in lst:
             print(len(p))
             if len(p)==q:
                 m.append(p)
