@@ -5,4 +5,4 @@ def parsetreeflat(s1: str) -> str:
     
     return mytree
 
-parsetreeflat
+print(parsetreeflat
