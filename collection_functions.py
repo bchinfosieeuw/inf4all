@@ -362,6 +362,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     count = 0
     q = []
     i = 0
+    mybool = False
     for l in lst:
         k.append(len(l))
     #print(k)
