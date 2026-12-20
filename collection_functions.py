@@ -371,8 +371,6 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         if k[i]==i:
             if n[i]==n[i-1]:
                 m.append(lst[i])
-            else:
-                m = []
         mydict[n[i]] = m
     return mydict
     
