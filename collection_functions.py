@@ -305,7 +305,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
         mydict[k[i]] = n
     print(lst)
     for h in range(len(lst)):
-        if :
+        if k[]:
             lst.remove(lst[h])
     print(lst)
     print(n)
