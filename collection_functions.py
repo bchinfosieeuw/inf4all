@@ -299,7 +299,7 @@ def emmeren(lst: list[int]) -> dict[str, int]:
     for q in range(len(lst)):
         i = 0
         for p in lst:
-            if len(p)-k[i]==q:
+            if len(p)-k[i]==0:
                 m.append(p)
                 mydict[p[q]+i] = m
             i+=1#
