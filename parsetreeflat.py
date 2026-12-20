@@ -1,4 +1,4 @@
-def parsetreeflat(s: str) -> str:
+def parsetreeflat(s: list) -> str:
     """
     Generate a parse tree above a sentence.
     """
