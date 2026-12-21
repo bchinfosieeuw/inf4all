@@ -45,7 +45,7 @@ def parsetree(s: str) -> str:
                 mytreeT += " "
                 break
         else:
-            i+=1
+            extraS[i]+=1
     mytreeT += "+"
     mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
     return mytree
