@@ -40,7 +40,7 @@ def parsetree(s: str) -> str:
     mytreeT += "+"
     mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
     return mytree
-2222222
+
 if __name__ == '__main__':
     mystr = "This is a sentence."
     print(parsetree(mystr))
