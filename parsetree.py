@@ -13,7 +13,7 @@ def parsetree(s: str) -> str:
     generate multiple mytreeW3.
     TODO: make parsetree(str) for chunk.py, splitting on ']'
     TODO: make treeparse(str) for converting parsetrees back to sentence 
-    structure.
+    structure, eventually chunk structure.
     """
     mytree = ""
     words = s.split(' ')
