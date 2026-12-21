@@ -44,8 +44,6 @@ def parsetree(s: str) -> str:
             mytreeT = ""
             for j in range(extraS[i]-1):
                 mytreeT += " "
-                if extraS[i]!=0 and extraS[i]!=1:
-                    break
         elif extraS[i]!=0 and extraS[i]!=1:
             break
     mytreeT += "+"
