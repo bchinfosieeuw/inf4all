@@ -12,7 +12,7 @@ def parsetree(s: str) -> str:
     TODO: recognize subject(phrase), verb(phrase) and object(phrase) to 
     generate multiple mytreeW3.
     TODO: make parsetree(str) for chunk.py, splitting on ']'
-    TODO: make treeparse(str) for 
+    TODO: make treeparse(str) for converting 
     """
     mytree = ""
     words = s.split(' ')
