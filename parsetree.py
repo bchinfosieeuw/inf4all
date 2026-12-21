@@ -14,7 +14,6 @@ def parsetree(s: str) -> str:
     mytree = ""
     words = s.split(' ')
     extraS = []
-    mytreeS = ""
     mytreeT = ""
     mytreeW1 = ""
     mytreeR = ""
