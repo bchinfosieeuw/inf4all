@@ -35,7 +35,7 @@ def parsetree(s: str) -> str:
     #topmiddle = len(mytreeW2)//2
     for i in range(len(mytreeW2)):
         if mytreeW2=="+"
-        extraS += 1
+            extraS += 1
     for i in range(extraS):
         mytreeT += " "
     mytreeT += "+"
