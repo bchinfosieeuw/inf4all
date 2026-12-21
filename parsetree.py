@@ -9,7 +9,7 @@ def parsetree(s: str) -> str:
     +    +  + +
     This is a sentence.
     
-    TODO: recognize subject(phrase), verb and object to generate mytreeW3.
+    TODO: recognize subject(phrase), verb(phrase) and object(phrase) to generate mytreeW3.
     TODO: make parsetree(str) for chunk.py, splitting on ']'
     """
     mytree = ""
