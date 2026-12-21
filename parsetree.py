@@ -33,8 +33,8 @@ def parsetree(s: str) -> str:
                 if "." not in words[i]:
                     mytreeW2 += "-"
     #topmiddle = len(mytreeW2)//2
-    for mytreeW2 in "+":
-        k+=1
+    for "+" in mytreeW2:
+        k+=
     for i in range(extraS):
         mytreeT += " "
     mytreeT += "+"
