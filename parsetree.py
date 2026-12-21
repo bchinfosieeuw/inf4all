@@ -14,7 +14,7 @@ def parsetree(s: str) -> str:
     mytree = ""
     words = s.split(' ')
     extraS = []
-    mytreeS = ""#TOBE determined for placing top + only above + of mytreeW2 somewhere in the middle.
+    mytreeS = ""
     mytreeT = ""
     mytreeW1 = ""
     mytreeR = ""
