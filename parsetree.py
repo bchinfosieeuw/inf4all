@@ -38,7 +38,7 @@ def parsetree(s: str) -> str:
         else:
             extraS.append(0)
     #print(extraS)
-    for i in range(4, len(mytreeW2)+1):
+    for i in range(1, len(mytreeW2)+1):
         if extraS[i]==i:
             mytreeT = ""
             for j in range(extraS[i]):
