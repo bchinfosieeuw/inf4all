@@ -10,7 +10,7 @@ def parsetree(s: str) -> str:
     This is a sentence.
     
     TODO: recognize subject, verb and object to generate mytreeW3.
-    TODO: make parsetree(str) 
+    TODO: make parsetree(str) for 
     """
     mytree = ""
     words = s.split(' ')
