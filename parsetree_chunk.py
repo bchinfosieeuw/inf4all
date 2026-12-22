@@ -27,7 +27,7 @@ def parsetree_chunk(s: str) -> str:
     mytree = ""
     chunks = s.split(',')
     extraS = []
-    mytreeT = ""
+    treeRoot = ""
     treeChunk1 = ""
     treeNewlines = ""
     treeChunk2 = ""
@@ -51,15 +51,15 @@ def parsetree_chunk(s: str) -> str:
             extraS.append(0)
     for i in range(len(treeChunk2)+1):
         if extraS[i]==i:
-            mytreeT = ""
+            treeRoot = ""
             for j in range(extraS[i]-1):
-                mytreeT += " "
+                treeRoot += " "
             if extraS[i]!=0 and extraS[i]!=1:
                 break
         elif extraS[i]!=0 and extraS[i]!=1:
             break
-    mytreeT += "+"
-    mytree = mytreeT + treeNewlines + treeChunk2 + treeNewlines + treeChunk1
+    treeRoot += "+"
+    mytree = treeRoot + treeNewlines + treeChunk2 + treeNewlines + treeChunk1
     return mytree
 
 if __name__ == '__main__':
