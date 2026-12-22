@@ -64,5 +64,5 @@ if __name__ == '__main__':
     mystr2 = "This is aaa sentence."
     mystr3 = "Thisssss isssss a sentence."
     mystr4 = "A sentence isssss this."
-    print(parsetree(mystr))
-    print(mystr)
+    print(parsetree(mystr1))
+    print(mystr1)
