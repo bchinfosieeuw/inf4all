@@ -11,7 +11,7 @@ def parsetree(s: str) -> str:
     
                +
     +----------+------+
-    +-+
+    +-+                 #mytreeW3
     + +        +      +
     A sentence isssss this.
     
