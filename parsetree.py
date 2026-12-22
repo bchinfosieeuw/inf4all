@@ -5,7 +5,7 @@ def parsetree(s: str) -> str:
     Desired output:
          +
     +----+--+
-    +    +  +-+ #mytreeW3
+    +    +  +-+#mytreeW3
     +    +  + +
     This is a sentence.
     
