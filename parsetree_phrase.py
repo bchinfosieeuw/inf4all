@@ -22,7 +22,7 @@ def parsetree_phrase(s: str) -> str:
     treeSpaces = []
     mytreeT = ""
     mytreeW1 = ""
-    mytreeR = ""
+    treeNewlines = ""
     mytreeW2 = ""
     for i in range(len(words)):
         if words[i]!=" ":
@@ -30,7 +30,7 @@ def parsetree_phrase(s: str) -> str:
             for j in range(len(words[i])):
                 if "." not in words[i]:
                     mytreeW1 += " "
-    mytreeR += "\n"
+    treeNewlines += "\n"
     for i in range(len(words)):
         if words[i]!=" ":
             mytreeW2 += "+"
@@ -54,7 +54,7 @@ def parsetree_phrase(s: str) -> str:
         elif treeSpaces[i]!=0 and treeSpaces[i]!=1:
             break
     mytreeT += "+"
-    mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
+    mytree = mytreeT + treeNewlines + mytreeW2 + treeNewlines + mytreeW1
     return mytree
 
 if __name__ == '__main__':
