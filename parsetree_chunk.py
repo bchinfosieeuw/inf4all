@@ -31,9 +31,7 @@ def parsetree_chunk(s: str) -> str:
         if words[i]!=" ":
             mytreeW1 += "+"
             for j in range(len(words[i])):
-                if ("." not in words[i] and "," not in words[i] 
-                and ";" not in words[i] and ":" not in words[i] 
-                and "!" not in words[i] and "?" not in words[i]):
+                if ".,;:!?" not in words[i]:
                     mytreeW1 += " "
     mytreeR += "\n"
     for i in range(len(words)):
@@ -62,7 +60,7 @@ def parsetree_chunk(s: str) -> str:
 
 if __name__ == '__main__':
     mystr1 = "[This],[is],[a sentence.]"
-    mystr2 = "[[This],[is],[a sentence!]]"
+    mystr2 = "[[This],[is],[a sentence.]]"
     mystr3 = "[A sentence],[is],[this.]"
     mystr4 = "[[A sentence],[is],[this.]]"
     print(parsetree_chunk(mystr2))
