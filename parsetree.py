@@ -67,4 +67,4 @@ if __name__ == '__main__':
     print(parsetree(mystr1))
     print(mystr1)
     print(parsetree(mystr4))
-    print(mystr1)
+    print(mystr4)
