@@ -10,7 +10,7 @@ def parsetree(s: str) -> str:
     [This],[is],[a sentence.]
     
                 +
-    +-----------+--+
+    +------------+--+
     +--+        +  + #mytreeW3
     +  +        +  +
     [A sentence.],[is],[this.]
