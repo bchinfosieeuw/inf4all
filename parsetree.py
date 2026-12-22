@@ -10,10 +10,10 @@ def parsetree(s: str) -> str:
     This is a sentence.
     
                +
-    +----------+------+
-    +-+        +      + #mytreeW3
+    +----------+--+
+    +-+        + #mytreeW3
     + +        +      +
-    A sentence isssss this.
+    A sentence is this.
     
     TODO: recognize subject(phrase), verb(phrase) and object(phrase) to 
     generate multiple mytreeW3.
