@@ -13,6 +13,7 @@ def parsetree_chunk(s: str) -> str:
     +             +    +
     [A sentence.],[is],[this.]
     
+    TODO: interpunction for chunk
     TODO: recognize subject(phrase), verb(phrase) and object(phrase) to 
     chunk these phrases.
     TODO: combine parsetree(str) and parsetree_chunk(str) into gentree(str): 
