@@ -1,4 +1,4 @@
-def parsetree(s: str) -> str:
+def parsetree_phrase(s: str) -> str:
     """
     Generate a parse tree above a sentence.
     
@@ -15,7 +15,7 @@ def parsetree(s: str) -> str:
     + +        +  +
     A sentence is this.
     
-    TODO: let mytreeW3 be handled by parsetree_chunk.py.
+    TODO: let mytreeW3 be handled by parsetree_phrase_chunk.py.
     """
     mytree = ""
     words = s.split(' ')
@@ -62,7 +62,7 @@ if __name__ == '__main__':
     mystr2 = "This is aaa sentence."
     mystr3 = "Thisssss isssss a sentence."
     mystr4 = "A sentence is this."
-    print(parsetree(mystr1))
+    print(parsetree_phrase(mystr1))
     print(mystr1)
-    print(parsetree(mystr4))
+    print(parsetree_phrase(mystr4))
     print(mystr4)
