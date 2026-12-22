@@ -29,14 +29,14 @@ def parsetree(s: str) -> str:
     mytreeR = ""
     mytreeW2 = ""
     for i in range(len(words)):
-        if words[i]!="]":
+        if words[i]!=" ":
             mytreeW1 += "+"
             for j in range(len(words[i])):
                 if "." not in words[i]:
                     mytreeW1 += " "
     mytreeR += "\n"
     for i in range(len(words)):
-        if words[i]!="]":
+        if words[i]!=" ":
             mytreeW2 += "+"
             for j in range(len(words[i])):
                 if "." not in words[i]:
@@ -60,7 +60,7 @@ def parsetree(s: str) -> str:
     return mytree
 
 if __name__ == '__main__':
-    mystr1 = "[[This],[is],[a sentence.]]"
+    mystr1 = "[[This],[is], [a sentence.]]"
     mystr2 = "This is aaa sentence."
     mystr3 = "Thisssss isssss a sentence."
     mystr4 = "[[A sentence.], [is], [this.]]"
