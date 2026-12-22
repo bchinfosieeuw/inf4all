@@ -9,7 +9,7 @@ def parsetree_phrase(s: str) -> str:
     +    +  + +
     This is a phrase.
     
-             +
+      +
     +--------+--+
     +-+      +  + #treeWord3
     + +      +  +
