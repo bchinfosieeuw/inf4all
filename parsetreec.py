@@ -30,7 +30,7 @@ def parsetree(s: str) -> str:
     mytreeW2 = ""
     for i in range(len(words)):
         if words[i]!=",[":
-            mytreeW1 += "+ "
+            mytreeW1 += "+"
             for j in range(len(words[i])):
                 if "." not in words[i]:
                     mytreeW1 += " "
@@ -55,7 +55,7 @@ def parsetree(s: str) -> str:
                 break
         elif extraS[i]!=0 and extraS[i]!=1:
             break
-    mytreeT += "+"
+    mytreeT += " +"
     mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
     return mytree
 
