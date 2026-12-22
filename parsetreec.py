@@ -22,7 +22,7 @@ def parsetree(s: str) -> str:
     structure, eventually chunk structure.
     """
     mytree = ""
-    words = s.split('],')
+    words = s.split(',[')
     extraS = []
     mytreeT = ""
     mytreeW1 = ""
