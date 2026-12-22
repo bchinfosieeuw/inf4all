@@ -63,6 +63,6 @@ if __name__ == '__main__':
     mystr = "Thisssss isssss a sentence."
     print(parsetree(mystr))
     print(mystr)
-    mystr = "Thisssss isssss a sentence."
+    mystr = "Thisssss isssss this."
     print(parsetree(mystr))
     print(mystr)
