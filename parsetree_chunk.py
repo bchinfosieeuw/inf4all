@@ -63,7 +63,7 @@ if __name__ == '__main__':
     mystr2 = "[[This],[is],[a sentence.]]"
     mystr3 = "[A sentence],[is],[this.]"
     mystr4 = "[[A sentence],[is],[this.]]"
-    print(parsetree_chunk(mystr1))
-    print(mystr1)
+    print(parsetree_chunk(mystr2))
+    print(mystr2)
     print(parsetree_chunk(mystr3))
     print(mystr3)
