@@ -11,6 +11,7 @@ def parsetree(s: str) -> str:
     
                +
     +-+--------+------+
+    +
     + +        +      +
     A sentence isssss this.
     
