@@ -1,4 +1,4 @@
-def parsetreeChunk(s: str) -> str:
+def parsetree_chunk(s: str) -> str:
     """
     Generate a parse tree above a chunk structure.
     
