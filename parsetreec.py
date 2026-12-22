@@ -10,7 +10,7 @@ def parsetree(s: str) -> str:
     
                   +
     +-------------+----+
-    +  +          +    +
+    +             +    +
     [A sentence.],[is],[this.]
     
     TODO: recognize subject(phrase), verb(phrase) and object(phrase) to 
