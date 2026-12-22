@@ -15,7 +15,7 @@ def parsetree(s: str) -> str:
     + +        +  +
     A sentence is this.
     
-    TODO: mytreeW3 .
+    TODO: mytreeW3 is handled by parsetree_chunk.py.
     TODO: make parsetree(str) for chunk.py, splitting on ']'
     TODO: make treeparse(str) for converting parsetrees back to sentence 
     structure, eventually chunk structure.
