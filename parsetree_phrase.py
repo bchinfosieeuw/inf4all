@@ -19,7 +19,7 @@ def parsetree_phrase(s: str) -> str:
     """
     mytree = ""
     words = s.split(' ')
-    extraS = []
+    treeSpaces = []
     mytreeT = ""
     mytreeW1 = ""
     mytreeR = ""
@@ -41,17 +41,17 @@ def parsetree_phrase(s: str) -> str:
                     mytreeW2 += "-"
     for i in range(len(mytreeW2)+1):
         if mytreeW2[i-1]=="+":
-            extraS.append(i)
+            treeSpaces.append(i)
         else:
-            extraS.append(0)
+            treeSpaces.append(0)
     for i in range(len(mytreeW2)+1):
-        if extraS[i]==i:
+        if treeSpaces[i]==i:
             mytreeT = ""
-            for j in range(extraS[i]-1):
+            for j in range(treeSpaces[i]-1):
                 mytreeT += " "
-            if extraS[i]!=0 and extraS[i]!=1:
+            if treeSpaces[i]!=0 and treeSpaces[i]!=1:
                 break
-        elif extraS[i]!=0 and extraS[i]!=1:
+        elif treeSpaces[i]!=0 and treeSpaces[i]!=1:
             break
     mytreeT += "+"
     mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
