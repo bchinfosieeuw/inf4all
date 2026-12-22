@@ -15,7 +15,7 @@ def parsetree_chunk(s: str) -> str:
     
     TODO: interpunction for chunk
     TODO: make string from list
-    TODO: 
+    TODO: recognize double opening [[
     TODO: recognize subject(phrase), verb(phrase) and object(phrase) to 
     chunk these phrases.
     TODO: combine parsetree(str) and parsetree_chunk(str) into gentree(str): 
