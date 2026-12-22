@@ -20,29 +20,29 @@ def parsetree_chunk(s: str) -> str:
     TODO: recognize subject(phrase), verb(phrase) and object(phrase) to 
     chunk these phrases.
     TODO: combine parsetree_phrase(str) and parsetree_chunk(str) into gentree(str): 
-    within a chunk, parsetree_phrase(str) must be used to separate words within []
+    within a chunk, parsetree_phrase(str) must be used to separate chunks within []
     TODO: make parsetree(str) for converting gentrees back to sentence 
     and chunk structure.
     """
     mytree = ""
-    words = s.split(',')
+    chunks = s.split(',')
     extraS = []
     mytreeT = ""
     mytreeW1 = ""
     mytreeR = ""
     mytreeW2 = ""
-    for i in range(len(words)):
-        if words[i]!=" ":
+    for i in range(len(chunks)):
+        if chunks[i]!=" ":
             mytreeW1 += "+"
-            for j in range(len(words[i])):
-                if "." not in words[i]:
+            for j in range(len(chunks[i])):
+                if "." not in chunks[i]:
                     mytreeW1 += " "
     mytreeR += "\n"
-    for i in range(len(words)):
-        if words[i]!=" ":
+    for i in range(len(chunks)):
+        if chunks[i]!=" ":
             mytreeW2 += "+"
-            for j in range(len(words[i])):
-                if "." not in words[i]:
+            for j in range(len(chunks[i])):
+                if "." not in chunks[i]:
                     mytreeW2 += "-"
     for i in range(len(mytreeW2)+1):
         if mytreeW2[i-1]=="+":
