@@ -55,6 +55,7 @@ def parsetree_chunk(s: str) -> str:
         elif extraS[i]!=0 and extraS[i]!=1:
             break
     mytreeT += "+"
+    mytreeT += "+"
     mytree = mytreeT + mytreeR + mytreeW2 + mytreeR + mytreeW1
     return mytree
 
