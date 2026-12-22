@@ -16,7 +16,7 @@ def parsetree_chunk(s: str) -> str:
     TODO: recognize subject(phrase), verb(phrase) and object(phrase) to 
     chunk these phrases.
     TODO: combine parsetree(str) and parsetree_chunk(str): within a chunk 
-    parsetree(str) must be used to separate words
+    parsetree(str) must be used to separate words within []
     TODO: make treeparse(str) for converting parsetrees back to sentence 
     structure, eventually chunk structure.
     """
