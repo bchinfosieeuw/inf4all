@@ -46,7 +46,7 @@ def parsetree_chunk(s: str) -> str:
             extraS.append(0)
     for i in range(len(mytreeW2)+1):
         if extraS[i]==i:
-            mytreeT = " "
+            mytreeT = ""
             for j in range(extraS[i]-1):
                 mytreeT += " "
             if extraS[i]!=0 and extraS[i]!=1:
