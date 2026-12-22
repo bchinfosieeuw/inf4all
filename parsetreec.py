@@ -5,13 +5,11 @@ def parsetree(s: str) -> str:
     Desired output:
            +
     +------+----+
-    +      +    +--+ #mytreeW3
     +      +    +  +
     [This],[is],[a sentence.]
     
                   +
     +-------------+----+
-    +--+          +    + #mytreeW3
     +  +          +    +
     [A sentence.],[is],[this.]
     
