@@ -12,7 +12,7 @@ def parsetree(s: str) -> str:
                +
     +----------+--+
     +-+        +  + #mytreeW3
-    + +        +      +
+    + +        +  +
     A sentence is this.
     
     TODO: recognize subject(phrase), verb(phrase) and object(phrase) to 
