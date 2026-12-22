@@ -5,46 +5,46 @@ def parsetree_phrase(s: str) -> str:
     Desired output:
          +
     +----+--+
-    +    +  +-+ #mytreeW3
+    +    +  +-+ #treeWord3
     +    +  + +
     This is a sentence.
     
                +
     +----------+--+
-    +-+        +  + #mytreeW3
+    +-+        +  + #treeWord3
     + +        +  +
     A sentence is this.
     
-    TODO: let mytreeW3 be handled by parsetree_phrase_chunk.py.
+    TODO: let treeWord3 be handled by parsetree_phrase_chunk.py.
     """
     mytree = ""
     words = s.split(' ')
     treeSpaces = []
     mytreeT = ""
-    mytreeW1 = ""
+    treeWord1 = ""
     treeNewlines = ""
-    mytreeW2 = ""
+    treeWord2 = ""
     for i in range(len(words)):
         if words[i]!=" ":
-            mytreeW1 += "+"
+            treeWord1 += "+"
             for j in range(len(words[i])):
                 if "." not in words[i]:
-                    mytreeW1 += " "
+                    treeWord1 += " "
     treeNewlines += "\n"
     for i in range(len(words)):
         if words[i]!=" ":
-            mytreeW2 += "+"
+            treeWord2 += "+"
             for j in range(len(words[i])):
                 if ("." not in words[i] and "," not in words[i] 
                 and ";" not in words[i] and ":" not in words[i] 
                 and "!" not in words[i] and "?" not in words[i]):
-                    mytreeW2 += "-"
-    for i in range(len(mytreeW2)+1):
-        if mytreeW2[i-1]=="+":
+                    treeWord2 += "-"
+    for i in range(len(treeWord2)+1):
+        if treeWord2[i-1]=="+":
             treeSpaces.append(i)
         else:
             treeSpaces.append(0)
-    for i in range(len(mytreeW2)+1):
+    for i in range(len(treeWord2)+1):
         if treeSpaces[i]==i:
             mytreeT = ""
             for j in range(treeSpaces[i]-1):
@@ -54,7 +54,7 @@ def parsetree_phrase(s: str) -> str:
         elif treeSpaces[i]!=0 and treeSpaces[i]!=1:
             break
     mytreeT += "+"
-    mytree = mytreeT + treeNewlines + mytreeW2 + treeNewlines + mytreeW1
+    mytree = mytreeT + treeNewlines + treeWord2 + treeNewlines + treeWord1
     return mytree
 
 if __name__ == '__main__':
