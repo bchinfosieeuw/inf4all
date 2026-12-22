@@ -5,7 +5,7 @@ def parsetree(s: str) -> str:
     Desired output:
            +
     +------+----+
-    +      +    +  +
+    +      +    +
     [This],[is],[a sentence.]
     
                   +
