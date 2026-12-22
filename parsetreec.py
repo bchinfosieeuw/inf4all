@@ -3,10 +3,10 @@ def parsetree(s: str) -> str:
     Generate a parse tree above a sentence.
     
     Desired output:
-         +
+           +
     +------+----+
-    +    +  +-+ #mytreeW3
-    +    +  + +
+    +      +    +-+ #mytreeW3
+    +      +    + +
     [This],[is],[a sentence.]
     
                +
