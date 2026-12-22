@@ -22,7 +22,7 @@ def parsetree(s: str) -> str:
     structure, eventually chunk structure.
     """
     mytree = ""
-    words = s.split('')
+    words = s.split(' ')
     extraS = []
     mytreeT = ""
     mytreeW1 = ""
@@ -60,7 +60,7 @@ def parsetree(s: str) -> str:
     return mytree
 
 if __name__ == '__main__':
-    mystr1 = "[[This],[is],[a sentence.]]"
+    mystr1 = "[[This],[is], [a sentence.]]"
     mystr2 = "This is aaa sentence."
     mystr3 = "Thisssss isssss a sentence."
     mystr4 = "[[A sentence.], [is], [this.]]"
