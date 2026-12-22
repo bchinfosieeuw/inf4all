@@ -61,7 +61,7 @@ def parsetree(s: str) -> str:
 
 if __name__ == '__main__':
     mystr1 = "[This],[is],[a sentence.]"
-    mystr2 = "This is aaa sentence."
+    mystr1 = "[[This],[is],[a sentence.]]"
     mystr3 = "Thisssss isssss a sentence."
     mystr4 = "[A sentence.],[is],[this.]"
     print(parsetree(mystr1))
