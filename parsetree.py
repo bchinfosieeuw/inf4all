@@ -60,15 +60,15 @@ def parsetree(s: str) -> str:
     return mytree
 
 if __name__ == '__main__':
-    mystr = "This is a sentence."
+    mystr1 = "This is a sentence."
     print(parsetree(mystr))
     print(mystr)
-    mystr = "This is aaa sentence."
+    mystr2 = "This is aaa sentence."
     print(parsetree(mystr))
     print(mystr)
-    mystr = "Thisssss isssss a sentence."
+    mystr3 = "Thisssss isssss a sentence."
     print(parsetree(mystr))
     print(mystr)
-    mystr = "A sentence isssss this."
+    mystr4 = "A sentence isssss this."
     print(parsetree(mystr))
     print(mystr)
