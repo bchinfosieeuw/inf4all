@@ -10,7 +10,7 @@ def parsetree(s: str) -> str:
     This is a sentence.
     
                +
-    +-+--------+------+
+      +--------+------+
     + +        +      +
     A sentence isssss this.
     
