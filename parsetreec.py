@@ -63,7 +63,7 @@ if __name__ == '__main__':
     mystr1 = "[[This], [is], [a sentence.]]"
     mystr2 = "This is aaa sentence."
     mystr3 = "Thisssss isssss a sentence."
-    mystr1 = "[[A sentence.], [is], [a sentence.]]"
+    mystr1 = "[[A sentence.], [is], [this.]]"
     print(parsetree(mystr1))
     print(mystr1)
     print(parsetree(mystr4))
