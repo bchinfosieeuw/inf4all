@@ -32,8 +32,8 @@ def parsetree_chunk(s: str) -> str:
             mytreeW1 += "+"
             for j in range(len(words[i])):
                 if ("." in words[i] or "," in words[i] 
-                and ";" in words[i] and ":" in words[i] 
-                and "!" in words[i] and "?" in words[i]):
+                or ";" in words[i] or ":" in words[i] 
+                or "!" in words[i] or "?" in words[i]):
                     mytreeW1 += " "
     mytreeR += "\n"
     for i in range(len(words)):
