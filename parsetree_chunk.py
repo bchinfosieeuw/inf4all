@@ -31,7 +31,7 @@ def parsetree_chunk(s: str) -> str:
         if words[i]!="[[":
             mytreeW1 += " "
             i -= 1
-        if words[i]!=" ":
+        elif words[i]!=" ":
             mytreeW1 += "+"
             for j in range(len(words[i])):
                 if "." not in words[i]:
