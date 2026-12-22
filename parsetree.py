@@ -15,7 +15,7 @@ def parsetree(s: str) -> str:
     + +        +  +
     A sentence is this.
     
-    TODO: mytreeW3 be handled by parsetree_chunk.py.
+    TODO: let mytreeW3 be handled by parsetree_chunk.py.
     """
     mytree = ""
     words = s.split(' ')
