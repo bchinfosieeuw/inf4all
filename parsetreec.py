@@ -1,6 +1,6 @@
 def parsetree(s: str) -> str:
     """
-    Generate a parse tree above a sentence.
+    Generate a parse tree above a chunk structure.
     
     Desired output:
            +
