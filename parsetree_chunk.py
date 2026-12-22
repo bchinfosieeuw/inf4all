@@ -27,14 +27,14 @@ def parsetree_chunk(s: str) -> str:
     mytreeR = ""
     mytreeW2 = ""
     for i in range(len(words)):
-        if words[i]!=",":
+        if words[i]!=" ":
             mytreeW1 += "+"
             for j in range(len(words[i])):
                 if "." not in words[i]:
                     mytreeW1 += " "
     mytreeR += "\n"
     for i in range(len(words)):
-        if words[i]!=",":
+        if words[i]!=" ":
             mytreeW2 += "+"
             for j in range(len(words[i])):
                 if "." not in words[i]:
