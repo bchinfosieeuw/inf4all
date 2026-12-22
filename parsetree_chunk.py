@@ -14,7 +14,7 @@ def parsetree_chunk(s: str) -> str:
     [A sentence.],[is],[this.]
     
     TODO: recognize subject(phrase), verb(phrase) and object(phrase) to 
-    generate multiple mytreeW3.
+    chunk these .
     TODO: make parsetree(str) for chunk.py, splitting on ']'
     TODO: make treeparse(str) for converting parsetrees back to sentence 
     structure, eventually chunk structure.
