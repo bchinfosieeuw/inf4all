@@ -117,7 +117,7 @@ def parsetree_chunk(s: str) -> str:
     return mytree
 
 if __name__ == '__main__':
-    sentence = "[This is a sentence with phrase.]"
+    sentence = "This is a sentence with phrase."
     #sentence = "A phrase of sentence is this."
     inputstrB = parsetree_prep(sentence)
     parsetree_analysis(inputstrB)
