@@ -26,7 +26,7 @@ def parsetree_chunk(s: str) -> str:
     """
     mytree = ""
     s.replace(',', '%')
-    print
+    print(s)
     chunks = s.split(',')
     treeSpaces = []
     treeRoot = ""
