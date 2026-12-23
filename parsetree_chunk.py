@@ -96,7 +96,7 @@ def parsetree_chunk(s: str) -> str:
                 treeChunk2 += " "
             treeChunk2 += "+"
             for j in range(len(chunks[i])):
-                if "]" in chunks[i]:
+                if "]" in chunks[i] and "[" in chunks[i]:
                     treeChunk2 += "-"
     for i in range(len(treeChunk2)+1):
         if treeChunk2[i-1]=="+":
