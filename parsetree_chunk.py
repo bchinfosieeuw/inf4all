@@ -13,7 +13,6 @@ def parsetree_chunk(s: str) -> str:
     +                       +    +
     [A phrase of sentence.],[is],[this.]
     
-    TODO: interpunction for chunk
     TODO: make string from list
     TODO: recognize double opening [[ and closing ]]; only within [] parsetree_chunk
     applies
