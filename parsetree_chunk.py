@@ -1,4 +1,8 @@
 """
+Wie de computer bedient,
+zo zeggen wij beiden,
+is een goede vriend,
+om de wereld te leiden.
 """
 
 def parsetree_prep(s: str) -> str:
