@@ -94,7 +94,7 @@ def parsetree_chunk(s: str) -> str:
     treeNewlines += "\n"
     for i in range(len(chunks)-1):
         if chunks[i]!=" ":
-            if "[" not in chunks[i-1]:
+            if "[" in chunks[i-1]:
                 treeChunk1 += " "
             treeChunk2 += "+"
             for j in range(len(chunks[i])):
