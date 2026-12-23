@@ -114,7 +114,7 @@ if __name__ == '__main__':
     str2b1 = str(chunk(str2, 5))
     str2a2 = str2a1.replace("'", "")
     str2b2 = str2b1.replace("'", "")
-    inputstrA = str2a2 + str2b2
+    inputstrA = strA2 + strB2
     inputstrB = inputstrA.replace("], ", "],").replace("]][[", "],[")
     parsetree_analysis(inputstrB)
     mystr1 = "[This],[is],[a sentence with phrase,]"
