@@ -64,8 +64,6 @@ def parsetree_chunk(s: str) -> str:
     mytree = ""
     mys = (s.replace('.]', '%]').replace(',]', '%]').replace(';]', '%]')
     .replace(':]', '%]').replace('!]', '%]').replace('?]', '%]').replace('],', ']%'))
-    print(mys)
-    #mys = (s.replace('],', ']%'))
     chunks = mys.split('%')
     treeSpaces = []
     treeRoot = ""
@@ -83,7 +81,9 @@ def parsetree_chunk(s: str) -> str:
         if chunks[i]!=" ":
             treeChunk2 += "+"
             for j in range(len(chunks[i])):
-                if ("%" in chunks[i]):
+                if ("." not in chunks[i] and "," not in chunks[i] 
+                and ";" not in chunks[i] and ":" not in chunks[i] 
+                and "!" not in chunks[i] and "?" not in chunks[i]):#NOK
                     treeChunk2 += "-"
     for i in range(len(treeChunk2)+1):
         if treeChunk2[i-1]=="+":
@@ -112,10 +112,9 @@ if __name__ == '__main__':
     str2b2 = str2b1.replace("'", "")
     inputstr2a = str2a2 + str2b2
     inputstr2b = inputstr2a.replace("], ", "],").replace("]][[", "],[")
-    #print(inputstr2b)
+    print(inputstr2b)
     mystr1 = "[This],[is],[a sentence with phrase,]"
     mystr2 = inputstr2b#must be "[[This],[is],[a sentence with phrase.]]"
-    #mystr2 = "[[This],[is],[a sentence with phrase.]]"
     mystr3 = "[A phrase of sentence],[is],[this.]"
     mystr4 = "[[A phrase of sentence],[is],[this.]]"
     sentence = "This is a sentence with phrase."
