@@ -109,6 +109,3 @@ if __name__ == '__main__':
     print(str1)
     print(parsetree_phrase(mystr4))
     print(mystr4)
-    
-if __name__ == '__main__':
-    sentence = "A sentence with phrase."
