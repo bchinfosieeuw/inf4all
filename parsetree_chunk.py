@@ -1,3 +1,5 @@
+
+
 def parsetree_prep(s: str) -> str:
     mystr = s.split(' ')
     strchA1 = chunk(mystr, 5)
