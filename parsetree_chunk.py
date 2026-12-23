@@ -1,6 +1,6 @@
 def parsetree_prep(s: str) -> str:
     print(parsetree_chunk(s))
-    print(s)
+    return 
     
 def parsetree_analysis(s: str) -> None:
     print(parsetree_chunk(s))
