@@ -59,7 +59,7 @@ def parsetree_phrase(s: str) -> str:
 
 if __name__ == '__main__':
     mystr1 = "A sentence with phrase."
-    mystr2 = "A sentence with phrase."
+    mystr2 = "A sentence wiiith phrase."
     mystr3 = "A sentence with phrase."
     mystr4 = "A phrase of sentence."
     print(parsetree_phrase(mystr1))
