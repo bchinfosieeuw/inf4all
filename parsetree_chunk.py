@@ -45,7 +45,7 @@ def parsetree_chunk(s: str) -> str:
                 if ("." not in chunks[i] and "," not in chunks[i] 
                 and ";" not in chunks[i] and ":" not in chunks[i] 
                 and "!" not in chunks[i] and "?" not in chunks[i])
-                and "]," not in s:
+                or "]," not in s:
                     treeChunk2 += "-"
     for i in range(len(treeChunk2)+1):
         if treeChunk2[i-1]=="+":
