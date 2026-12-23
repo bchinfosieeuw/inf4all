@@ -1,4 +1,4 @@
-def parsetree_analysis(s: str) -> None:
+def parsetree_prep(s: str) -> None:
     print(parsetree_chunk(s))
     print(s)
     
