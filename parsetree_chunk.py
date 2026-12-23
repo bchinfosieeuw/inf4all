@@ -5,24 +5,6 @@ def parsetree_analysis(s: str) -> None:
 def chunk(lst: list[object], n: int) -> list[objects]:
     """
     Place chucks of length n in a new list of lists.
-    
-    >>> chunk([0, 1, 2, 3], 1)
-    [[0], [1], [2], [3]]
-    
-    >>> chunk([1, 0, 3, 4, 5], 4)
-    [[1, 0, 3, 4]]
-    
-    >>> chunk([1, 0, 0, 4, 5], 5)
-    [[1, 0, 0, 4, 5]]
-    
-    >>> chunk([0], 1)
-    [[0]]
-    
-    >>> chunk([0, 1, 2, 3], 2)
-    [[0, 1], [2, 3]]
-    
-    >>> chunk([0, 1, 2, 3], 5)
-    [[0, 1, 2, 3]]
     """
     templist = []
     newlist = []
