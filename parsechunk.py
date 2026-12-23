@@ -38,7 +38,7 @@ def chunk(lst: list[object], n: int) -> list[objects]:
     return newlist
     
 if __name__ == '__main__':
-    sentence = "This is a sentence with phrase"
+    sentence = "This is a sentence with phrase."
     mysentence = sentence.split(' ')
     print(chunk(mysentence, 1))
     print(chunk([1, 0, 0, 4, 5], 5))
