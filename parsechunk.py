@@ -23,7 +23,6 @@ def parsechunk(lst: list[object], n: int) -> list[objects]:
     templist = []
     newlist = []
     j = 0
-    mylst = []
     mylst.split(' ')
     print(lst)
     for i in range(len(lst)):
