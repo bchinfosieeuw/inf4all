@@ -90,7 +90,7 @@ if __name__ == '__main__':
     sentence = "This is a sentence with phrase."
     sentence = "A phrase of a sentence is this."
     mystr = sentence.split(' ')
-    strchA1 = chunk(mystr, 5)
+    strchA1 = chunk(mystr, 6)
     strchB1 = chunk(mystr, 1)
     strchB2 = strchB1[2] + strchB1[3] + strchB1[4] + strchB1[5]# + strchB1[6]#(*)
     strchA1 = str(strchB2).replace(", ", " ").replace("'", "")
