@@ -111,9 +111,9 @@ if __name__ == '__main__':
     sentence = "This is a sentence with phrase."
     str2 = sentence.split(' ')
     str2a1 = str(chunk(str2, 1))
-    str2b1 = str(chunk(str2, 5))
-    str2a2 = str2a1.replace("'", "")
-    str2b2 = str2b1.replace("'", "")
+    strB1 = str(chunk(str2, 5))
+    strA2 = str2a1.replace("'", "")
+    strB2 = str2b1.replace("'", "")
     inputstrA = strA2 + strB2
     inputstrB = inputstrA.replace("], ", "],").replace("]][[", "],[")
     parsetree_analysis(inputstrB)
