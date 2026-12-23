@@ -109,7 +109,7 @@ if __name__ == '__main__':
     mystr3 = "[A phrase of sentence],[is],[this.]"
     mystr4 = "[[A phrase of sentence],[is],[this.]]"
     sentence = "This is a sentence with phrase."
-    mysentence = mystr1.split(' ')
+    str1 = mystr1.split(' ')
     print(parsetree_chunk(mystr2))
     print(mystr2)
     print(parsetree_chunk(mystr3))
