@@ -81,7 +81,10 @@ def parsetree_chunk(s: str) -> str:
         if chunks[i]!=" ":
             treeChunk2 += "+"
             for j in range(len(chunks[i])):
-                treeChunk2 += "-"
+                if ("." not in chunks[i] and "," not in chunks[i] 
+                and ";" not in chunks[i] and ":" not in chunks[i] 
+                and "!" not in chunks[i] and "?" not in chunks[i]):
+                    treeChunk2 += "-"
     for i in range(len(treeChunk2)+1):
         if treeChunk2[i-1]=="+":
             treeSpaces.append(i)
