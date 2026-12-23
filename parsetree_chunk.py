@@ -8,7 +8,7 @@ om de wereld te leiden.
 """
 #Grammar:
 S -> S+S | T
-T -> TT |
+T -> TT | U
 U
 """
 
