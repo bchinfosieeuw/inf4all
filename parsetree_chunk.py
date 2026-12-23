@@ -118,7 +118,7 @@ if __name__ == '__main__':
     inputstrB = inputstrA.replace("], ", "],").replace("]][[", "],[")
     parsetree_analysis(inputstrB)
     mystr1 = "[This],[is],[a sentence with phrase,]"
-    mystr2 = inputstr2b#must be "[[This],[is],[a sentence with phrase.]]"
+    #mystr2 = inputstr2b#must be "[[This],[is],[a sentence with phrase.]]"
     mystr3 = "[A phrase of sentence],[is],[this.]"
     mystr4 = "[[A phrase of sentence],[is],[this.]]"
     sentence = "This is a sentence with phrase."
