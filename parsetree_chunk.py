@@ -110,7 +110,7 @@ if __name__ == '__main__':
     str2a2 = str2a1.replace("'", "")
     str2b2 = str2b1.replace("'", "")
     inputstr2a = str2a2 + str2b2
-    inputstr2b = inputstr2a.replace("], ", "],[").replace("]][[", "],[")
+    inputstr2b = inputstr2a.replace("], ", "],").replace("]][[", "],[")
     print(inputstr2b)
     mystr1 = "[This],[is],[a sentence with phrase,]"
     mystr2 = inputstr2b#"[[This],[is],[a sentence with phrase,]]"
