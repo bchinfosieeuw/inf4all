@@ -42,3 +42,4 @@ if __name__ == '__main__':
     mysentence = sentence.split(' ')
     print(chunk(mysentence, 1))
     print(chunk(mysentence, 5))
+    print(chunk(mysentence, 5))
