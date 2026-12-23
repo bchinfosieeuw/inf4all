@@ -66,6 +66,7 @@ def parsetree_chunk(s: str) -> str:
     if not(s[-1]=="]" and s[-2]=="."):
         mys = (s.replace('.]', '%]').replace(',]', '%]').replace(';]', '%]')
         .replace(':]', '%]').replace('!]', '%]').replace('?]', '%]').replace('],', ']%'))
+    else 
     chunks = mys.split('%')
     treeSpaces = []
     treeRoot = ""
