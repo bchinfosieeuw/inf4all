@@ -113,6 +113,7 @@ if __name__ == '__main__':
     inputstr2a = str2a2 + str2b2
     inputstr2b = inputstr2a.replace("], ", "],").replace("]][[", "],[")
     #print(inputstr2b)
+    
     mystr1 = "[This],[is],[a sentence with phrase,]"
     mystr2 = inputstr2b#must be "[[This],[is],[a sentence with phrase.]]"
     mystr3 = "[A phrase of sentence],[is],[this.]"
