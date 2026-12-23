@@ -11,7 +11,7 @@ def parsetree_chunk(s: str) -> str:
                   +
     +-------------+----+
     +             +    +
-    [A sentence.],[is],[this.]
+    [A phrase of sentence.],[is],[this.]
     
     TODO: interpunction for chunk
     TODO: make string from list
