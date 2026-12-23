@@ -88,7 +88,7 @@ def parsetree_chunk(s: str) -> str:
 
 if __name__ == '__main__':
     sentence = "This is a sentence with phrase."
-    #sentence = "This is a phrase of a sentence."
+    #sentence = "A phrase of a sentence."
     mystr = sentence.split(' ')
     strchA1 = chunk(mystr, 5)
     strchB1 = chunk(mystr, 1)
