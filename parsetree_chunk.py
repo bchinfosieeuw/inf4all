@@ -113,7 +113,7 @@ if __name__ == '__main__':
     mystr = sentence.split(' ')
     strchA = chunk(mystr, 1)
     strchB = strchA[3] + strchA[4] + strchA[5]
-    strA1 = str(chunk(mystr, 5))
+    strA1 = str(chunk(mystr, 1))
     strB1 = str(strchB)
     strA2 = strA1.replace("'", "")
     strB2 = strB1.replace("'", "")
