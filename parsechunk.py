@@ -25,7 +25,7 @@ def parsechunk(lst: list[object], n: int) -> list[objects]:
     j = 0
     mylst = []
     for word in lst:
-        word
+        word.split()
     print(mylst)
     for i in range(len(lst)):
         if i < n+j:
