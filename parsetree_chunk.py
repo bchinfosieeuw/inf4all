@@ -9,7 +9,7 @@ def parsetree_prep(s: str) -> str:
     strchA2 = str([strchB1[0]] + [strchB1[1]] + [strA2]).replace("'", "")
     inputstrA = str(strchA2)
     inputstrB = inputstrA.replace("], ", "],")
-    return 
+    return inputstrB
     
 def parsetree_analysis(s: str) -> None:
     print(parsetree_chunk(s))
