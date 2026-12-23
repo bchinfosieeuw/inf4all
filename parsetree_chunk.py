@@ -107,9 +107,9 @@ if __name__ == '__main__':
     sentence = "This is a sentence with phrase,"
     str2 = sentence.split(' ')
     str2a1 = str(chunk(str2, 1))
-    str2b = str(chunk(str2, 5))
+    str2b1 = str(chunk(str2, 5))
     str2a2 = str2a1.replace("'", "")
-    inputstr2 = str2a2 + str2b
+    inputstr2 = str2a2 + str2b1
     print(inputstr2)
     mystr1 = "[This],[is],[a sentence with phrase,]"
     mystr2 = inputstr2#"[[This],[is],[a sentence with phrase,]]"
