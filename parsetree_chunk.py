@@ -53,9 +53,9 @@ def parsetree_chunk(s: str) -> str:
     +      +    +
     [This],[is],[a sentence with phrase.]
     
-                            +
-    +-----------------------+----+
-    +                       +    +
+                           +
+    +----------------------+----+
+    +                      +    +
     [A phrase of sentence],[is],[this.]
     
     TODO: recognize double opening [[ and closing ]]; only within [] parsetree_chunk
