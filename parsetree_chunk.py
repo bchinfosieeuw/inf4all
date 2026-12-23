@@ -109,6 +109,7 @@ if __name__ == '__main__':
     str2a1 = str(chunk(str2, 1))
     str2b1 = str(chunk(str2, 5))
     str2a2 = str2a1.replace("'", "")
+    str2a2 = str2a1.replace("'", "")
     inputstr2 = str2a2 + str2b1
     print(inputstr2)
     mystr1 = "[This],[is],[a sentence with phrase,]"
