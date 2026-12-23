@@ -1,4 +1,4 @@
-def parsetree_analysis()
+def parsetree_analysis(s: str) -> str:
 
 def chunk(lst: list[object], n: int) -> list[objects]:
     """
