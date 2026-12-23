@@ -109,7 +109,7 @@ if __name__ == '__main__':
     str2a = str(chunk(str2, 1))
     str2b = str(chunk(str2, 5))
     inputstr2 = str2a + str2b
-    inputstr2.replace('', '')
+    inputstr2.replace('\'', '')
     print(inputstr2)
     mystr1 = "[This],[is],[a sentence with phrase,]"
     mystr2 = inputstr2#"[[This],[is],[a sentence with phrase,]]"
