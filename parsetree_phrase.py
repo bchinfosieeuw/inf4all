@@ -66,3 +66,4 @@ if __name__ == '__main__':
     print(mystr1)
     print(parsetree_phrase(mystr4))
     print(mystr4)
+    parsetree_analysis(inputstrB)
