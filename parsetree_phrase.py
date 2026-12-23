@@ -105,7 +105,7 @@ if __name__ == '__main__':
     print(chunk(str1, 1))
     print(chunk(str1, 5))
     print(chunk(str1, 6))
-    print(parsetree_phrase(str1))
+    print(parsetree_phrase(mystr1))
     print(str1)
     print(parsetree_phrase(mystr4))
     print(mystr4)
