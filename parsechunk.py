@@ -39,6 +39,7 @@ def chunk(lst: list[object], n: int) -> list[objects]:
     
 if __name__ == '__main__':
     sentence = "0 1 2 3"
+    mysentence = sentence.split
     print(chunk([0, 1, 2, 3], 1))
     print(chunk([1, 0, 0, 4, 5], 5))
     print(chunk([0], 1))
