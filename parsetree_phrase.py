@@ -101,6 +101,10 @@ if __name__ == '__main__':
     mystr2 = "A sentence wiith phrase."
     mystr3 = "A sentenceeee with phrase."
     mystr4 = "A phrase of sentence."
+    str1 = mystr1.split(' ')
+    print(chunk(str1, 1))
+    print(chunk(str1, 5))
+    print(chunk(str1, 6))
     print(parsetree_phrase(mystr1))
     print(mystr1)
     print(parsetree_phrase(mystr4))
