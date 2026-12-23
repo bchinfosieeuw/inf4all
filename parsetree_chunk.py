@@ -112,9 +112,9 @@ if __name__ == '__main__':
     #sentence = "This is a phrase of a sentence."
     mystr = sentence.split(' ')
     strchA1 = chunk(mystr, 1)
-    if strchA1[3]==
     strchB1 = chunk(mystr, 1)
     strchB2 = strchB1[3] + strchB1[4] + strchB1[5]
+    if strchA1[3]==
     strA1 = str(strchA1)
     strB1 = str(strchB2)
     strA2 = strA1.replace("'", "")
