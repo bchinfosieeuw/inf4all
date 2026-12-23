@@ -110,7 +110,7 @@ if __name__ == '__main__':
     str2b = chunk(str2, 5)
     inputstr2 = str2a[0] + str2a[1] + str2b[0]
     mystr1 = "[This],[is],[a sentence with phrase,]"
-    mystr2 = #"[[This],[is],[a sentence with phrase,]]"
+    mystr2 = inputstr2#"[[This],[is],[a sentence with phrase,]]"
     mystr3 = "[A phrase of sentence],[is],[this.]"
     mystr4 = "[[A phrase of sentence],[is],[this.]]"
     sentence = "This is a sentence with phrase."
