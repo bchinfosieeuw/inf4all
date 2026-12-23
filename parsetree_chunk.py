@@ -114,7 +114,7 @@ if __name__ == '__main__':
     strchA = chunk(mystr, 1)
     strchB = strchA[3] + strchA[4] + strchA[5]
     strA1 = str()
-    strB1 = str(chunk(mystr, 5))
+    strB1 = str(strchBchunk(mystr, 5))
     strA2 = strA1.replace("'", "")
     strB2 = strB1.replace("'", "")
     inputstrA = strA2 + strB2
