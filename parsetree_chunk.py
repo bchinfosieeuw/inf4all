@@ -65,7 +65,7 @@ def parsetree_chunk(s: str) -> str:
     return mytree
 
 if __name__ == '__main__':
-    mystr1 = "[This],[is],[a sentence with phrase,]"
+    mystr1 = "[This],[is],[a sentence with phrase.]"
     mystr2 = "[[This],[is],[a sentence with phrase.]]"
     mystr3 = "[A phrase of sentence],[is],[this.]"
     mystr4 = "[[A phrase of sentence],[is],[this.]]"
