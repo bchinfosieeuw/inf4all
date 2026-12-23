@@ -38,7 +38,7 @@ def parsechunk(lst: list[object], n: int) -> list[objects]:
     return newlist
     
 if __name__ == '__main__':
-    print(parsechunk([0, 1, 2, 3], 1))
+    print(parsechunk([0 1 2 3], 1))
     print(parsechunk([1, 0, 0, 4, 5], 5))
     print(parsechunk([0], 1))
     print(parsechunk([1, 0, 3, 4, 5], 4))
