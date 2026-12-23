@@ -111,7 +111,7 @@ if __name__ == '__main__':
     sentence = "[This],[is],[a sentence with phrase,]"
     sentence = "This is a sentence with phrase."
     sentence = "[A phrase of sentence],[is],[this.]"
-    sentence = "This is a sentence with phrase."
+    sentence = "[[A phrase of sentence],[is],[this.]]"
     str2 = sentence.split(' ')
     strA1 = str(chunk(str2, 1))
     strB1 = str(chunk(str2, 5))
