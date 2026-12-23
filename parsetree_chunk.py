@@ -9,7 +9,7 @@ def parsetree_chunk(s: str) -> str:
     [This],[is],[a sentence with phrase.]
     
                   +
-    +-------------+----+
+    +-----------------------+----+
     +             +    +
     [A phrase of sentence.],[is],[this.]
     
