@@ -6,7 +6,7 @@ om de wereld te leiden.
 """
 
 """
-#Grammar:
+#Grammar Natural Languages:
 S -> S+S | T
 T -> TT | U
 U -> V* | V
