@@ -99,5 +99,5 @@ if __name__ == '__main__':
     strchA2 = str([strchB1[0]] + [strchB1[1]] + [strA2]).replace("'", "")
     inputstrA = str(strchA2)
     inputstrB = inputstrA.replace("], ", "],")
-    inputstrB = parsetree_(sentence)
+    inputstrB = parsetree_prep(sentence)
     parsetree_analysis(inputstrB)
