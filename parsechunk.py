@@ -24,7 +24,7 @@ def parsechunk(lst: list[object], n: int) -> list[objects]:
     newlist = []
     j = 0
     for :
-    lst.replace(' ', ', ')
+        lst.replace(' ', ', ')
     for i in range(len(lst)):
         if i < n+j:
             templist.append(lst[i])
