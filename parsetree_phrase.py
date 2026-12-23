@@ -66,4 +66,4 @@ if __name__ == '__main__':
     mystr2 = "A sentence wiith phrase."
     mystr3 = "A sentenceeee with phrase."
     mystr4 = "A phrase of sentence."
-    parsetree_analysis(mystr1)
+    parsetree_analysis(mystr3)
