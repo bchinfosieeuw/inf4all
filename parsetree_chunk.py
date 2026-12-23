@@ -9,7 +9,7 @@ om de wereld te leiden.
 #Grammar:
 S -> S+S | T
 T -> TT | U
-U
+U = V* | 
 """
 
 def parsetree_prep(s: str) -> str:
