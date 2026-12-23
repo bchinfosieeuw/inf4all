@@ -116,7 +116,7 @@ if __name__ == '__main__':
     strchB2 = strchB1[3] + strchB1[4] + strchB1[5]
     if strchA1[3]==strchB1[3] and strchA1[4]==strchB1[4] and strchA1[5]==strchB1[5]:
         strchA1[3] = strchB2#print(111)
-    strchA1 = strchA1[3]
+    strchA2 = strchA1[3]
     strA1 = str(strchA1)
     strB1 = str(strchB2)
     strA2 = strA1.replace("'", "")
