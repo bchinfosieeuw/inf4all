@@ -41,7 +41,7 @@ if __name__ == '__main__':
     sentence = "This is a sentence with phrase."
     mysentence = sentence.split(' ')
     print(chunk(mysentence, 1))
-    print(chunk([1, 0, 0, 4, 5], 5))
+    print(chunk(mysentence, 5))
     print(chunk([0], 1))
     print(chunk([1, 0, 3, 4, 5], 4))
     print(chunk([0, 1, 2, 3], 2))
