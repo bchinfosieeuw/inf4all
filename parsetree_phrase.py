@@ -105,3 +105,10 @@ if __name__ == '__main__':
     print(mystr1)
     print(parsetree_phrase(mystr4))
     print(mystr4)
+    
+if __name__ == '__main__':
+    sentence = "This is a sentence with phrase."
+    mysentence = sentence.split(' ')
+    print(chunk(mysentence, 1))
+    print(chunk(mysentence, 5))
+    print(chunk(mysentence, 6))
