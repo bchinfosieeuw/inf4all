@@ -15,7 +15,7 @@ def parsetree_phrase(s: str) -> str:
     + +      +  +
     A phrase of sentence.
     
-    TODO: let treeWord3 be handled by parsetree_phrase_chunk.py.
+    TODO: let treeWord3 be handled by parsetree_phrase.py.
     """
     mytree = ""
     words = s.split(' ')
