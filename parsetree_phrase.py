@@ -1,5 +1,5 @@
 def parsetree_analysis(s: str) -> None:
-    print(parsetree_chunk(s))
+    print(parsetree_phrase(s))
     print(s)
 
 def parsetree_phrase(s: str) -> str:
