@@ -10,7 +10,7 @@ om de wereld te leiden.
 S -> S+S | T
 T -> TT | U
 U -> V* | V
-
+V -> a | b | 
 """
 
 def parsetree_prep(s: str) -> str:
