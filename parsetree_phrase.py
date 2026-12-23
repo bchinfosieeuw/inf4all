@@ -13,7 +13,7 @@ def parsetree_phrase(s: str) -> str:
     +--------+--+
     +-+      +  + #treeWord3
     + +      +  +
-    A phrase o.
+    A phrase of sentence.
     
     TODO: let treeWord3 be handled by parsetree_phrase_chunk.py.
     """
