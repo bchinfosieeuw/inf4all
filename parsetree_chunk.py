@@ -106,8 +106,8 @@ def parsetree_chunk(s: str) -> str:
 if __name__ == '__main__':
     sentence = "This is a sentence with phrase,"
     str2 = sentence.split(' ')
-    chunk(str2, 1)
-    inputstr2 = str2[0] + str2[1] + str2[0]
+    str2a = chunk(str2, 1)
+    inputstr2 = str2a[0] + str2a[1] + str2b[0]
     mystr1 = "[This],[is],[a sentence with phrase,]"
     mystr2 = #"[[This],[is],[a sentence with phrase,]]"
     mystr3 = "[A phrase of sentence],[is],[this.]"
