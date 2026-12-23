@@ -35,9 +35,7 @@ def parsetree_phrase(s: str) -> str:
         if words[i]!=" ":
             treeWord2 += "+"
             for j in range(len(words[i])):
-                if ("." not in words[i] and "," not in words[i] 
-                and ";" not in words[i] and ":" not in words[i] 
-                and "!" not in words[i] and "?" not in words[i]):
+                if ("." not in words[i]):
                     treeWord2 += "-"
     for i in range(len(treeWord2)+1):
         if treeWord2[i-1]=="+":
