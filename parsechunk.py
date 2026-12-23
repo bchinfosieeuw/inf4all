@@ -24,8 +24,7 @@ def parsechunk(lst: list[object], n: int) -> list[objects]:
     newlist = []
     j = 0
     mylst = []
-    for word in lst:
-        word.split(' ')
+    word.split(' ')
     print(lst)
     for i in range(len(lst)):
         if i < n+j:
