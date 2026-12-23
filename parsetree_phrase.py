@@ -108,7 +108,7 @@ if __name__ == '__main__':
     
 if __name__ == '__main__':
     sentence = "A sentence with phrase."
-    mysentence = mystr1.split(' ')
+    mystr1 = mystr1.split(' ')
     print(chunk(mysentence, 1))
     print(chunk(mysentence, 5))
     print(chunk(mysentence, 6))
