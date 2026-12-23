@@ -116,6 +116,6 @@ if __name__ == '__main__':
     strA2 = strA1.replace("'", "")
     strB2 = strB1.replace("'", "")
     inputstrA = strA2 + strB2
-    print(inputstrA)
+    #print(inputstrA)
     inputstrB = inputstrA.replace("], ", "],").replace("]][[", "],[")
     parsetree_analysis(inputstrB)
