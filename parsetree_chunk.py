@@ -100,3 +100,4 @@ if __name__ == '__main__':
     inputstrA = str(strchA2)
     inputstrB = inputstrA.replace("], ", "],")
     parsetree_analysis(inputstrB)
+    parsetree_analysis(inputstrB)
