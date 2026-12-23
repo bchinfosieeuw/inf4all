@@ -120,6 +120,6 @@ if __name__ == '__main__':
     strB1 = str(strchB2)
     strA2 = strA1.replace("'", "")
     strB2 = strB1.replace("'", "")
-    inputstrA = strA2 + strB2
+    inputstrA = strA2# + strB2
     inputstrB = inputstrA.replace("], ", "],").replace("]][[", "],[")
     parsetree_analysis(inputstrB)
