@@ -111,8 +111,8 @@ if __name__ == '__main__':
     sentence = "This is a sentence with phrase."#must be "[[This],[is],[a sentence with phrase.]]"
     #sentence = "This is a phrase of a sentence."
     mystr = sentence.split(' ')
-    strchA = chunk(mystr, 1)
-    strchB = strchA[3] + strchA[4] + strchA[5]
+    strchB = chunk(mystr, 1)
+    strchB = strchB[3] + strchA[4] + strchA[5]
     strA1 = str(chunk(mystr, 1))
     strB1 = str(strchB)
     strA2 = strA1.replace("'", "")
