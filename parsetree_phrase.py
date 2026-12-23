@@ -1,3 +1,7 @@
+def parsetree_analysis(s: str) -> None:
+    print(parsetree_chunk(s))
+    print(s)
+
 def parsetree_phrase(s: str) -> str:
     """
     Generate a parse tree above a sentence.
