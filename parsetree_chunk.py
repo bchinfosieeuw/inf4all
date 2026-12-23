@@ -109,6 +109,9 @@ def parsetree_chunk(s: str) -> str:
 
 if __name__ == '__main__':
     sentence = "This is a sentence with phrase."
+    sentence = "This is a sentence with phrase."
+    sentence = "This is a sentence with phrase."
+    sentence = "This is a sentence with phrase."
     str2 = sentence.split(' ')
     strA1 = str(chunk(str2, 1))
     strB1 = str(chunk(str2, 5))
