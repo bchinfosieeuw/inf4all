@@ -62,6 +62,7 @@ def parsetree_chunk(s: str) -> str:
     and chunk structure.
     """
     mytree = ""
+    mys = ""
     if s[-1]=="]" and s[-2]==".":
         mys = (s.replace('.]', '%]').replace(',]', '%]').replace(';]', '%]')
         .replace(':]', '%]').replace('!]', '%]').replace('?]', '%]').replace('],', ']%'))
