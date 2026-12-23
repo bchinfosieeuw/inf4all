@@ -98,6 +98,6 @@ if __name__ == '__main__':
     strchA2 = [strchB1[0]] + [strchB1[1]] + [strchA1[3]]
     strA1 = str(strchA1)
     strA2 = strA1.replace("'", "")
-    inputstrA = strA2 + 
+    inputstrA = strA2 + strA1
     inputstrB = inputstrA.replace("], ", "],")
     parsetree_analysis(inputstrB)
