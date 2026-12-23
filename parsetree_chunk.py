@@ -7,7 +7,7 @@ om de wereld te leiden.
 
 """
 #Grammar:
-S -> S+S | templist
+S -> S+S | T
 
 """
 
