@@ -69,5 +69,5 @@ if __name__ == '__main__':
     mystr4 = "[[A phrase of sentence],[is],[this.]]"
     print(parsetree_chunk(mystr2))
     print(mystr2)
-    print(parsetree_chunk(mystr4))
-    print(mystr4)
+    print(parsetree_chunk(mystr3))
+    print(mystr3)
