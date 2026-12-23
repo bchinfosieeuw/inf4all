@@ -112,7 +112,7 @@ def parsetree_chunk(s: str) -> str:
                 break
         elif treeSpaces[i]!=0 and treeSpaces[i]!=1:
             break
-    if "[" not in chunks[i]:
+    if "[" in chunks[i]:
         treeChunk1 += " "
     treeRoot += "+"
     mytree = treeRoot + treeNewlines + treeChunk2 + treeNewlines + treeChunk1
