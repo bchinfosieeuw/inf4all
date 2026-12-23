@@ -110,13 +110,11 @@ def parsetree_chunk(s: str) -> str:
 if __name__ == '__main__':
     sentence = "This is a sentence with phrase."#must be "[[This],[is],[a sentence with phrase.]]"
     #sentence = "This is a phrase of a sentence."
-    mystrA = sentence.split(' ')
-    mystrB = mystrA[3] + mystrA[4] + mystrA[5]
-    strA1 = str(chunk(mystrA, 1))
-    strB1 = str(chunk(mystrB, 5))
+    mystr = sentence.split(' ')
+    strA1 = str(chunk(mystr, 1))
+    strB1 = str(chunk(mystr, 5))
     strA2 = strA1.replace("'", "")
     strB2 = strB1.replace("'", "")
     inputstrA = strA2 + strB2
-    #print(inputstrA)
     inputstrB = inputstrA.replace("], ", "],").replace("]][[", "],[")
     parsetree_analysis(inputstrB)
