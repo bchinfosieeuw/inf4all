@@ -23,6 +23,7 @@ def parsechunk(lst: list[object], n: int) -> list[objects]:
     templist = []
     newlist = []
     j = 0
+    mylst = 
     for word in lst:
         word.replace(' ', ', ')
     print(lst)
