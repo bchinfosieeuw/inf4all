@@ -90,9 +90,7 @@ def parsetree_chunk(s: str) -> str:
         if i > 0:
             chunks0 += c
         i += 1
-        #print(mys[i])
     chunks[0] = chunks0
-    #print(chunks[0])
     for i in chunks0[0]:
         treeChunk1 += " "
         treeChunk2 += " "
