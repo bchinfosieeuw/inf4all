@@ -71,7 +71,7 @@ def parsetree_chunk(s: str) -> str:
     TODO: combine parsetree_phrase(str) and parsetree_chunk(str) into gentree(str): 
     within a chunk, parsetree_phrase(str) must be used to separate chunks within []
     TODO: make parsetree(str) for converting gentrees back to sentence 
-    and chunk structure; .
+    and chunk structure.
     """
     mytree = ""
     mys = (s.replace('.]', '%]').replace(',]', '%]').replace(';]', '%]')
