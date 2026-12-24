@@ -92,7 +92,7 @@ def parsetree_chunk(s: str) -> str:
                 treeChunk1 += " "
     treeNewlines += "\n"
     i = 0
-    for c in chunks[i]:
+    for c in mys[i]:
         chunks0 += c
         i += 1
     print(chunks0[0])
