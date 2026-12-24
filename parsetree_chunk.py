@@ -94,7 +94,6 @@ def parsetree_chunk(s: str) -> str:
     #i = 0
     for i in range(1, chunks[0]):
         chunks0 += chunks[i]
-        i += 1
         #print(mys[i])
     chunks[0] = chunks0[0]
     print(chunks0)
