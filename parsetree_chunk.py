@@ -80,7 +80,7 @@ def parsetree_chunk(s: str) -> str:
     .replace(':]', '%]').replace('!]', '%]').replace('?]', '%]').replace('],', ']%'))
     chunks0 = mys.split('%')
     for c in chunks0:
-        chunks.append()
+        chunks.append(c)
     treeSpaces = []
     treeRoot = ""
     treeChunk1 = ""
