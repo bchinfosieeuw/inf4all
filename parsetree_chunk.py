@@ -110,7 +110,7 @@ def parsetree_chunk(s: str) -> str:
             treeSpaces.append(i)
         else:
             treeSpaces.append(0)
-    for i in range(1,len(treeChunk2)+1):
+    for i in range(len(treeChunk2)+1):
         if treeSpaces[i]==i:
             treeRoot = ""
             for j in range(treeSpaces[i]-1):
