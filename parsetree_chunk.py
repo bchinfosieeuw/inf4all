@@ -66,8 +66,6 @@ def parsetree_chunk(s: str) -> str:
     +                      +    +
     [A phrase of sentence],[is],[this.]
     
-    TODO: recognize double opening [[ and closing ]]; only within [] parsetree_chunk
-    applies
     TODO: recognize subject(phrase), verb(phrase) and object(phrase) at (*) to 
     chunk these phrases, by means of grammar.
     TODO: combine parsetree_phrase(str) and parsetree_chunk(str) into gentree(str): 
