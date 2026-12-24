@@ -98,7 +98,7 @@ def parsetree_chunk(s: str) -> str:
         i += 1
         #print(mys[i])
     chunks[0] = chunks0
-    print(chunks[0])
+    #print(chunks[0])
     for i in chunks0[0]:
         treeChunk2 += " "
     for i in range(len(chunks)-1):
