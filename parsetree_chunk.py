@@ -99,10 +99,10 @@ def parsetree_chunk(s: str) -> str:
         #print(mys[i])
     chunks[0] = chunks0[0]
     print(chunks0)
-    for i in range(len(chunks0)-1):
+    for i in range(len(chunks)-1):
         if chunks[i]!=" ":
             treeChunk2 += "+"
-            for j in range(len(chunks0[i])):
+            for j in range(len(chunks[i])):
                 if "]" in chunks[i]:
                     treeChunk2 += "-"
     for i in range(len(treeChunk2)+1):
