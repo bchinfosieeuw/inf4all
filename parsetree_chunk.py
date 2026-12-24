@@ -82,7 +82,7 @@ def parsetree_chunk(s: str) -> str:
     chunks0 = ""
     treeSpaces = []
     treeRoot = ""
-    treeChunk1 = ""
+    treeLeaves = ""
     treeNewlines = ""
     treeChunk2 = ""
     i = 0
@@ -92,13 +92,13 @@ def parsetree_chunk(s: str) -> str:
         i += 1
     chunks[0] = chunks0
     for i in chunks0[0]:
-        treeChunk1 += " "
+        treeLeaves += " "
         treeChunk2 += " "
     for i in range(len(chunks)):
         if chunks[i]!=" " and "]" in chunks[i]:
-            treeChunk1 += "+"
+            treeLeaves += "+"
             for j in range(len(chunks[i])):
-                treeChunk1 += " "
+                treeLeaves += " "
     treeNewlines += "\n"
     for i in range(len(chunks)-1):
         if chunks[i]!=" ":
@@ -121,7 +121,7 @@ def parsetree_chunk(s: str) -> str:
         elif treeSpaces[i]!=0 and treeSpaces[i]!=1:
             break
     treeRoot += "+"
-    mytree = treeRoot + treeNewlines + treeChunk2 + treeNewlines + treeChunk1
+    mytree = treeRoot + treeNewlines + treeChunk2 + treeNewlines + treeLeaves
     return mytree
 
 if __name__ == '__main__':
